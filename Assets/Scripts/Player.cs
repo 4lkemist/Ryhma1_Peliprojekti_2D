@@ -48,10 +48,11 @@ public class Player : MonoBehaviour
 
     void FixedUpdate()
     {
-        ApplyVariableGravity();
+        
         CheckGrounded();
         HandleMovement();
         HandleJump();
+        ApplyVariableGravity();
     
     }
 
