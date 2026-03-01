@@ -143,7 +143,7 @@ public class Player : MonoBehaviour
         //continue or end dash
         if (isDashing)
         {
-            dashTimer -= Time.fixedDeltaTime;
+                dashTimer -= Time.fixedDeltaTime;
             rb.linearVelocity = new Vector2(FacingDirection * dashSpeed, 0f); //maintain dash speed
 
             if (dashTimer <= 0f)
