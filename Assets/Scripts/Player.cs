@@ -22,6 +22,18 @@ public class Player : MonoBehaviour
    private bool jumpPressed;
    private bool jumpReleased;
 
+   [Header("Dash")]
+   public float dashSpeed = 20f;
+   public float dashDuration = 0.2f;
+   public float dashCooldown = 1f;
+   public TrailRenderer trail;
+
+   private bool dashPressed;
+    private bool isDashing;
+    private bool canDash = true;
+    private float dashTimer;
+    private float cooldownTimer;
+
 
 
 
@@ -50,8 +62,9 @@ public class Player : MonoBehaviour
     {
         
         CheckGrounded();
-        HandleMovement();
         HandleJump();
+        TryDash();
+        if (!isDashing) HandleMovement();
         ApplyVariableGravity();
     
     }
@@ -64,6 +77,8 @@ public class Player : MonoBehaviour
 
     private void HandleJump()
     {
+        if (isDashing) return; //can't jump while dashing
+
         if(jumpPressed && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
@@ -100,6 +115,45 @@ public class Player : MonoBehaviour
     void CheckGrounded()
     {
         isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+    }
+
+    private void TryDash()
+    {
+        // Dash input and cooldown logic
+        if (!canDash)
+        {
+            cooldownTimer -= Time.fixedDeltaTime;
+            if (cooldownTimer <= 0f) canDash = true;
+        
+        }
+
+        //start dash
+        if (dashPressed && canDash && !isDashing)
+        {
+            isDashing = true;
+            canDash = false;
+            dashTimer = dashDuration;
+            rb.gravityScale = 0f; //disable gravity during dash
+            rb.linearVelocity = new Vector2(FacingDirection * dashSpeed, 0f);
+            if (trail != null) trail.emitting = true; //enable dash trail
+           
+        }
+        dashPressed = false;
+
+        //continue or end dash
+        if (isDashing)
+        {
+            dashTimer -= Time.fixedDeltaTime;
+            rb.linearVelocity = new Vector2(FacingDirection * dashSpeed, 0f); //maintain dash speed
+
+            if (dashTimer <= 0f)
+            {
+                isDashing = false;
+                cooldownTimer = dashCooldown;
+                rb.gravityScale = normalGravity; //restore gravity after dash
+                if (trail != null) { trail.emitting = false; trail.Clear(); } //disable dash trail
+            }
+        }
     }
 
 
@@ -146,6 +200,14 @@ public void OnMove (InputValue value)
         }
         
     }
+
+    public void OnDash (InputValue value)
+    {
+        if (value.isPressed) dashPressed = true;
+        
+    }
+
+
 
 
     private void OnDrawGizmosSelected()
