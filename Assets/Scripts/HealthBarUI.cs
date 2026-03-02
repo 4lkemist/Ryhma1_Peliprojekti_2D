@@ -4,8 +4,10 @@ using UnityEngine.UI;
 
 public class HealthBarUI : MonoBehaviour
 {
+    // inspectorissa liitet‰‰n n‰m‰
     public float Health, MaxHealth, Width, Height;
 
+    //manuaalisesti liitet‰‰n health
     [SerializeField]
     private RectTransform healthBar;
 
@@ -18,6 +20,7 @@ public class HealthBarUI : MonoBehaviour
 
     public void SetHealth(float health)
     {
+        // muista asettaa inspectorissa rect position. jos haluat ett‰ baari liikkuu oikealta vasemmalle esim. 
         Health = health;
         float newWidth = (Health / MaxHealth) * Width;
 

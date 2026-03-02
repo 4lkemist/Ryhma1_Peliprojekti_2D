@@ -210,6 +210,50 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: FullHpRight
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 112
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b940677db9aca4ca6196ce7b70b3ee
+      internalID: 1271874030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullHpLeft
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 144
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be9f1552131d7084ba0c4e13992d3651
+      internalID: 1584321680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -227,6 +271,8 @@ TextureImporter:
       2: 1211395600
       FullHp1: -3873353193080156821
       FullHp2: 1211395600
+      FullHpLeft: 1584321680
+      FullHpRight: 1271874030
       HP_1: -129602660
       HP_2: 863364134
       HP_3: 486426818
