@@ -254,6 +254,116 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: HP_2_Left
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 337
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20528ec17445a7e459152d0f22be6614
+      internalID: -49263458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_3_Left
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 274
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18ac5135cf0a1614984ceaae53a5e0d7
+      internalID: 2030493073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_4_Middle
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 209
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1b4d8cd610d3f240a581dc163f32b0c
+      internalID: 1481041809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_4_Left
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 209
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fd7df15480ed94f98be665ec8be084
+      internalID: -781412519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_5_Down
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 14
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 511b51af39289444d9f022893d5eeef8
+      internalID: -1887865976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -275,9 +385,14 @@ TextureImporter:
       FullHpRight: 1271874030
       HP_1: -129602660
       HP_2: 863364134
+      HP_2_Left: -49263458
       HP_3: 486426818
+      HP_3_Left: 2030493073
       HP_4: 160956962
+      HP_4_Left: -781412519
+      HP_4_Middle: 1481041809
       HP_5: 1538624532
+      HP_5_Down: -1887865976
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
