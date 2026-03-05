@@ -14,13 +14,31 @@ public class Player : MonoBehaviour
    public float fallGravity;
    public float jumpGravity;
 
+   [Header("Attack")]
+   public Transform attackPoint; //position from which the attack will originate
+   public float attackRange = 0.5f; //radius of the attack hitbox
+   public int attackDamage = 1; //damage dealt by the attack
+   public float attackCooldown = 0.5f; //time between attacks
+   public LayerMask enemyLayers; //layers that can be hit by the attack
+   private float attackTimer; //timer to track attack cooldown
+
+
+   [Header("Interact")]
+   public Transform interactPoint; //position from which interact detection originates
+   public float interactRange = 2f; //range within which the player can interact with objects
+   public LayerMask interactableLayers; //layers that can be interacted with
+
 
    public int FacingDirection = 1;
+   private bool attackPressed;
+   private bool interactPressed;
    
    //Inputs
    private Vector2 moveInput;
    private bool jumpPressed;
    private bool jumpReleased;
+
+
 
    [Header("Dash")]
    public float dashSpeed = 20f;
@@ -55,6 +73,7 @@ public class Player : MonoBehaviour
     {
         
         Flip();
+        HandelInteract();
     }
 
 
@@ -64,6 +83,7 @@ public class Player : MonoBehaviour
         CheckGrounded();
         HandleJump();
         TryDash();
+        HandleAttack();
         if (!isDashing) HandleMovement();
         ApplyVariableGravity();
     
@@ -73,6 +93,31 @@ public class Player : MonoBehaviour
     {
         float targetSpeed = moveInput.x * speed;
         rb.linearVelocity = new Vector2( targetSpeed, rb.linearVelocity.y);
+    }
+
+    private void HandleAttack()
+    {
+        if (attackTimer > 0f)
+        {
+            attackTimer -= Time.fixedDeltaTime;
+        }
+
+        if (attackPressed && attackTimer <= 0f)
+        {
+            // Perform attack logic here
+           Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(attackPoint.position, attackRange, enemyLayers);
+            foreach (Collider2D enemy in hitEnemies)
+            {
+                enemy.GetComponent<IDamageable>()?.TakeDamage(attackDamage);
+            }
+
+            attackTimer = attackCooldown; //reset cooldown timer
+            // TODO: add attack animation
+            //animatro.SetTrigger("Attack");
+             
+        }
+
+        attackPressed = false;
     }
 
     private void HandleJump()
@@ -93,6 +138,30 @@ public class Player : MonoBehaviour
             }
             jumpReleased = false;
         }
+    }
+
+
+    private void HandelInteract()
+    {
+        if (interactPressed)
+        {
+            Debug.Log("Interact pressed!"); // DEBUG: remove later
+
+            Vector2 origin = interactPoint != null ? interactPoint.position : transform.position;
+            Collider2D interactable = Physics2D.OverlapCircle(origin, interactRange, interactableLayers);
+
+            if (interactable != null)
+            {
+                Debug.Log("Found interactable: " + interactable.name); // DEBUG: remove later
+                interactable.GetComponent<IInteractable>()?.Interact();
+            }
+            else
+            {
+                Debug.Log("No interactable in range"); // DEBUG: remove later
+            }
+        }
+
+        interactPressed = false;
     }
 
 
@@ -207,6 +276,16 @@ public void OnMove (InputValue value)
         
     }
 
+    public void OnAttack (InputValue value)
+    {
+        if (value.isPressed) attackPressed = true;
+    }
+
+    public void OnInteract (InputValue value)
+    {
+        if (value.isPressed) interactPressed = true;
+    }
+
 
 
 
@@ -214,6 +293,18 @@ public void OnMove (InputValue value)
     {
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+
+        //attack range gizmo
+        if (attackPoint != null)
+        {
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawWireSphere(attackPoint.position, attackRange);
+        }
+
+        // interact range gizmo
+        Gizmos.color = Color.green;
+        Vector3 interactOrigin = interactPoint != null ? interactPoint.position : transform.position;
+        Gizmos.DrawWireSphere(interactOrigin, interactRange);
     }
 
 
