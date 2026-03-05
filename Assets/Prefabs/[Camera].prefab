@@ -78,11 +78,15 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 1.1971772, y: 5.752431}
-      - {x: -18.763603, y: 5.7870092}
-      - {x: -19.053337, y: -15.138866}
-      - {x: 38.84041, y: -15.051181}
-      - {x: 38.897953, y: 6.0409565}
+    - - {x: 3.7621374, y: 13.15567}
+      - {x: 1.5023091, y: 13.17734}
+      - {x: -6.9128494, y: 13.012137}
+      - {x: -53.853928, y: 13.313627}
+      - {x: -53.838528, y: -14.223467}
+      - {x: -53.84374, y: -19.83366}
+      - {x: 8.553639, y: -19.285786}
+      - {x: 96.20547, y: -18.407644}
+      - {x: 102.87422, y: 12.957308}
   m_UseDelaunayMesh: 1
 --- !u!1 &5621989525144252306
 GameObject:
@@ -93,6 +97,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1339706617434146849}
+  - component: {fileID: 1055537622852932865}
   m_Layer: 0
   m_Name: '[Camera]'
   m_TagString: Untagged
@@ -118,6 +123,40 @@ Transform:
   - {fileID: 1513865748895235474}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1055537622852932865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5621989525144252306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cded30fff6beb7b99f71fa860037f98, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParallaxManager
+  layers:
+  - layer: {fileID: 0}
+    parallaxFactor: 0.1
+  - layer: {fileID: 0}
+    parallaxFactor: 1
+  - layer: {fileID: 0}
+    parallaxFactor: 0.9
+  - layer: {fileID: 0}
+    parallaxFactor: 0.8
+  - layer: {fileID: 0}
+    parallaxFactor: 0.7
+  - layer: {fileID: 0}
+    parallaxFactor: 0.6
+  - layer: {fileID: 0}
+    parallaxFactor: 0.5
+  - layer: {fileID: 0}
+    parallaxFactor: 0.4
+  - layer: {fileID: 0}
+    parallaxFactor: 0.3
+  - layer: {fileID: 0}
+    parallaxFactor: 0.9
+  camTransform: {fileID: 394782938663729779}
 --- !u!1 &7084310176403453380
 GameObject:
   m_ObjectHideFlags: 0
@@ -147,7 +186,7 @@ Transform:
   m_GameObject: {fileID: 7084310176403453380}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.27, y: 1.46, z: -10}
+  m_LocalPosition: {x: 1.1299999, y: 1.3699999, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -220,12 +259,12 @@ MonoBehaviour:
       Size: {x: 0.8, y: 0.8}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
-  TargetOffset: {x: 1.5, y: 0, z: 0}
+  TargetOffset: {x: -1.73, y: -0.92, z: 0}
   Damping: {x: 1, y: 1, z: 1}
   Lookahead:
-    Enabled: 0
-    Time: 0
-    Smoothing: 0
+    Enabled: 1
+    Time: 0.5
+    Smoothing: 2.5
     IgnoreY: 0
 --- !u!114 &8865566631804660131
 MonoBehaviour:
@@ -289,7 +328,7 @@ Transform:
   m_GameObject: {fileID: 8001674755654796935}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.27, y: 1.46, z: -10}
+  m_LocalPosition: {x: 1.1299999, y: 1.3699999, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -330,7 +369,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 8.4375
+  orthographic size: 9
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -437,13 +476,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8001674755654796935}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c88f5cead0c0b2a4eb05b5900433f8d1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
   m_ComponentVersion: 1
-  m_AssetsPPU: 16
+  m_AssetsPPU: 50
   m_RefResolutionX: 1920
   m_RefResolutionY: 1080
   m_CropFrame: 0
