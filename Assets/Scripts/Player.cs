@@ -95,7 +95,7 @@ public class Player : MonoBehaviour
         rb.linearVelocity = new Vector2( targetSpeed, rb.linearVelocity.y);
     }
 
-    private void HandleAttack()
+    private void HandleAttack() //handles player attacks, including cooldown and hit detection
     {
         if (attackTimer > 0f)
         {
@@ -120,7 +120,7 @@ public class Player : MonoBehaviour
         attackPressed = false;
     }
 
-    private void HandleJump()
+    private void HandleJump() // handles jumping and variable jump height based on how long the jump button is held
     {
         if (isDashing) return; //can't jump while dashing
 
@@ -289,7 +289,7 @@ public void OnMove (InputValue value)
 
 
 
-    private void OnDrawGizmosSelected()
+    private void OnDrawGizmosSelected()  //visualize ground check, attack range, and interact range in the editor
     {
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);

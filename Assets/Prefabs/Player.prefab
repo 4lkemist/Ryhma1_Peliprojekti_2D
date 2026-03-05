@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 813566430900275612}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.39, y: -2.64, z: 0}
+  m_LocalPosition: {x: -0.32, y: -2.51, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -180,7 +180,7 @@ MonoBehaviour:
   rb: {fileID: 3328375790779069168}
   playerInput: {fileID: 1711898318290558743}
   speed: 10
-  jumpForce: 20
+  jumpForce: 30
   jumpCutMultiplier: 0
   normalGravity: 6
   fallGravity: 9
@@ -193,7 +193,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 0
   interactPoint: {fileID: 6466626682066653135}
-  interactRange: 5
+  interactRange: 2
   interactableLayers:
     serializedVersion: 2
     m_Bits: 128
