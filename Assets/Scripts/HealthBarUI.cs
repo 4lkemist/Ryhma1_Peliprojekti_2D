@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class HealthBarUI : MonoBehaviour
 {
-    // inspectorissa liitet‰‰n n‰m‰
+    // inspectorissa liitet‰‰n n‰m‰ --- huono tapa, jos vaihat sceness‰, niin muista vaihtaa inspectorissa luvut, 
     public float Health, MaxHealth, Width, Height;
 
     //manuaalisesti liitet‰‰n health

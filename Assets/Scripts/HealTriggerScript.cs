@@ -12,7 +12,7 @@ public class HealTriggerScript : MonoBehaviour
     {
         if (other.CompareTag(playerTag))
         {
-            Debug.Log("Trap triggered by player!");
+            Debug.Log("Heal triggered by player!");
             
             gameManagerUI.HealOrb1();
 

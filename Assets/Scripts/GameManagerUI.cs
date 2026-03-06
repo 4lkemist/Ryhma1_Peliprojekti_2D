@@ -4,7 +4,7 @@ public class GameManagerUI : MonoBehaviour
 {
 
 
-    public float Health, MaxHealth;
+    public float Health, MaxHealth; 
 
     [SerializeField]
     private HealthBarUI healthBar;
@@ -21,6 +21,7 @@ public class GameManagerUI : MonoBehaviour
 
     public void SetHealth(float healthChange)
     {
+        // health , minimum, maximum, muuttuu health lukujen välissä.
         Health += healthChange;
         Health = Mathf.Clamp(Health, 0, MaxHealth);
 
@@ -40,6 +41,11 @@ public class GameManagerUI : MonoBehaviour
         SetHealth(+20f);
         _HpAnimatorScript.TestAnimation(Health);
 
+    }
+
+    public void DieFreeze()
+    {
+        Debug.Log("DIe");
     }
 
     /*  Tässä Ensimmäiset scriptit jossa toimivat kuvat onnistui mutta animaattorit ei.,.. if, ja case.. 
