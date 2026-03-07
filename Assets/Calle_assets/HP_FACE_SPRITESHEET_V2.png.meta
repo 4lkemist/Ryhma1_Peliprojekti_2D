@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: 911be12ed4cb354408a21f43eacfc23c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8343610808607509050
+    second: HP_FACE_SPRITESHEET_V2_0
+  - first:
+      213: -3913114460016178967
+    second: HP_FACE_SPRITESHEET_V2_1
+  - first:
+      213: -7916940375168768547
+    second: HP_FACE_SPRITESHEET_V2_2
+  - first:
+      213: 1697656997691882514
+    second: HP_FACE_SPRITESHEET_V2_3
+  - first:
+      213: -8072986821553147178
+    second: HP_FACE_SPRITESHEET_V2_4
+  - first:
+      213: -8908935319741063013
+    second: HP_FACE_SPRITESHEET_V2_5
+  - first:
+      213: -5244590395983299340
+    second: HP_FACE_SPRITESHEET_V2_6
+  - first:
+      213: -1499119873575918815
+    second: HP_FACE_SPRITESHEET_V2_7
+  - first:
+      213: -5195642834988598402
+    second: HP_FACE_SPRITESHEET_V2_8
+  - first:
+      213: 5814427269476324947
+    second: HP_FACE_SPRITESHEET_V2_9
+  - first:
+      213: -3065065175347656860
+    second: HP_FACE_SPRITESHEET_V2_10
+  - first:
+      213: 8128566652432735952
+    second: HP_FACE_SPRITESHEET_V2_11
+  - first:
+      213: 3108093321595479145
+    second: HP_FACE_SPRITESHEET_V2_12
+  - first:
+      213: 6958498302438001712
+    second: HP_FACE_SPRITESHEET_V2_13
+  - first:
+      213: -6863406946944804120
+    second: HP_FACE_SPRITESHEET_V2_14
+  - first:
+      213: 7857151069782424358
+    second: HP_FACE_SPRITESHEET_V2_15
+  - first:
+      213: -8977081931564112826
+    second: HP_FACE_SPRITESHEET_V2_16
+  - first:
+      213: 8242322975606362739
+    second: HP_FACE_SPRITESHEET_V2_17
+  - first:
+      213: -6005539047509883751
+    second: HP_FACE_SPRITESHEET_V2_18
+  - first:
+      213: -4071912656025994142
+    second: HP_FACE_SPRITESHEET_V2_19
+  - first:
+      213: -6427095090805566577
+    second: HP_FACE_SPRITESHEET_V2_20
+  - first:
+      213: -3110728153076765168
+    second: HP_FACE_SPRITESHEET_V2_21
+  - first:
+      213: 2561723722223911869
+    second: HP_FACE_SPRITESHEET_V2_22
+  - first:
+      213: -2965810916924921901
+    second: HP_FACE_SPRITESHEET_V2_23
+  - first:
+      213: 1852186790884923292
+    second: HP_FACE_SPRITESHEET_V2_24
+  - first:
+      213: -7102022604606379402
+    second: HP_FACE_SPRITESHEET_V2_25
+  - first:
+      213: 6454707594361227548
+    second: HP_FACE_SPRITESHEET_V2_26
+  - first:
+      213: 4797774634067090933
+    second: HP_FACE_SPRITESHEET_V2_27
+  - first:
+      213: 2851266222499079757
+    second: HP_FACE_SPRITESHEET_V2_28
+  - first:
+      213: -4587861907010201745
+    second: HP_FACE_SPRITESHEET_V2_29
+  - first:
+      213: 7351245193704277372
+    second: HP_FACE_SPRITESHEET_V2_30
+  - first:
+      213: -7030389004144276056
+    second: HP_FACE_SPRITESHEET_V2_31
+  - first:
+      213: -1292944481018315649
+    second: HP_FACE_SPRITESHEET_V2_32
+  - first:
+      213: -5040031318861490898
+    second: HP_FACE_SPRITESHEET_V2_33
+  - first:
+      213: -102763326096552360
+    second: HP_FACE_SPRITESHEET_V2_34
+  - first:
+      213: -850656629981166471
+    second: HP_FACE_SPRITESHEET_V2_35
+  - first:
+      213: -7940404189924223164
+    second: HP_FACE_SPRITESHEET_V2_36
+  - first:
+      213: 3376277938920915721
+    second: HP_FACE_SPRITESHEET_V2_37
+  - first:
+      213: -8077375245957333758
+    second: HP_FACE_SPRITESHEET_V2_38
+  - first:
+      213: -4731128460858101247
+    second: HP_FACE_SPRITESHEET_V2_39
+  - first:
+      213: 7552261581640972234
+    second: HP_FACE_SPRITESHEET_V2_40
+  - first:
+      213: -1625499034013276876
+    second: HP_FACE_SPRITESHEET_V2_41
+  - first:
+      213: -6459895254870134122
+    second: HP_FACE_SPRITESHEET_V2_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 794
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a0927f2d57ac370800000000000000
+      internalID: 8343610808607509050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_1
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 806
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e88a459123d1b9c0800000000000000
+      internalID: -3913114460016178967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_2
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 806
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd52e1eaca0612290800000000000000
+      internalID: -7916940375168768547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_3
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 999
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c71e97b0a4f8710800000000000000
+      internalID: 1697656997691882514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_4
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 999
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d23ae0224df6ff80800000000000000
+      internalID: -8072986821553147178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_5
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 999
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9027eb378a1d5480800000000000000
+      internalID: -8908935319741063013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_6
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 999
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc7df662d87737b0800000000000000
+      internalID: -5244590395983299340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_7
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 999
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12367cbea6e023be0800000000000000
+      internalID: -1499119873575918815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_8
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 999
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b73b88e5e55e7b0800000000000000
+      internalID: -5195642834988598402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_9
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 999
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3561b71abcef0b050800000000000000
+      internalID: 5814427269476324947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_10
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 999
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4678bf16673b675d0800000000000000
+      internalID: -3065065175347656860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_11
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 999
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ded65bad487ec070800000000000000
+      internalID: 8128566652432735952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_12
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 999
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964667a986a222b20800000000000000
+      internalID: 3108093321595479145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_13
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 999
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cc9fe965d819060800000000000000
+      internalID: 6958498302438001712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_14
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 979
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea1862eeb740c0a0800000000000000
+      internalID: -6863406946944804120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_15
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 976
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b36fcd4453a0d60800000000000000
+      internalID: 7857151069782424358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_16
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 979
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6442b8dbb8ffa6380800000000000000
+      internalID: -8977081931564112826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_17
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 979
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372de0d931d926270800000000000000
+      internalID: 8242322975606362739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_18
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 979
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9948f641e0a08aca0800000000000000
+      internalID: -6005539047509883751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_19
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 979
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c37256309ad77c0800000000000000
+      internalID: -4071912656025994142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_20
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 979
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8390ee211f5ec6a0800000000000000
+      internalID: -6427095090805566577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_21
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 979
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e6d03e93974d4d0800000000000000
+      internalID: -3110728153076765168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_22
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 979
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db309db17221d8320800000000000000
+      internalID: 2561723722223911869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_23
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 891
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7e6b14fa257d6d0800000000000000
+      internalID: -2965810916924921901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_24
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 891
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97dd50b21a44b910800000000000000
+      internalID: 1852186790884923292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_25
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 891
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a64a9b11c807d90800000000000000
+      internalID: -7102022604606379402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_26
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 891
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19caeacb5ab39950800000000000000
+      internalID: 6454707594361227548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_27
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 545
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdd2f72c9e159240800000000000000
+      internalID: 4797774634067090933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_28
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 536
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46a020d58bb19720800000000000000
+      internalID: 2851266222499079757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_29
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 536
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f675c1237e3a450c0800000000000000
+      internalID: -4587861907010201745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_30
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 628
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c758a8b1e8ed40660800000000000000
+      internalID: 7351245193704277372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_31
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 628
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad0b27037a0f6e90800000000000000
+      internalID: -7030389004144276056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_32
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 628
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cf99648d98e0ee0800000000000000
+      internalID: -1292944481018315649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_33
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 280
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25da6ef7363e0ab0800000000000000
+      internalID: -5040031318861490898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_34
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 296
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ec314ac49e29ef0800000000000000
+      internalID: -102763326096552360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_35
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 296
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97444205d4cd134f0800000000000000
+      internalID: -850656629981166471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_36
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 388
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4471b8695740ec190800000000000000
+      internalID: -7940404189924223164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_37
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 388
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9038e5ca5e2fade20800000000000000
+      internalID: 3376277938920915721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_38
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 388
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dfd23720667ef80800000000000000
+      internalID: -8077375245957333758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_39
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 26
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102ffcf3bb7a75eb0800000000000000
+      internalID: -4731128460858101247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_40
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 26
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac73a8815e50fc860800000000000000
+      internalID: 7552261581640972234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_41
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 26
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435e5e6ad311179e0800000000000000
+      internalID: -1625499034013276876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HP_FACE_SPRITESHEET_V2_42
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 26
+        width: 159
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692fb3fdd77d956a0800000000000000
+      internalID: -6459895254870134122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HP_FACE_SPRITESHEET_V2_0: 8343610808607509050
+      HP_FACE_SPRITESHEET_V2_1: -3913114460016178967
+      HP_FACE_SPRITESHEET_V2_10: -3065065175347656860
+      HP_FACE_SPRITESHEET_V2_11: 8128566652432735952
+      HP_FACE_SPRITESHEET_V2_12: 3108093321595479145
+      HP_FACE_SPRITESHEET_V2_13: 6958498302438001712
+      HP_FACE_SPRITESHEET_V2_14: -6863406946944804120
+      HP_FACE_SPRITESHEET_V2_15: 7857151069782424358
+      HP_FACE_SPRITESHEET_V2_16: -8977081931564112826
+      HP_FACE_SPRITESHEET_V2_17: 8242322975606362739
+      HP_FACE_SPRITESHEET_V2_18: -6005539047509883751
+      HP_FACE_SPRITESHEET_V2_19: -4071912656025994142
+      HP_FACE_SPRITESHEET_V2_2: -7916940375168768547
+      HP_FACE_SPRITESHEET_V2_20: -6427095090805566577
+      HP_FACE_SPRITESHEET_V2_21: -3110728153076765168
+      HP_FACE_SPRITESHEET_V2_22: 2561723722223911869
+      HP_FACE_SPRITESHEET_V2_23: -2965810916924921901
+      HP_FACE_SPRITESHEET_V2_24: 1852186790884923292
+      HP_FACE_SPRITESHEET_V2_25: -7102022604606379402
+      HP_FACE_SPRITESHEET_V2_26: 6454707594361227548
+      HP_FACE_SPRITESHEET_V2_27: 4797774634067090933
+      HP_FACE_SPRITESHEET_V2_28: 2851266222499079757
+      HP_FACE_SPRITESHEET_V2_29: -4587861907010201745
+      HP_FACE_SPRITESHEET_V2_3: 1697656997691882514
+      HP_FACE_SPRITESHEET_V2_30: 7351245193704277372
+      HP_FACE_SPRITESHEET_V2_31: -7030389004144276056
+      HP_FACE_SPRITESHEET_V2_32: -1292944481018315649
+      HP_FACE_SPRITESHEET_V2_33: -5040031318861490898
+      HP_FACE_SPRITESHEET_V2_34: -102763326096552360
+      HP_FACE_SPRITESHEET_V2_35: -850656629981166471
+      HP_FACE_SPRITESHEET_V2_36: -7940404189924223164
+      HP_FACE_SPRITESHEET_V2_37: 3376277938920915721
+      HP_FACE_SPRITESHEET_V2_38: -8077375245957333758
+      HP_FACE_SPRITESHEET_V2_39: -4731128460858101247
+      HP_FACE_SPRITESHEET_V2_4: -8072986821553147178
+      HP_FACE_SPRITESHEET_V2_40: 7552261581640972234
+      HP_FACE_SPRITESHEET_V2_41: -1625499034013276876
+      HP_FACE_SPRITESHEET_V2_42: -6459895254870134122
+      HP_FACE_SPRITESHEET_V2_5: -8908935319741063013
+      HP_FACE_SPRITESHEET_V2_6: -5244590395983299340
+      HP_FACE_SPRITESHEET_V2_7: -1499119873575918815
+      HP_FACE_SPRITESHEET_V2_8: -5195642834988598402
+      HP_FACE_SPRITESHEET_V2_9: 5814427269476324947
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
