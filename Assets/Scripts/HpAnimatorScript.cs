@@ -25,22 +25,22 @@ public class HpAnimatorScript : MonoBehaviour
         healthChangeAnimationController.SetBool("IsLowHp", false);
 
 
-        if (hp >= 100)
+        if (hp >= 90)
         {
             healthChangeAnimationController.SetBool("IsFullHp", true);
             Debug.Log("LIFE_100");
         }
-        else if (hp >= 75)
+        else if (hp >= 70)
         {
             healthChangeAnimationController.SetBool("IsAlmostFullHp", true);
             Debug.Log("LIFE_75");
         }
-        else if (hp >= 50)
+        else if (hp >= 30)
         {
             healthChangeAnimationController.SetBool("IsHalfHp", true);
             Debug.Log("LIFE_50");
         }
-        else if (hp >= 25)
+        else if (hp > 0)
         {
             healthChangeAnimationController.SetBool("IsLessHp", true);
             Debug.Log("LIFE_25");
@@ -48,7 +48,7 @@ public class HpAnimatorScript : MonoBehaviour
         else 
         {
             healthChangeAnimationController.SetBool("IsLowHp", true);
-            Debug.Log("LIFE_Low");
+            Debug.Log("DEAD_ LIFE=0");
         }
     }
 

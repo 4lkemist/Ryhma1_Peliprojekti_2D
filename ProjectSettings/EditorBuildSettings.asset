@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/OliverScene.unity
     guid: 949780cf327ad004bb89ff5ef8ca7b89
   - enabled: 1
+    path: Assets/Scenes/_TestBoss.unity
+    guid: 376d9fd487dcad84ca3afb057161b059
+  - enabled: 1
     path: Assets/Scenes/_MainScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects:
