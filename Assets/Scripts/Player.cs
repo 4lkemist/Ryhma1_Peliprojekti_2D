@@ -73,7 +73,7 @@ public class Player : MonoBehaviour
     {
         
         Flip();
-        HandelInteract();
+        HandleInteract();
     }
 
 
@@ -130,18 +130,22 @@ public class Player : MonoBehaviour
             jumpPressed = false;
             jumpReleased = false;
         }
-        if(jumpReleased)
+        if(jumpReleased && !isGrounded)
         {
             if(rb.linearVelocity.y > 0)
             {
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * jumpCutMultiplier);
             }
             jumpReleased = false;
+            
         }
+
+        jumpPressed = false; 
+
     }
 
 
-    private void HandelInteract()
+    private void HandleInteract()
     {
         if (interactPressed)
         {
