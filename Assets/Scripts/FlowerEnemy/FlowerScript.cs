@@ -12,11 +12,6 @@ public class FlowerScript : MonoBehaviour
         InvokeRepeating("SpawnBall", SpawnTimer, SpawnTimer);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 
     void SpawnBall()
     {

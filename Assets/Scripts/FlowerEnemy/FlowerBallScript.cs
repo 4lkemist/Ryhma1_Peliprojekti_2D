@@ -8,7 +8,7 @@ public class FlowerBallScript : MonoBehaviour
 
      private string playerTag = "Player";
 
-    [SerializeField] private GameManagerUI gameManagerUI;
+    private GameManagerUI gameManagerUI;
     
     void Update()
     {
@@ -18,16 +18,25 @@ public class FlowerBallScript : MonoBehaviour
        
     }
 
-     void OnTriggerEnter2D(Collider2D other)
+    void Start()
     {
-        if (other.CompareTag(playerTag)) 
-        {
-            Debug.Log("HIT PLAYER");
-            gameManagerUI.TakeDamageTrap1();
-        }
+        gameManagerUI = FindFirstObjectByType<GameManagerUI>();
     }
-     void OnCollisionEnter2D(Collision2D collision)
+
+    private void OnCollisionEnter2D(Collision2D collision)
     {
+        if (collision.gameObject.CompareTag(playerTag))
+        {
+            if (gameManagerUI != null)
+            {
+                gameManagerUI.TakeDamageTrap1();
+            }
+
+            Debug.Log("Trap triggered by player!");
+
+            gameManagerUI.TakeDamageTrap1();
+            
+        }
         if (collision.gameObject.name == "TriggerDestroy")
         {
             Debug.Log("FLOWERBALL HIT WALL");

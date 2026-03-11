@@ -199,7 +199,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlowerBallScript
   speed: 5
-  gameManagerUI: {fileID: 0}
 --- !u!50 &2026907718575989479
 Rigidbody2D:
   serializedVersion: 5
@@ -226,7 +225,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 1
 --- !u!58 &8592436478903527414
 CircleCollider2D:
   m_ObjectHideFlags: 0
