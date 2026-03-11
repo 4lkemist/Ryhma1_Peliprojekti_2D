@@ -4,6 +4,7 @@ public class FlowerScript : MonoBehaviour
 {
 
     [SerializeField] private GameObject FlowerBullet;
+    [SerializeField] private GameObject SpawnPoint;
 
     [SerializeField] private float SpawnTimer;
     
@@ -15,6 +16,7 @@ public class FlowerScript : MonoBehaviour
 
     void SpawnBall()
     {
-        var newBall = GameObject.Instantiate(FlowerBullet);
+        Instantiate(FlowerBullet, SpawnPoint.transform.position, Quaternion.identity);
+        //var newBall = GameObject.Instantiate(FlowerBullet);
     }
 }

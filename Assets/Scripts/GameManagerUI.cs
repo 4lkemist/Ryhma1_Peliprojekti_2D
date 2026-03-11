@@ -2,8 +2,9 @@ using UnityEngine;
 
 public class GameManagerUI : MonoBehaviour
 {
+    
 
-
+    [Header("Health")]
     public float Health, MaxHealth; 
 
     [SerializeField]
@@ -58,4 +59,6 @@ public class GameManagerUI : MonoBehaviour
     {
         Instantiate(system, ParticleSpawnPoint.transform.position, Quaternion.identity);
     }
+
+   
 }

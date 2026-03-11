@@ -30,6 +30,7 @@ public class FlowerBallScript : MonoBehaviour
             if (gameManagerUI != null)
             {
                 gameManagerUI.TakeDamageTrap1();
+                Destroy(gameObject);
             }
 
             Debug.Log("Trap triggered by player!");
