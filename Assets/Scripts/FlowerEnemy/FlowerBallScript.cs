@@ -6,12 +6,10 @@ public class FlowerBallScript : MonoBehaviour
     public float speed = 5f;
 
 
-    void Start()
-    {
-        
-    }
+     private string playerTag = "Player";
 
-    // Update is called once per frame
+    [SerializeField] private GameManagerUI gameManagerUI;
+    
     void Update()
     {
         transform.Translate(Vector3.left * speed * Time.deltaTime);
@@ -20,7 +18,15 @@ public class FlowerBallScript : MonoBehaviour
        
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+     void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag(playerTag)) 
+        {
+            Debug.Log("HIT PLAYER");
+            gameManagerUI.TakeDamageTrap1();
+        }
+    }
+     void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.name == "TriggerDestroy")
         {
