@@ -5,8 +5,9 @@ public class HealTriggerScript : MonoBehaviour
 
     [Header("Add Tag who trigger this Heal")]
     [SerializeField] private string playerTag = "Player";
-    [Header("Add GameManager")]
-    [SerializeField] private GameManagerUI gameManagerUI;
+    //[Header("Add GameManager")]
+    //[SerializeField] private GameManagerUI gameManagerUI;
+     // Example of taking damage, replace with actual damage value or method call as needed
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -14,7 +15,7 @@ public class HealTriggerScript : MonoBehaviour
         {
             Debug.Log("Heal triggered by player!");
             
-            gameManagerUI.HealOrb1();
+            GameManager.Instance.Heal(20f); // Example of healing, replace with actual heal value or method call as needed
 
 
         }
