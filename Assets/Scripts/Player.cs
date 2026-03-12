@@ -3,8 +3,10 @@ using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
+    [Header("Components")]
    public Rigidbody2D rb;
    public PlayerInput playerInput;
+   public Animator anim;
 
    [Header("Player Movement")]
    public float speed;
@@ -13,6 +15,7 @@ public class Player : MonoBehaviour
    public float normalGravity;
    public float fallGravity;
    public float jumpGravity;
+   
 
    [Header("Attack")]
    public Transform attackPoint; //position from which the attack will originate
@@ -66,6 +69,7 @@ public class Player : MonoBehaviour
     private void Start()
     {
         rb.gravityScale = normalGravity;
+        anim = GetComponentInChildren<Animator>();
 
     }
 
@@ -93,6 +97,7 @@ public class Player : MonoBehaviour
     {
         float targetSpeed = moveInput.x * speed;
         rb.linearVelocity = new Vector2( targetSpeed, rb.linearVelocity.y);
+        anim.SetBool("IsRunning", moveInput.x != 0);
     }
 
     private void HandleAttack() //handles player attacks, including cooldown and hit detection
@@ -113,7 +118,7 @@ public class Player : MonoBehaviour
 
             attackTimer = attackCooldown; //reset cooldown timer
             // TODO: add attack animation
-            //animatro.SetTrigger("Attack");
+            anim.SetTrigger("Attack");
              
         }
 
@@ -127,6 +132,7 @@ public class Player : MonoBehaviour
         if(jumpPressed && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+            anim.SetTrigger("IsJumping");
             jumpPressed = false;
             jumpReleased = false;
         }
@@ -141,6 +147,8 @@ public class Player : MonoBehaviour
         }
 
         jumpPressed = false; 
+
+        
 
     }
 
@@ -183,11 +191,14 @@ public class Player : MonoBehaviour
         {
             rb.gravityScale = normalGravity;
         }
+
+        anim.SetBool("IsFalling", rb.linearVelocity.y < -0.1f);
     }
 
     void CheckGrounded()
     {
         isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+        anim.SetBool("IsGrounded", isGrounded);
     }
 
     private void TryDash()
