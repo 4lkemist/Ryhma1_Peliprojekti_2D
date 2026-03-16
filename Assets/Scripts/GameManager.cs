@@ -14,17 +14,22 @@ public class GameManager : MonoBehaviour
 
     public Player Player;
 
-    public event System.Action<float, float> OnHealthChanged; // Event to notify listeners when health changes, passing current and max health as parameters
-    public event System.Action OnPlayerDied; // Event to notify listeners when the player dies
-    public event System.Action OnLevelCompleted; // Event to notify listeners when the level is completed
+    [Header("Pause Menu")]
+    [SerializeField] private GameObject pausePanel;
+
+    public event System.Action<float, float> OnHealthChanged;
+    public event System.Action OnPlayerDied;
+    public event System.Action OnLevelCompleted;
+    public event System.Action<bool> OnPauseChanged; // true = paused, false = resumed
 
     
-    public void LoadNextLevel() => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1); // Method to load the next level based on the current scene index
-    public void RestartLevel() => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex); // Method to restart the current level by reloading the active scene
-    public void LoadMainMenu() => SceneManager.LoadScene("MainMenu"); // Method to load the main menu scene by name
+    public void LoadNextLevel() => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1); // Load the next scene in the build index
+    public void RestartLevel() => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex); // Reload the current scene
+    public void LoadMainMenu() => SceneManager.LoadScene("MainMenu"); // Load the main menu scene, make sure to set the correct name in the build settings
+    public void QuitGame() => Application.Quit(); // Quit the application, note that this will not work in the editor, only in a built executable
 
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+   
     private void Awake()
     {
         Instance = this; // Set the singleton instance to this object when it awakens
@@ -53,6 +58,26 @@ public void CompleteLevel()
     CurrentState = Gamestate.LevelComplete;
     OnLevelCompleted?.Invoke();
 }
+
+public void PauseGame()
+    {
+        CurrentState = Gamestate.Paused;
+        Time.timeScale = 0f;
+        if (pausePanel != null) pausePanel.SetActive(true);
+        OnPauseChanged?.Invoke(true);
+    }
+
+    public void ResumeGame()
+    {
+        CurrentState = Gamestate.Playing;
+        Time.timeScale = 1f;
+        if (pausePanel != null) pausePanel.SetActive(false);
+        OnPauseChanged?.Invoke(false);
+    }
+
+    // Wire these to Resume / Main Menu buttons in Inspector (Button → OnClick)
+    public void OnResumeClicked() => ResumeGame();
+    public void OnMainMenuClicked() => LoadMainMenu();
     
        
 

@@ -285,20 +285,58 @@ public void OnMove (InputValue value)
         
     }
 
-    public void OnDash (InputValue value)
+    public void OnDash (InputValue value) //handles dash input, sets dashPressed to true when the dash button is pressed
     {
         if (value.isPressed) dashPressed = true;
         
     }
 
-    public void OnAttack (InputValue value)
+    public void OnAttack (InputValue value) //handles attack input, sets attackPressed to true when the attack button is pressed
     {
         if (value.isPressed) attackPressed = true;
     }
 
-    public void OnInteract (InputValue value)
+    public void OnInteract (InputValue value) //handles interact input, sets interactPressed to true when the interact button is pressed
     {
         if (value.isPressed) interactPressed = true;
+    }
+
+    public void OnPause (InputValue value) // handles pause input, toggles between pausing and resuming the game when the pause button is pressed
+    {
+        if (!value.isPressed) return;
+        if (GameManager.Instance.CurrentState == GameManager.Gamestate.Paused)
+            GameManager.Instance.ResumeGame();
+        else
+            GameManager.Instance.PauseGame();
+    }
+
+    public void ResetState()
+    {
+        // Stop all movement
+        rb.linearVelocity = Vector2.zero;
+        rb.gravityScale = normalGravity;
+
+        // Reset dash
+        isDashing = false;
+        canDash = true;
+        dashTimer = 0f;
+        cooldownTimer = 0f;
+        if (trail != null) { trail.emitting = false; trail.Clear(); }
+
+        // Reset input flags
+        moveInput = Vector2.zero;
+        jumpPressed = false;
+        jumpReleased = false;
+        attackPressed = false;
+        dashPressed = false;
+        interactPressed = false;
+        attackTimer = 0f;
+
+        // Reset animator to idle
+        anim.SetBool("IsRunning", false);
+        anim.SetBool("IsFalling", false);
+        anim.SetBool("IsGrounded", true);
+        anim.Play("idle_1"); // Play the idle animation from the beginning
     }
 
 

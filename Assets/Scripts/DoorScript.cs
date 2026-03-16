@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.SceneManagement; // Scenemanager kiinni jotta p‰‰st‰‰n vaihtaa scenee
 
 public class DoorScript : MonoBehaviour
 {
@@ -14,6 +13,7 @@ public class DoorScript : MonoBehaviour
 
     void NextLevel()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1); // scene seuraava. 
+        GameManager.Instance.LoadNextLevel(); // Kutsutaan GameManagerista metodia joka vaihtaa seuraavaan leveliin
+        GameManager.Instance.CompleteLevel(); // Kutsutaan GameManagerista metodia joka asettaa pelitilan LevelComplete tilaan ja kutsuu OnLevelCompleted tapahtuman
     }
 }

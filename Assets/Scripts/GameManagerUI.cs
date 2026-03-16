@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class GameManagerUI : MonoBehaviour
 {
@@ -12,6 +13,9 @@ public class GameManagerUI : MonoBehaviour
     [SerializeField]
     private HpAnimatorScript _HpAnimatorScript;
 
+    [Header("Death Freeze")]
+    [SerializeField] private float deathFreezeDuration = 0.8f;
+
     [Header("Particle spawn point")]
     [SerializeField]
     private ParticleSystem system;
@@ -19,34 +23,45 @@ public class GameManagerUI : MonoBehaviour
     private GameObject ParticleSpawnPoint;
     void Start()
     {
-        healthBar.SetHealth(MaxHealth);
-        _HpAnimatorScript.TestAnimation(Health);
+        MaxHealth = GameManager.Instance.MaxHealth; // Initialize MaxHealth from GameManager
+        Health = GameManager.Instance.CurrentHealth; // Initialize Health from GameManager
+        healthBar.SetMaxHealth(MaxHealth); // Set the max health on the health bar UI
+        healthBar.SetHealth(Health); // Set the current health on the health bar UI
+        _HpAnimatorScript.TestAnimation(Health); // Initialize the health animation based on the current health
+
+        GameManager.Instance.OnHealthChanged += HandleHealthChanged; // Subscribe to the health changed event to update the UI when health changes
+        GameManager.Instance.OnPlayerDied += HandlePlayerDied; // Subscribe to the player died event to handle player death (e.g., respawn, reset health)
+    } 
+
+    void OnDestroy() 
+    {
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.OnHealthChanged -= HandleHealthChanged; // Unsubscribe from the health changed event
+            GameManager.Instance.OnPlayerDied -= HandlePlayerDied; // Unsubscribe from the player died event
+        }
+    }
+
+    private void HandleHealthChanged(float current, float max)
+    {
+        Health = current; // Update the local Health variable with the current health value from the event
+        MaxHealth = max; // Update the local MaxHealth variable with the max health value from the event
+        healthBar.SetHealth(current); // Update the health bar UI with the new health value
+        _HpAnimatorScript.TestAnimation(current); // Update the health animation based on the new
     }
 
 
-    public void SetHealth(float healthChange)
+    private void HandlePlayerDied()
     {
-        // health , minimum, maximum, muuttuu health lukujen välissä.
-        Health += healthChange;
-        Health = Mathf.Clamp(Health, 0, MaxHealth);
-
-        healthBar.SetHealth(Health);
-
+        StartCoroutine(DeathFreezeRoutine());
     }
 
-    public void TakeDamageTrap1()
+    private IEnumerator DeathFreezeRoutine()
     {
-        SetHealth(-20f);
-       // SpawnParticles();
-        _HpAnimatorScript.TestAnimation(Health);
-
-    }
-
-    public void HealOrb1()
-    {
-        SetHealth(+20f);
-        _HpAnimatorScript.TestAnimation(Health);
-
+        Time.timeScale = 0f; // Freeze everything: physics, animations, movement
+        yield return new WaitForSecondsRealtime(deathFreezeDuration); // Wait in real time while game is frozen
+        Time.timeScale = 1f; // Unfreeze before scene reload
+        GameManager.Instance.RestartLevel(); // Reload the entire level, resets all enemies, objects and player
     }
 
     public void DieFreeze()

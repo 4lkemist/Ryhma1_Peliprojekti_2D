@@ -769,6 +769,7 @@ GameObject:
   - component: {fileID: 559614137}
   - component: {fileID: 559614136}
   - component: {fileID: 559614135}
+  - component: {fileID: 559614138}
   m_Layer: 5
   m_Name: GameManager
   m_TagString: Untagged
@@ -821,6 +822,23 @@ RectTransform:
   m_AnchoredPosition: {x: 85, y: 980}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &559614138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 559614134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f9908174dc9050a792130464c85f970, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  CurrentState: 0
+  MaxHealth: 100
+  CurrentHealth: 0
+  Player: {fileID: 0}
+  pausePanel: {fileID: 0}
 --- !u!1 &577376788
 GameObject:
   m_ObjectHideFlags: 0
@@ -1639,7 +1657,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealTriggerScript
   playerTag: Player
-  gameManagerUI: {fileID: 559614136}
 --- !u!50 &1124375330
 Rigidbody2D:
   serializedVersion: 5
@@ -2460,7 +2477,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrapTriggerScript
   playerTag: Player
-  gameManagerUI: {fileID: 559614136}
 --- !u!50 &1578677651
 Rigidbody2D:
   serializedVersion: 5
