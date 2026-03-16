@@ -49,7 +49,7 @@ public class BackgroundScaler : MonoBehaviour
         lastWidth = Screen.width;
         lastHeight = Screen.height;
 
-
+       
         //palautetaan kuvakoko alkutilaansa
         transform.localScale = Vector3.one; // sama kuin = new(1,1,1,)
 
