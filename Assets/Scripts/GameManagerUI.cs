@@ -15,9 +15,9 @@ public class GameManagerUI : MonoBehaviour
 
     [Header("Particle spawn point")]
     [SerializeField]
-    private ParticleSystem system;
+    private ParticleSystem system; // ei tarvita tehd‰‰n parempi :) 
     [SerializeField]
-    private GameObject ParticleSpawnPoint;
+    private GameObject ParticleSpawnPoint; // ei tarvita tehd‰‰n parempi :) 
     void Start()
     {
         healthBar.SetHealth(MaxHealth);
@@ -35,7 +35,7 @@ public class GameManagerUI : MonoBehaviour
 
     }
 
-    public void TakeDamageTrap1()
+    public void TakeDamageTrap1() // jyrille
     {
         SetHealth(-20f);
        // SpawnParticles();
