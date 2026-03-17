@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class TriggerAreaScript : MonoBehaviour
 {
-
+    //testi tuleeko näkyviin
     [Header("Canvas")]
     [SerializeField]
     public GameObject chatBoxcanvas;

@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/_MainMenu.unity
     guid: 2d3625de26099864fb6c1dedfc823283
   - enabled: 1
+    path: Assets/Scenes/_MainMenu 2 TEST.unity
+    guid: 09aaeb78de101f34083e29c2f3e4758e
+  - enabled: 1
     path: Assets/Scenes/OliverScene.unity
     guid: 949780cf327ad004bb89ff5ef8ca7b89
   - enabled: 1
