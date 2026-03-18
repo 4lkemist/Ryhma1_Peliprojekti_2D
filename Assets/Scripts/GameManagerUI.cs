@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class GameManagerUI : MonoBehaviour
@@ -18,11 +19,20 @@ public class GameManagerUI : MonoBehaviour
     private ParticleSystem system; // ei tarvita tehd‰‰n parempi :) 
     [SerializeField]
     private GameObject ParticleSpawnPoint; // ei tarvita tehd‰‰n parempi :) 
+
+    // List For Powers + UI
+    [Header("Collected Objects")]
+    [SerializeField]
+    private List<GameObject> objects = new List<GameObject>();
+
+
     void Start()
     {
         healthBar.SetHealth(MaxHealth);
         _HpAnimatorScript.TestAnimation(Health);
     }
+
+
 
 
     public void SetHealth(float healthChange)
@@ -54,11 +64,21 @@ public class GameManagerUI : MonoBehaviour
     {
         Debug.Log("DIe");
     }
+    public void AddObject(GameObject obj)
+    {
+        objects.Add(obj);
+        Debug.Log("Object added: " + obj.name);
 
+
+    }
+
+    /* REMOVE ?=
     void SpawnParticles()
     {
         Instantiate(system, ParticleSpawnPoint.transform.position, Quaternion.identity);
     }
+    */
+
 
    
 }
