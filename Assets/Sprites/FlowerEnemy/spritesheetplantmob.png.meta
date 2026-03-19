@@ -1,0 +1,325 @@
+fileFormatVersion: 2
+guid: 472defecf1489e9408e5dc6635dd87e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7763608587975884765
+    second: spritesheetplantmob_0
+  - first:
+      213: 3411276025460713963
+    second: spritesheetplantmob_1
+  - first:
+      213: 6027581452173142286
+    second: spritesheetplantmob_2
+  - first:
+      213: -5440061192511892088
+    second: spritesheetplantmob_3
+  - first:
+      213: 1645606388701968606
+    second: spritesheetplantmob_4
+  - first:
+      213: 5647015650541035949
+    second: spritesheetplantmob_5
+  - first:
+      213: 4928611524071342003
+    second: spritesheetplantmob_6
+  - first:
+      213: -756392730008929122
+    second: spritesheetplantmob_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spritesheetplantmob_0
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 625
+        width: 119
+        height: 244
+      alignment: 9
+      pivot: {x: 0.40201536, y: 0.0441787}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32086826f1f124490800000000000000
+      internalID: -7763608587975884765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheetplantmob_1
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 625
+        width: 180
+        height: 202
+      alignment: 9
+      pivot: {x: 0.1611569, y: 0.060411207}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be96460b879475f20800000000000000
+      internalID: 3411276025460713963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheetplantmob_2
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 625
+        width: 265
+        height: 130
+      alignment: 9
+      pivot: {x: 0.11076292, y: 0.079128794}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09638f256546a350800000000000000
+      internalID: 6027581452173142286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheetplantmob_3
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 625
+        width: 175
+        height: 116
+      alignment: 9
+      pivot: {x: 0.57640207, y: 0.08505723}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885d0f70b250184b0800000000000000
+      internalID: -5440061192511892088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheetplantmob_4
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 194
+        width: 275
+        height: 144
+      alignment: 9
+      pivot: {x: 0.943577, y: 0.15741931}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8b1beaa4e56d610800000000000000
+      internalID: 1645606388701968606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheetplantmob_5
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 194
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.85770816, y: 0.07367725}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1e193a0da3e5e40800000000000000
+      internalID: 5647015650541035949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheetplantmob_6
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 194
+        width: 119
+        height: 244
+      alignment: 9
+      pivot: {x: 0.3944779, y: 0.040502768}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf3b287112f56440800000000000000
+      internalID: 4928611524071342003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheetplantmob_7
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 194
+        width: 133
+        height: 233
+      alignment: 9
+      pivot: {x: 0.35837823, y: 0.049605995}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c3121d1d0c085f0800000000000000
+      internalID: -756392730008929122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 90a9fe5c19376ae42a4b5a718245a48d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spritesheetplantmob_0: -7763608587975884765
+      spritesheetplantmob_1: 3411276025460713963
+      spritesheetplantmob_2: 6027581452173142286
+      spritesheetplantmob_3: -5440061192511892088
+      spritesheetplantmob_4: 1645606388701968606
+      spritesheetplantmob_5: 5647015650541035949
+      spritesheetplantmob_6: 4928611524071342003
+      spritesheetplantmob_7: -756392730008929122
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
