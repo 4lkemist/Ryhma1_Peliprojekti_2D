@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass_Floor (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 5914229131150303318, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_LocalScale.x
       value: 71.340256
@@ -191,7 +195,7 @@ GameObject:
   - component: {fileID: 123185088}
   - component: {fileID: 123185087}
   - component: {fileID: 123185089}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: WoodBlock (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -331,6 +335,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass_Floor
       objectReference: {fileID: 0}
+    - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3370531966873770943, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5914229131150303318, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_LocalScale.x
       value: 156.01988
@@ -457,6 +469,10 @@ PrefabInstance:
     - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_Name
       value: Grass_Floor (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5914229131150303318, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_LocalScale.x
@@ -609,7 +625,7 @@ GameObject:
   - component: {fileID: 403677844}
   - component: {fileID: 403677846}
   - component: {fileID: 403677845}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Dirt_Slope
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -751,7 +767,7 @@ GameObject:
   - component: {fileID: 508625048}
   - component: {fileID: 508625050}
   - component: {fileID: 508625049}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Square (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -889,7 +905,7 @@ GameObject:
   - component: {fileID: 581798339}
   - component: {fileID: 581798338}
   - component: {fileID: 581798337}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Town_Ground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1027,7 +1043,7 @@ GameObject:
   - component: {fileID: 604541996}
   - component: {fileID: 604541995}
   - component: {fileID: 604541997}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: WoodBlock (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1315,6 +1331,86 @@ Transform:
   - {fileID: 508625048}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &653855994
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 92.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539878092023424056, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539878092023424056, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 8963319129517045332, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1896735275}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bbc51795514716e269bac834a4da7693, type: 3}
 --- !u!1 &749624217
 GameObject:
   m_ObjectHideFlags: 0
@@ -1347,7 +1443,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -1476,10 +1572,11 @@ Transform:
   m_GameObject: {fileID: 749624217}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 103.9741, y: -3.6147, z: 0}
-  m_LocalScale: {x: 1.6506, y: 1.6506, z: 1.6506}
+  m_LocalPosition: {x: 103.9741, y: -2.6147, z: 0}
+  m_LocalScale: {x: 1.6506, y: 3.650632, z: 1.6506}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1513190222}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &749624222
@@ -1497,6 +1594,8 @@ MonoBehaviour:
   pointA: {fileID: 928433827}
   pointB: {fileID: 1031612883}
   speed: 3
+  projectile: {fileID: 7347214027202219490, guid: 0ce5c844bf2ab2340920c5c334cb77ad, type: 3}
+  projectilePos: {fileID: 1513190222}
 --- !u!1001 &804305395
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1508,6 +1607,10 @@ PrefabInstance:
     - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_Name
       value: Grass_Floor (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5914229131150303318, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_LocalScale.x
@@ -1675,12 +1778,17 @@ Transform:
   m_GameObject: {fileID: 928433827}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 97, y: -4, z: 0}
+  m_LocalPosition: {x: 97, y: -2.6147, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &933404958 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
+  m_PrefabInstance: {fileID: 653855994}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &944879893
 GameObject:
   m_ObjectHideFlags: 0
@@ -1926,7 +2034,7 @@ Transform:
   m_GameObject: {fileID: 1031612883}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 113, y: -4, z: 0}
+  m_LocalPosition: {x: 113, y: -2.6147, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2125,7 +2233,7 @@ GameObject:
   - component: {fileID: 1230760081}
   - component: {fileID: 1230760080}
   - component: {fileID: 1230760079}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Dirt_Pit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2356,7 +2464,7 @@ GameObject:
   - component: {fileID: 1326649026}
   - component: {fileID: 1326649025}
   - component: {fileID: 1326649027}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: WoodBlock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2634,6 +2742,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass_Floor (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 837824082164822213, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_LocalScale.y
       value: 3.997684
@@ -2710,7 +2822,7 @@ GameObject:
   - component: {fileID: 1440923858}
   - component: {fileID: 1440923857}
   - component: {fileID: 1440923859}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: WoodBlock (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2927,6 +3039,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1513190221
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1513190222}
+  m_Layer: 0
+  m_Name: ProjectilePosition
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1513190222
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1513190221}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.03, y: 0.323, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 749624221}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1564592579
 GameObject:
@@ -3297,7 +3440,7 @@ GameObject:
   - component: {fileID: 1751229349}
   - component: {fileID: 1751229351}
   - component: {fileID: 1751229350}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Dirt_Slope
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3490,7 +3633,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 12
+  orthographic size: 15
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -3514,12 +3657,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1896735272}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 104, y: 2.4, z: -10}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.002295176, y: -1.71538, z: -8.333333}
+  m_LocalScale: {x: 0.8333333, y: 0.8333333, z: 0.8333333}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 933404958}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1896735276
 MonoBehaviour:
@@ -3576,6 +3719,10 @@ PrefabInstance:
     - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_Name
       value: Grass_Floor (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 262850522732249979, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 837824082164822213, guid: 48ad4892d42677444a0135e13dc3629f, type: 3}
       propertyPath: m_LocalScale.y
@@ -8710,6 +8857,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Rock_Obstacle
       objectReference: {fileID: 0}
+    - target: {fileID: 3604516893157650684, guid: 91d5c7a4ee21c704b9d54e891ef523bb, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4215987702437884675, guid: 91d5c7a4ee21c704b9d54e891ef523bb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.6281
@@ -8807,6 +8958,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Thin_Platform_Grass
       objectReference: {fileID: 0}
+    - target: {fileID: 3496274189109740635, guid: 5ebbcb1543769ae4ca314b62635a15c8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8864,6 +9019,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Spikes
       objectReference: {fileID: 0}
+    - target: {fileID: 8324956464166769516, guid: 5ab745f0c5b04154aa022bb71638fde4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8873,7 +9032,6 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1896735275}
   - {fileID: 201338124}
   - {fileID: 804305395}
   - {fileID: 304814488}
@@ -8906,3 +9064,4 @@ SceneRoots:
   - {fileID: 749624221}
   - {fileID: 928433828}
   - {fileID: 1031612884}
+  - {fileID: 653855994}
