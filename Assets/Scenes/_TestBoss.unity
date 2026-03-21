@@ -1048,6 +1048,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6814439450547451458, guid: 5c8f3dd73d80a3e7c84a3764db3c1718, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1464816166}
     - target: {fileID: 7653190357298808523, guid: 5c8f3dd73d80a3e7c84a3764db3c1718, type: 3}
       propertyPath: m_Name
       value: SideKick
@@ -2689,6 +2693,10 @@ PrefabInstance:
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.03999996
+      objectReference: {fileID: 0}
+    - target: {fileID: 1055537622852932865, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1339706617434146849, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
