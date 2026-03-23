@@ -133,7 +133,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ece860687b0e144fb906fdd2e26945f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyProjectile
-  force: 17
+  force: 20
+  lifetime: 3
 --- !u!58 &6945718920466012531
 CircleCollider2D:
   m_ObjectHideFlags: 0

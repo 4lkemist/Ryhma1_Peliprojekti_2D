@@ -8,7 +8,13 @@ public class EnemyProjectile : MonoBehaviour
     private Rigidbody2D rb;
     public float force;
     private float timer;
+    public float lifetime;
 
+
+    // Void Start first finds the player by it's tag called "Player".
+    // Then after that comes the logic that allows the projectile to be shot at the player's position.
+    // We use public float force to determine how fast the projectile travels
+    // You can change the projectile force value in the editor
 
     void Start()
     {
@@ -22,9 +28,12 @@ public class EnemyProjectile : MonoBehaviour
 
     void Update()
     {
+        // This is the lifetime of the projectile. When it reaches the set time limit, it will be destroyed so it doesn't remain forever in the scene
+        // You can change the projectile lifetime in the editor too
+
         timer += Time.deltaTime;
 
-        if(timer > 4)
+        if(timer > lifetime)
         {
             Destroy(gameObject);
         }
@@ -32,7 +41,14 @@ public class EnemyProjectile : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
+        // When the projectile makes contact with the player, or the level terrain it will be destroyed
+
         if(other.gameObject.CompareTag("Player"))
+        {
+            Destroy(gameObject);
+        }
+
+        if (other.gameObject.CompareTag("Terrain"))
         {
             Destroy(gameObject);
         }

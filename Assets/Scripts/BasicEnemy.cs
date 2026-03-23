@@ -8,6 +8,11 @@ public class BasicEnemy : MonoBehaviour
     private Rigidbody2D rb;
     private Transform currentPoint;
     public float speed;
+    public float detection;
+
+    // The 2 publics below, projectile and projectilePos are slots in the enemy inspector view where the wanted projectile, and the projectilePosition
+    // empty gameObject need to be placed
+
     public GameObject projectile;
     public Transform projectilePos;
 
@@ -25,6 +30,12 @@ public class BasicEnemy : MonoBehaviour
 
     void Update()
     {
+        // Below is the Basic Enemy patrol logic
+        // It works simply just by having the enemy patrol between two empty gameObjects called Point A and Point B
+        // I made an EnemyHandler prefab, which comes with Point A and Point B as it's child objects. At first the points and the line between them won't be visible in the scene
+        // when placed. But when you put an enemy there, and set its Point A and Point B points in the editor, the points and the line between them shows up.
+        // I also made a prefab of the said basic enemy
+
         Vector2 point = currentPoint.position - transform.position;
         if (currentPoint == pointB.transform)
         {
@@ -47,7 +58,11 @@ public class BasicEnemy : MonoBehaviour
         float distance = Vector2.Distance(transform.position, player.transform.position);
         Debug.Log(distance);
 
-        if(distance < 20)
+        // Below is the attack logic. When distance value is less than detection, the enemy will stop patrolling and begin firing projectiles at the player
+        // You can adjust the detection value in the editor, which affects from how close / far away the enemy detects the player and starts attacking
+        // When if statements are true, it proceedes to the void shoot section
+
+        if(distance < detection)
         {
             rb.linearVelocity = Vector2.zero;
 
@@ -61,10 +76,18 @@ public class BasicEnemy : MonoBehaviour
         }
     }
 
+    
+    // NOTE! Basic enemy needs an empty child object called ProjectilePosition
+    // This ProjectilePosition shall be set to where you want the projectiles to appear from.
+    // The projectile itself that shoots out of this point has it's own script called EnemyProjectile
+    // Basic Enemy prefab includes ProjectilePosition as it's child object so for this enemy you don't have to make a new one
+
     void shoot()
     {
         Instantiate(projectile, projectilePos.position, Quaternion.identity);
     }
+
+    // OnDrawGizmos logic below is the one that makes the points and the line appear in editor when they're all set up with the enemy
 
     private void OnDrawGizmos()
     {

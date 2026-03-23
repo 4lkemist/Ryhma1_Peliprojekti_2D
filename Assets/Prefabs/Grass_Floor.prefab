@@ -11,9 +11,9 @@ GameObject:
   - component: {fileID: 5914229131150303318}
   - component: {fileID: 9176844710923487151}
   - component: {fileID: 1105955281389214805}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Grass_Floor
-  m_TagString: Untagged
+  m_TagString: Terrain
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -28,7 +28,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -80, y: 30, z: 0}
-  m_LocalScale: {x: 69, y: 1, z: 1}
+  m_LocalScale: {x: 156.01988, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 837824082164822213}
@@ -150,9 +150,9 @@ GameObject:
   - component: {fileID: 837824082164822213}
   - component: {fileID: 5451619668613967901}
   - component: {fileID: 7606426155309519909}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Dirt
-  m_TagString: Untagged
+  m_TagString: Terrain
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
