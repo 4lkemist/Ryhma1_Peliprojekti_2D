@@ -44,6 +44,7 @@ public class TriggerAreaPork : MonoBehaviour
     {
         if (playerInside && Keyboard.current.eKey.wasPressedThisFrame)
         {
+            DogPark.SetActive(true);
             Debug.Log("E pressed inside trigger");
 
             StartCoroutine(ShowPanel());
@@ -53,7 +54,7 @@ public class TriggerAreaPork : MonoBehaviour
 
     IEnumerator ShowPanel()
     {
-        DogPark.SetActive(true);
+        
         yield return new WaitForSeconds(3f);
         DogPark.SetActive(false);
     }

@@ -7,14 +7,18 @@ public class CollectPowerScript : MonoBehaviour
     [SerializeField] private string PlayerTag = "Player";
     [SerializeField] private GameManagerUI gameManager;
     [SerializeField] private ParticleSystem particlesPrefab;
+
  
 
 
+    //script find trigger
+
+   
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag(PlayerTag))
         {
-            gameManager.AddObject(gameObject);
+            gameManager.AddPower();
             Instantiate(particlesPrefab, transform.position, Quaternion.identity);
 
             gameObject.SetActive(false);
