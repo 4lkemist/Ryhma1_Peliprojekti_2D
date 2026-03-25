@@ -1,43 +1,77 @@
 using UnityEngine;
 
-// Marks a trigger zone as a respawn point; updates RespawnManager when the player walks through it
+// ============================================================
+// RespawnPoint.cs — Checkpoint trigger that updates the active respawn position
+//
+// HOW TO SET UP (per checkpoint in the scene):
+//  1. Create a GameObject where you want the checkpoint to be.
+//  2. Attach this script to it — a Collider2D is added automatically.
+//  3. On that Collider2D, tick "Is Trigger" so it doesn't block movement.
+//  4. In the Inspector, choose a Coordination Source:
+//       TransformPosition — respawn at this GameObject's pivot. Easiest option;
+//                           just position the object where you want the player to land.
+//       ColliderPosition  — respawn at the centre of the Collider2D's bounding box.
+//                           Useful when the collider is large and the pivot is at an edge.
+//       Vector3Variable   — respawn at an exact world-space coordinate you type in.
+//                           Good when the spawn position differs from the trigger position.
+//  5. Make sure the player GameObject is tagged "Player" (Edit → Tags & Layers).
+//  6. A RespawnManager must exist in the scene (see RespawnManager.cs).
+//
+// RUNTIME BEHAVIOUR:
+//   When the player walks into the trigger zone, SetRespawnPoint() is called on
+//   RespawnManager.Instance and the active spawn position is updated silently.
+//   Nothing else happens here — the actual teleport is triggered elsewhere
+//   (e.g. when OnPlayerDied fires in GameManager).
+// ============================================================
 [RequireComponent(typeof(Collider2D))]
 public class RespawnPoint : MonoBehaviour
 {
-    // Determines which position value is sent to the RespawnManager
+    // ── Coordinate Source ────────────────────────────────────
+    // Controls which world position is registered as the respawn location
+    // when the player enters this trigger. Choose per-checkpoint in the Inspector.
     private enum CordinationSource
     {
-        TransformPosition, // Uses the GameObject's transform.position — simplest option, works for most cases
-        ColliderPosition,  // Uses the Collider2D's bounding-box centre — useful when the collider area matters more than the pivot
-        Vector3Variable    // Uses a manually specified world-space position set in the Inspector or via code
+        TransformPosition, // Use this GameObject's transform.position (default, simplest)
+        ColliderPosition,  // Use the Collider2D bounding-box centre (good for large triggers)
+        Vector3Variable    // Use the custom _respawnCoordinates value set in the Inspector
     }
 
-    // Which source to use, configurable per-instance in the Inspector
     [SerializeField] private CordinationSource _coordinationSource;
-    // Custom respawn world position — only read when _coordinationSource is Vector3Variable
+
+    // Only used when _coordinationSource is set to Vector3Variable.
+    // Enter the exact world-space X/Y/Z where the player should respawn.
     [SerializeField] private Vector3 _respawnCoordinates;
 
-    // Called when another collider enters this trigger zone
+    // ─────────────────────────────────────────────────────────
+    // Trigger Detection
+    // ─────────────────────────────────────────────────────────
+
+    // Fires when any collider enters the trigger zone.
+    // Only acts on the Player tag — all other objects are ignored.
     private void OnTriggerEnter2D(Collider2D other)
     {
-        // Ignore anything that isn't the player
         if (!other.CompareTag("Player"))
-            return;
+            return; // Not the player — do nothing
 
-        // Update the active respawn point using the configured coordinate source
+        // Determine the respawn position based on the chosen source and
+        // pass it to RespawnManager so it becomes the active checkpoint.
         switch (_coordinationSource)
         {
             default:
             case CordinationSource.TransformPosition:
-                // Snap respawn to this GameObject's pivot position
+                // Simplest: place this GameObject where you want the player to respawn.
                 RespawnManager.Instance.SetRespawnPoint(transform.position);
                 break;
+
             case CordinationSource.ColliderPosition:
-                // Snap respawn to the centre of the attached collider's bounds
+                // Useful when the trigger collider is wide (e.g. a floor section)
+                // and you want the player to respawn at its geometric centre.
                 RespawnManager.Instance.SetRespawnPoint(GetComponent<Collider2D>().bounds.center);
                 break;
+
             case CordinationSource.Vector3Variable:
-                // Snap respawn to the custom coordinates set in the Inspector
+                // Use this when the respawn spot must be somewhere other than
+                // the trigger itself (e.g. trigger is a door, spawn is inside the room).
                 RespawnManager.Instance.SetRespawnPoint(_respawnCoordinates);
                 break;
         }
