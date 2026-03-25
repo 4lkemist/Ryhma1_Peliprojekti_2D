@@ -1,20 +1,11 @@
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement;
-
-/*
- * Player Health Control
- * HP animation control
- * collectable power slots.
-
-*/
+using System.Collections;
 
 public class GameManagerUI : MonoBehaviour
 {
 
 
-    [Header("Health")]
-    public float Health, MaxHealth;
+    public float Health, MaxHealth; 
 
     [SerializeField]
     private HealthBarUI healthBar;
@@ -22,70 +13,64 @@ public class GameManagerUI : MonoBehaviour
     [SerializeField]
     private HpAnimatorScript _HpAnimatorScript;
 
-    
-    // List For Powers + UI
-    [Header("Collected Objects")]
+    [Header("Death Freeze")]
+    [SerializeField] private float deathFreezeDuration = 0.8f;
+
+    [Header("Particle spawn point")]
     [SerializeField]
-    private GameObject[] slots;
-    private int currentIndex = 0;
-
-
+    private ParticleSystem system;
+    [SerializeField]
+    private GameObject ParticleSpawnPoint;
     void Start()
     {
-        healthBar.SetHealth(MaxHealth);
-        _HpAnimatorScript.TestAnimation(Health);
+        MaxHealth = GameManager.Instance.MaxHealth; // Initialize MaxHealth from GameManager
+        Health = GameManager.Instance.CurrentHealth; // Initialize Health from GameManager
+        healthBar.SetMaxHealth(MaxHealth); // Set the max health on the health bar UI
+        healthBar.SetHealth(Health); // Set the current health on the health bar UI
+        _HpAnimatorScript.TestAnimation(Health); // Initialize the health animation based on the current health
 
-        // Turn powers off on start
-        for (int i = 0; i < slots.Length; i++)
+        GameManager.Instance.OnHealthChanged += HandleHealthChanged; // Subscribe to the health changed event to update the UI when health changes
+        GameManager.Instance.OnPlayerDied += HandlePlayerDied; // Subscribe to the player died event to handle player death (e.g., respawn, reset health)
+    } 
+
+    void OnDestroy() 
+    {
+        if (GameManager.Instance != null)
         {
-            slots[i].SetActive(false);
+            GameManager.Instance.OnHealthChanged -= HandleHealthChanged; // Unsubscribe from the health changed event
+            GameManager.Instance.OnPlayerDied -= HandlePlayerDied; // Unsubscribe from the player died event
         }
     }
 
-
-
-
-    public void SetHealth(float healthChange)
+    private void HandleHealthChanged(float current, float max)
     {
-        // health , minimum, maximum, muuttuu health lukujen välissä.
-        Health += healthChange;
-        Health = Mathf.Clamp(Health, 0, MaxHealth);
-
-        healthBar.SetHealth(Health);
-
+        Health = current; // Update the local Health variable with the current health value from the event
+        MaxHealth = max; // Update the local MaxHealth variable with the max health value from the event
+        healthBar.SetHealth(current); // Update the health bar UI with the new health value
+        _HpAnimatorScript.TestAnimation(current); // Update the health animation based on the new
     }
 
-    public void TakeDamageTrap1() // jyrille
-    {
-        SetHealth(-20f);
-        // SpawnParticles();
-        _HpAnimatorScript.TestAnimation(Health);
 
+    private void HandlePlayerDied()
+    {
+        StartCoroutine(DeathFreezeRoutine());
     }
 
-    public void HealOrb1()
+    private IEnumerator DeathFreezeRoutine()
     {
-        SetHealth(+20f);
-        _HpAnimatorScript.TestAnimation(Health);
-
+        Time.timeScale = 0f; // Freeze everything: physics, animations, movement
+        yield return new WaitForSecondsRealtime(deathFreezeDuration); // Wait in real time while game is frozen
+        Time.timeScale = 1f; // Unfreeze before scene reload
+        GameManager.Instance.RestartLevel(); // Reload the entire level, resets all enemies, objects and player
     }
 
     public void DieFreeze()
     {
         Debug.Log("DIe");
     }
-    public void AddPower()
+
+    void SpawnParticles()
     {
-        if (currentIndex >= slots.Length)
-        {
-            Debug.Log("Slots full!");
-            return;
-        }
-
-        slots[currentIndex].SetActive(true);
-        currentIndex++;
-
-
-
+        Instantiate(system, ParticleSpawnPoint.transform.position, Quaternion.identity);
     }
 }

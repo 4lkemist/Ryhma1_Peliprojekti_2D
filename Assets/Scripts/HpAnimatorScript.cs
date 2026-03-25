@@ -3,7 +3,7 @@ using UnityEngine;
 public class HpAnimatorScript : MonoBehaviour
 {
     private Animator healthChangeAnimationController;
-    private GameManagerUI gameManagerUI;
+    //private GameManagerUI gameManagerUI;
     
 
     private void Awake()
@@ -15,7 +15,7 @@ public class HpAnimatorScript : MonoBehaviour
     {
         if (healthChangeAnimationController == null)
         {
-            Debug.LogError("Animator puuttuu tai ERROR lisää Animator samaan objektiin tai assignaa Inspectorissa.");
+            Debug.LogError("Animator puuttuu tai ERROR lisï¿½ï¿½ Animator samaan objektiin tai assignaa Inspectorissa.");
         }
 
         healthChangeAnimationController.SetBool("IsFullHp", false);
