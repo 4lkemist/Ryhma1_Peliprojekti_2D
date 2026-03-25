@@ -3,6 +3,8 @@ using UnityEngine.EventSystems;
 
 public class SlimeControl : MonoBehaviour
 {
+    [Header("Add Gamemanager")]
+    [SerializeField] private GameManagerUI gameManagerUI;
 
     [Header("Monster Behavior")]
     [SerializeField]
@@ -15,10 +17,10 @@ public class SlimeControl : MonoBehaviour
 
 
 
+    
 
     private string playerTag = "Player";
 
-    private GameManagerUI gameManagerUI;
     private Rigidbody2D rb;
     private Animator animator;
 
@@ -27,6 +29,7 @@ public class SlimeControl : MonoBehaviour
 
     void Start()
     {
+        
         animator = GetComponent<Animator>();
 
         currentTarget = pointA;
