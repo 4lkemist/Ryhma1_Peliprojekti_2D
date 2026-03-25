@@ -1,10 +1,20 @@
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+
+/*
+ * Player Health Control
+ * HP animation control
+ * collectable power slots.
+
+*/
 
 public class GameManagerUI : MonoBehaviour
 {
 
 
-    public float Health, MaxHealth; 
+    [Header("Health")]
+    public float Health, MaxHealth;
 
     [SerializeField]
     private HealthBarUI healthBar;
@@ -12,16 +22,27 @@ public class GameManagerUI : MonoBehaviour
     [SerializeField]
     private HpAnimatorScript _HpAnimatorScript;
 
-    [Header("Particle spawn point")]
+    
+    // List For Powers + UI
+    [Header("Collected Objects")]
     [SerializeField]
-    private ParticleSystem system;
-    [SerializeField]
-    private GameObject ParticleSpawnPoint;
+    private GameObject[] slots;
+    private int currentIndex = 0;
+
+
     void Start()
     {
         healthBar.SetHealth(MaxHealth);
         _HpAnimatorScript.TestAnimation(Health);
+
+        // Turn powers off on start
+        for (int i = 0; i < slots.Length; i++)
+        {
+            slots[i].SetActive(false);
+        }
     }
+
+
 
 
     public void SetHealth(float healthChange)
@@ -34,10 +55,10 @@ public class GameManagerUI : MonoBehaviour
 
     }
 
-    public void TakeDamageTrap1()
+    public void TakeDamageTrap1() // jyrille
     {
         SetHealth(-20f);
-       // SpawnParticles();
+        // SpawnParticles();
         _HpAnimatorScript.TestAnimation(Health);
 
     }
@@ -53,9 +74,18 @@ public class GameManagerUI : MonoBehaviour
     {
         Debug.Log("DIe");
     }
-
-    void SpawnParticles()
+    public void AddPower()
     {
-        Instantiate(system, ParticleSpawnPoint.transform.position, Quaternion.identity);
+        if (currentIndex >= slots.Length)
+        {
+            Debug.Log("Slots full!");
+            return;
+        }
+
+        slots[currentIndex].SetActive(true);
+        currentIndex++;
+
+
+
     }
 }
