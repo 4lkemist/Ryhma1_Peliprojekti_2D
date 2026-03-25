@@ -2,6 +2,12 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+/*
+ * Player Health Control
+ * HP animation control
+ * collectable power slots.
+
+*/
 
 public class GameManagerUI : MonoBehaviour
 {
@@ -16,15 +22,7 @@ public class GameManagerUI : MonoBehaviour
     [SerializeField]
     private HpAnimatorScript _HpAnimatorScript;
 
-    /*
-    [Header("Particle spawn point")]
-    [SerializeField]
-    private ParticleSystem system; // ei tarvita tehd‰‰n parempi :) 
-    [SerializeField]
-    private GameObject ParticleSpawnPoint; // ei tarvita tehd‰‰n parempi :) 
-    */
-
-
+    
     // List For Powers + UI
     [Header("Collected Objects")]
     [SerializeField]

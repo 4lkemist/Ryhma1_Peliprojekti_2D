@@ -501,70 +501,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!1001 &300314261
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -6.24
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.49
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6539878092023424056, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_Name
-      value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 6539878092023424056, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      propertyPath: m_TagString
-      value: Player
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 519420032}
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: bbc51795514716e269bac834a4da7693, type: 3}
 --- !u!1 &436872864
 GameObject:
   m_ObjectHideFlags: 0
@@ -1206,11 +1142,11 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.3, y: -1.45, z: -10}
+  m_LocalPosition: {x: -6.54, y: 1.04, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1726190610}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &574224740
 GameObject:
@@ -3397,11 +3333,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1411891339}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &1726190610 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
-  m_PrefabInstance: {fileID: 300314261}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1727360114
 GameObject:
   m_ObjectHideFlags: 0
@@ -4597,7 +4528,6 @@ SceneRoots:
   - {fileID: 2105503691}
   - {fileID: 2061107040}
   - {fileID: 1307591610}
-  - {fileID: 300314261}
   - {fileID: 1618912282}
   - {fileID: 221695944}
   - {fileID: 436872867}
@@ -4614,3 +4544,4 @@ SceneRoots:
   - {fileID: 643877142}
   - {fileID: 589344849}
   - {fileID: 1215003584}
+  - {fileID: 519420032}
