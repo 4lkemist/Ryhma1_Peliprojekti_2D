@@ -4,7 +4,7 @@ using UnityEngine.EventSystems;
 public class SlimeControl : MonoBehaviour
 {
     [Header("Add Gamemanager")]
-    [SerializeField] private GameManagerUI gameManagerUI;
+    [SerializeField] private GameManager gameManager;
 
     [Header("Monster Behavior")]
     [SerializeField]
@@ -70,7 +70,7 @@ public class SlimeControl : MonoBehaviour
         if (collision.gameObject.CompareTag(playerTag))
         {
             Debug.Log("HIT PLAYER"); // remove later
-            gameManagerUI.TakeDamageTrap1();
+            gameManager.TakeDamage(10f);
         }
 
       

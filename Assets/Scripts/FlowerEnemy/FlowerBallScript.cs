@@ -7,7 +7,7 @@ public class FlowerBallScript : MonoBehaviour
 
     private string playerTag = "Player";
 
-    private GameManagerUI gameManagerUI;
+    private GameManager gameManager;
     private bool bulletType;
 
     private Rigidbody2D rb;
@@ -18,7 +18,7 @@ public class FlowerBallScript : MonoBehaviour
     void Start()
     {
 
-        gameManagerUI = FindFirstObjectByType<GameManagerUI>();
+        gameManager = FindFirstObjectByType<GameManager>();
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -51,7 +51,7 @@ public class FlowerBallScript : MonoBehaviour
         if (collision.gameObject.CompareTag(playerTag))
         {
 
-            gameManagerUI.TakeDamageTrap1();
+            gameManager.TakeDamage(10f); // How much damage. 
             Destroy(gameObject);
 
         }

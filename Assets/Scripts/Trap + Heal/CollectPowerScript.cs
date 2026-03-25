@@ -18,7 +18,7 @@ public class CollectPowerScript : MonoBehaviour
     {
         if (other.CompareTag(PlayerTag))
         {
-            gameManager.AddPower();
+           //  gameManager.AddPower(); --->>> FIX OLIVER
             Instantiate(particlesPrefab, transform.position, Quaternion.identity);
 
             gameObject.SetActive(false);
