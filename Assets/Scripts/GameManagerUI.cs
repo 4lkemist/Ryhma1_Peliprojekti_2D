@@ -16,11 +16,7 @@ public class GameManagerUI : MonoBehaviour
     [Header("Death Freeze")]
     [SerializeField] private float deathFreezeDuration = 0.8f;
 
-    [Header("Particle spawn point")]
-    [SerializeField]
-    private ParticleSystem system;
-    [SerializeField]
-    private GameObject ParticleSpawnPoint;
+   
     void Start()
     {
         MaxHealth = GameManager.Instance.MaxHealth; // Initialize MaxHealth from GameManager
@@ -69,8 +65,5 @@ public class GameManagerUI : MonoBehaviour
         Debug.Log("DIe");
     }
 
-    void SpawnParticles()
-    {
-        Instantiate(system, ParticleSpawnPoint.transform.position, Quaternion.identity);
-    }
+
 }

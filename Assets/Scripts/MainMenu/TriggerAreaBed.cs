@@ -29,7 +29,10 @@ public class TriggerAreaBed : MonoBehaviour
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
-        BedPanel.SetActive(false);
+
+        if (BedPanel != null)
+            BedPanel.SetActive(false);
+
         playerInside = false;
     }
 
@@ -39,7 +42,14 @@ public class TriggerAreaBed : MonoBehaviour
         {
             Debug.Log("E pressed inside trigger");
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+
+            
         }
+        if (BedPanel != null)
+        {
+            Debug.Log("BEDPanelNull");
+        }
+        
     }
 
 }
