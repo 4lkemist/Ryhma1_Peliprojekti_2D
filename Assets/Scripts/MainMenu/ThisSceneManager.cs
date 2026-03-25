@@ -35,6 +35,7 @@ public class ThisSceneManager : MonoBehaviour
 
     void Start()
     {
+        
         // Get lights from player and global light
         light2D = globalLight.GetComponent<Light2D>();
         PlayerLight2D = playerLight.GetComponent<Light2D>();

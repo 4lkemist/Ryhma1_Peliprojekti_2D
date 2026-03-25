@@ -1146,7 +1146,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectFollowCursor
   particlePrefab: {fileID: 8337459436628723541, guid: f249e20297608334aa3a1e3d257f6f46, type: 3}
   maxParticles: 6
-  spawnDelay: 0.05
+  spawnDelay: 0.01
 --- !u!1 &609585148
 GameObject:
   m_ObjectHideFlags: 0
