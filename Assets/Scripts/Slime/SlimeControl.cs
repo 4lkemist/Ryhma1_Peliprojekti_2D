@@ -1,7 +1,8 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class SlimeControl : MonoBehaviour
+public class SlimeControl : MonoBehaviour, IDamageable
+
 {
     [Header("Add Gamemanager")]
     [SerializeField] private GameManager gameManager;
@@ -10,10 +11,16 @@ public class SlimeControl : MonoBehaviour
     [SerializeField]
     private float speed = 5f;
 
+    [Header("Health")]
+    public int MaxHealth = 3;
+    private int currentHealth;
+
     [Header("Spot for A and B - monster move area")]
     [SerializeField] private Transform pointA;
     [SerializeField] private Transform pointB;
     private float moveDirection = -1f; // 
+
+
 
 
 
@@ -31,7 +38,7 @@ public class SlimeControl : MonoBehaviour
     {
         
         animator = GetComponent<Animator>();
-
+        currentHealth = MaxHealth;
         currentTarget = pointA;
         
     }
@@ -49,6 +56,14 @@ public class SlimeControl : MonoBehaviour
         }
     }
 
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log($"{gameObject.name} took {damage} damage. Health: {currentHealth}/{MaxHealth}");
+
+        // Destroy the enemy when health reaches zero
+        if (currentHealth <= 0) Destroy(gameObject);
+    }
     private void SwitchDirection()
     {
         // Change target (A / B)
