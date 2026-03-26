@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class FlowerScript : MonoBehaviour
+public class FlowerScript : MonoBehaviour, IDamageable
 {
 
     [SerializeField] private GameObject FlowerBullet;
@@ -13,13 +13,17 @@ public class FlowerScript : MonoBehaviour
     [Header("Here Ball Types, false : normal | true : fire")]
     [SerializeField] public bool bulletType = false;
 
+    [Header("Health")]
+    public int MaxHealth = 3;
+    private int currentHealth;
+
 
     private Animator animator;
     void Start()
     {
         animator = GetComponent<Animator>();
+        currentHealth = MaxHealth;
 
-        
         InvokeRepeating("SpawnBall", SpawnDelay, SpawnTimer);
         
        
@@ -30,8 +34,7 @@ public class FlowerScript : MonoBehaviour
     {
 
         animator.SetTrigger("IsAttackFlower");
-        
-        //var newBall = GameObject.Instantiate(FlowerBullet);
+
     }
 
     public void ShootBullet()
@@ -44,9 +47,27 @@ public class FlowerScript : MonoBehaviour
         bulletScript.SetBulletType(bulletType);
     }
 
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log($"{gameObject.name} took {damage} damage. Health: {currentHealth}/{MaxHealth}");
+
+        // Destroy the enemy when health reaches zero
+        if (currentHealth <= 0) Destroy(gameObject);
+    }
+
+
+
+
+
+
+
     public void BulletType()
     {
         bulletType = false;
     }
+
+
+
 
 }
