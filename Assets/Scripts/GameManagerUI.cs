@@ -4,9 +4,10 @@ using System.Collections;
 public class GameManagerUI : MonoBehaviour
 {
 
+    // Current and maximum health values used for UI display
+    public float Health, MaxHealth;
 
-    public float Health, MaxHealth; 
-
+    // Reference to the health bar UI script
     [SerializeField]
     private HealthBarUI healthBar;
 
@@ -60,7 +61,7 @@ public class GameManagerUI : MonoBehaviour
         GameManager.Instance.RestartLevel(); // Reload the entire level, resets all enemies, objects and player
     }
 
-    public void DieFreeze()
+    public void DieFreeze() // when we do die mechanic for player, we add it maybe here? - jyri/oliver
     {
         Debug.Log("DIe");
     }

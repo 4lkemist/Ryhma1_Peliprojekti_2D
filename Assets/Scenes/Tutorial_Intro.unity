@@ -1784,6 +1784,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3536210523001074332, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: enemyLayers.m_Bits
+      value: 256
+      objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.2
@@ -9997,6 +10001,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Basic_Enemy
       objectReference: {fileID: 0}
+    - target: {fileID: 2120558702505545648, guid: fbc36f80095f786408fd758f29bf64a9, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3019634049623804037, guid: fbc36f80095f786408fd758f29bf64a9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 103.9741
@@ -10173,6 +10181,8 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1456337452}
+  - {fileID: 1340026512}
+  - {fileID: 653855994}
   - {fileID: 201338124}
   - {fileID: 804305395}
   - {fileID: 304814488}
@@ -10202,9 +10212,7 @@ SceneRoots:
   - {fileID: 1230760081}
   - {fileID: 1360133470}
   - {fileID: 1941948355}
-  - {fileID: 653855994}
   - {fileID: 6276979128505262379}
   - {fileID: 7519510140641155867}
   - {fileID: 688780370}
   - {fileID: 1073527974}
-  - {fileID: 1340026512}

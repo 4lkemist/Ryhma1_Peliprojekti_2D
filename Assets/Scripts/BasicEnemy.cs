@@ -1,8 +1,13 @@
 using System.Threading;
 using UnityEngine;
 
-public class BasicEnemy : MonoBehaviour
+public class BasicEnemy : MonoBehaviour, IDamageable
 {
+    // Health values for this enemy
+    [Header("Health")]
+    public int MaxHealth = 3;
+    private int currentHealth;
+
     public GameObject pointA;
     public GameObject pointB;
     private Rigidbody2D rb;
@@ -19,10 +24,13 @@ public class BasicEnemy : MonoBehaviour
     private float timer;
     private GameObject player;
 
+
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         currentPoint = pointB.transform;
+        currentHealth = MaxHealth; // Set current health to maximum at start
 
         player = GameObject.FindGameObjectWithTag("Player");
     }
@@ -85,6 +93,15 @@ public class BasicEnemy : MonoBehaviour
     void shoot()
     {
         Instantiate(projectile, projectilePos.position, Quaternion.identity);
+    }
+
+    public void TakeDamage(int damage) // Called when this enemy receives damage
+    {
+        currentHealth -= damage;
+        Debug.Log($"{gameObject.name} took {damage} damage. Health: {currentHealth}/{MaxHealth}");
+
+        // Destroy the enemy when health reaches zero
+        if (currentHealth <= 0) Destroy(gameObject);
     }
 
     // OnDrawGizmos logic below is the one that makes the points and the line appear in editor when they're all set up with the enemy

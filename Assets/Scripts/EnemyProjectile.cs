@@ -10,6 +10,9 @@ public class EnemyProjectile : MonoBehaviour
     private float timer;
     public float lifetime;
 
+    // Reference to GameManager (used to damage player)
+    private GameManager gameManager;
+
 
     // Void Start first finds the player by it's tag called "Player".
     // Then after that comes the logic that allows the projectile to be shot at the player's position.
@@ -18,6 +21,7 @@ public class EnemyProjectile : MonoBehaviour
 
     void Start()
     {
+        gameManager = FindFirstObjectByType<GameManager>();
         rb = GetComponent<Rigidbody2D>();
         player = GameObject.FindGameObjectWithTag("Player");
 
@@ -45,6 +49,7 @@ public class EnemyProjectile : MonoBehaviour
 
         if(other.gameObject.CompareTag("Player"))
         {
+            gameManager.TakeDamage(10f); // How much damage.
             Destroy(gameObject);
         }
 

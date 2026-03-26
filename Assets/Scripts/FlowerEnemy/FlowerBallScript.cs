@@ -3,11 +3,13 @@ using UnityEngine;
 public class FlowerBallScript : MonoBehaviour
 {
     [SerializeField]
-    public float speed = 5f;
+    public float speed = 5f; // speed of the projectile
 
     private string playerTag = "Player";
 
+    // Reference to GameManager (used to damage player)
     private GameManager gameManager;
+    // Determines bullet type (normal / fire)
     private bool bulletType;
 
     private Rigidbody2D rb;
@@ -17,9 +19,20 @@ public class FlowerBallScript : MonoBehaviour
 
     void Start()
     {
-
+        // Find GameManager in the scene
         gameManager = FindFirstObjectByType<GameManager>();
+        // Get Rigidbody2D component from this object
         rb = GetComponent<Rigidbody2D>();
+
+        if (gameManager == null)
+        {
+            Debug.LogError("GameManager not found in scene!");
+        }
+
+        if (rb == null)
+        {
+            Debug.LogError("Rigidbody2D missing from bullet prefab!");
+        }
     }
 
     void Update()
@@ -65,7 +78,7 @@ public class FlowerBallScript : MonoBehaviour
 
     }
 
-    public void SetBulletType(bool type)
+    public void SetBulletType(bool type) // Called from FlowerScript to set bullet type(normal or fire)
     {
         bulletType = type;
     }
