@@ -1,5 +1,5 @@
-using UnityEngine;
 using System.Collections;
+using UnityEngine;
 
 public class GameManagerUI : MonoBehaviour
 {
@@ -17,7 +17,12 @@ public class GameManagerUI : MonoBehaviour
     [Header("Death Freeze")]
     [SerializeField] private float deathFreezeDuration = 0.8f;
 
-   
+    [Header("Collected Power UI Slots")]
+    [SerializeField] private GameObject[] powerSlots; // Array of UI elements (icons) shown on Canvas
+
+    private int currentIndex = 0; // Keeps track of which slot should be activated next
+
+
     void Start()
     {
         MaxHealth = GameManager.Instance.MaxHealth; // Initialize MaxHealth from GameManager
@@ -26,11 +31,17 @@ public class GameManagerUI : MonoBehaviour
         healthBar.SetHealth(Health); // Set the current health on the health bar UI
         _HpAnimatorScript.TestAnimation(Health); // Initialize the health animation based on the current health
 
+        // Disable all UI power icons at the start of the game
+        for (int i = 0; i < powerSlots.Length; i++)
+        {
+            powerSlots[i].SetActive(false);
+        }
+
         GameManager.Instance.OnHealthChanged += HandleHealthChanged; // Subscribe to the health changed event to update the UI when health changes
         GameManager.Instance.OnPlayerDied += HandlePlayerDied; // Subscribe to the player died event to handle player death (e.g., respawn, reset health)
-    } 
+    }
 
-    void OnDestroy() 
+    void OnDestroy()
     {
         if (GameManager.Instance != null)
         {
@@ -66,5 +77,21 @@ public class GameManagerUI : MonoBehaviour
         Debug.Log("DIe");
     }
 
+    public void AddPowerToUI()
+    {
+        // Check if there is still space in the array
+        if (currentIndex < powerSlots.Length)
+        {
+            // Activate the next UI slot (show icon on Canvas)
+            powerSlots[currentIndex].SetActive(true);
 
+            // Move to next index for future pickups
+            currentIndex++;
+        }
+        else
+        {
+            // All slots already used
+            Debug.Log("All power UI slots are already active.");
+        }
+    }
 }

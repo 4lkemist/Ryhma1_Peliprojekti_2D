@@ -374,11 +374,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -41.632446
+      value: -41.634186
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.021607
+      value: 2.0655925
       objectReference: {fileID: 0}
     - target: {fileID: 1055537622852932865, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: layers.Array.size
@@ -430,11 +430,11 @@ PrefabInstance:
       objectReference: {fileID: 2124066201}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -73.410706
+      value: -57.6907
       objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.0272301
+      value: 2.06277
       objectReference: {fileID: 0}
     - target: {fileID: 5621989525144252306, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_Name
@@ -1708,6 +1708,7 @@ MonoBehaviour:
   healthBar: {fileID: 499675731}
   _HpAnimatorScript: {fileID: 941923615}
   deathFreezeDuration: 0.8
+  powerSlots: []
 --- !u!222 &664635758
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1716,6 +1717,16 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 664635753}
   m_CullTransparentMesh: 1
+--- !u!1 &813553531 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7902129606275365906, guid: bcde33d653ce5d1468f22121115ff5ac, type: 3}
+  m_PrefabInstance: {fileID: 1703460773496783457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &837654746 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1551788756356030957, guid: bcde33d653ce5d1468f22121115ff5ac, type: 3}
+  m_PrefabInstance: {fileID: 1703460773496783457}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &929642804
 GameObject:
   m_ObjectHideFlags: 0
@@ -2071,8 +2082,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollectPowerScript
   PlayerTag: Player
-  gameManager: {fileID: 664635755}
+  gameManagerUI: {fileID: 1626112193}
   particlesPrefab: {fileID: 2003819710671066861, guid: f8d95d6c6f9fc9a4a942c3823c8c7332, type: 3}
+  destroyOnCollect: 1
 --- !u!60 &1048094674
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -2488,6 +2500,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 591211806}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1231264273 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8943499536291896590, guid: bcde33d653ce5d1468f22121115ff5ac, type: 3}
+  m_PrefabInstance: {fileID: 1703460773496783457}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1317992626
 GameObject:
   m_ObjectHideFlags: 0
@@ -2769,8 +2786,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollectPowerScript
   PlayerTag: Player
-  gameManager: {fileID: 664635755}
+  gameManagerUI: {fileID: 1626112193}
   particlesPrefab: {fileID: 2003819710671066861, guid: f8d95d6c6f9fc9a4a942c3823c8c7332, type: 3}
+  destroyOnCollect: 1
 --- !u!60 &1611922244
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -3057,6 +3075,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f9908174dc9050a792130464c85f970, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+--- !u!114 &1626112193 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
+  m_PrefabInstance: {fileID: 2004047325}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8306c1dee8b9f9439f079243e9c49ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManagerUI
 --- !u!1 &1727360114
 GameObject:
   m_ObjectHideFlags: 0
@@ -3849,6 +3878,22 @@ PrefabInstance:
       propertyPath: _HpAnimatorScript
       value: 
       objectReference: {fileID: 941923615}
+    - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
+      propertyPath: powerSlots.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
+      propertyPath: 'powerSlots.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1231264273}
+    - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
+      propertyPath: 'powerSlots.Array.data[1]'
+      value: 
+      objectReference: {fileID: 813553531}
+    - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
+      propertyPath: 'powerSlots.Array.data[2]'
+      value: 
+      objectReference: {fileID: 837654746}
     - target: {fileID: 7714117623048013418, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: m_Name
       value: GameManager
@@ -3890,8 +3935,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollectPowerScript
   PlayerTag: Player
-  gameManager: {fileID: 664635755}
+  gameManagerUI: {fileID: 1626112193}
   particlesPrefab: {fileID: 2003819710671066861, guid: f8d95d6c6f9fc9a4a942c3823c8c7332, type: 3}
+  destroyOnCollect: 1
 --- !u!60 &2050043777
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -4265,11 +4311,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -22.29
+      value: -6.57
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.49
+      value: 1.6
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.z
