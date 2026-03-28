@@ -13,12 +13,14 @@ public class FlowerBallScript : MonoBehaviour
     private bool bulletType;
 
     private Rigidbody2D rb;
+    Animator animator;
 
 
 
 
     void Start()
     {
+        animator = GetComponent<Animator>();
         // Find GameManager in the scene
         gameManager = FindFirstObjectByType<GameManager>();
         // Get Rigidbody2D component from this object
@@ -37,9 +39,11 @@ public class FlowerBallScript : MonoBehaviour
 
     void Update()
     {
+        
         // bullet type if / else -- change bullet bahivour 
         if (bulletType)
         {
+            
             // fire bullet
             transform.Translate(Vector3.left * speed * Time.deltaTime);
             rb.gravityScale = 0;
@@ -48,6 +52,7 @@ public class FlowerBallScript : MonoBehaviour
         }
         else
         {
+            
             // normal bullet
             transform.Translate(Vector3.left * speed * Time.deltaTime);
 
@@ -65,15 +70,17 @@ public class FlowerBallScript : MonoBehaviour
         {
 
             gameManager.TakeDamage(10f); // How much damage. 
-            Destroy(gameObject);
+            animator.SetTrigger("Hit"); // Inside animator is destroy..
+            
 
         }
 
         // object hit specific object to destroy -- WALL
         if (collision.gameObject.name == "TriggerDestroy")
         {
+            speed = 0f;
+            animator.SetTrigger("Hit"); // Inside animator is destroy..
 
-            Destroy(gameObject);
         }
 
     }
@@ -83,4 +90,10 @@ public class FlowerBallScript : MonoBehaviour
         bulletType = type;
     }
 
+
+
+    public void DestroySelf()
+    {
+        Destroy(gameObject);
+    }
 }
