@@ -259,6 +259,8 @@ public class Player : MonoBehaviour
     // Tune the three gravity values in the Inspector to change feel.
     void ApplyVariableGravity()
     {
+        if (isDashing) return; // Gravity is disabled during dash — TryDash manages gravityScale itself
+
         if (rb.linearVelocity.y < -0.1f)      // Falling
         {
             rb.gravityScale = fallGravity;

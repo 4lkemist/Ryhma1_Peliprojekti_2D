@@ -20,7 +20,7 @@ public class TrapTriggerScript : MonoBehaviour
         {
             Debug.Log("Trap triggered by player!");
             
-            GameManager.Instance.TakeDamage(20f); // Example of taking damage, replace with actual damage value or method call as needed
+            GameManager.Instance.TakeDamage(100f); // Example of taking damage, replace with actual damage value or method call as needed
 
 
         }
