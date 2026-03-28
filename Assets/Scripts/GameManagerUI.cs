@@ -68,8 +68,7 @@ public class GameManagerUI : MonoBehaviour
     {
         Time.timeScale = 0f; // Freeze everything: physics, animations, movement
         yield return new WaitForSecondsRealtime(deathFreezeDuration); // Wait in real time while game is frozen
-        Time.timeScale = 1f; // Unfreeze before scene reload
-        GameManager.Instance.RestartLevel(); // Reload the entire level, resets all enemies, objects and player
+        Time.timeScale = 1f; // Unfreeze — RespawnManager handles the actual respawn
     }
 
     public void DieFreeze() // when we do die mechanic for player, we add it maybe here? - jyri/oliver
