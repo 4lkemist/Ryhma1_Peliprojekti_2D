@@ -114,9 +114,26 @@ public class GameManager : MonoBehaviour
         CurrentHealth = MaxHealth; // Always start at full health
     }
 
+    private void Update()
+    {
+        if (_invincibilityTimer > 0f)
+            _invincibilityTimer -= Time.deltaTime;
+    }
+
     // ─────────────────────────────────────────────────────────
     // Health
     // ─────────────────────────────────────────────────────────
+
+    // Seconds of invincibility granted after respawn — no damage is taken during this window.
+    [Header("Respawn")]
+    public float respawnInvincibilityDuration = 1.5f;
+    private float _invincibilityTimer;
+
+    // True while the respawn invincibility window is active.
+    public bool IsInvincible => _invincibilityTimer > 0f;
+
+    // Starts the invincibility countdown. Called by RespawnManager after teleporting the player.
+    public void StartInvincibility() => _invincibilityTimer = respawnInvincibilityDuration;
 
     // Call this to deal damage to the player.
     // Clamps health to 0 so it never goes negative.
@@ -124,6 +141,8 @@ public class GameManager : MonoBehaviour
     // Example: GameManager.Instance.TakeDamage(10f);
     public void TakeDamage(float amount)
     {
+        if (IsInvincible) return; // Ignore damage during respawn invincibility window
+
         CurrentHealth -= amount;
         CurrentHealth = Mathf.Clamp(CurrentHealth, 0f, MaxHealth);
         OnHealthChanged?.Invoke(CurrentHealth, MaxHealth); // Notify health UI

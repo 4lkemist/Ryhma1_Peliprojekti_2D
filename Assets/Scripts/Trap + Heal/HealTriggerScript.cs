@@ -16,7 +16,7 @@ public class HealTriggerScript : MonoBehaviour
             Debug.Log("Heal triggered by player!");
             
             GameManager.Instance.Heal(20f); // Example of healing, replace with actual heal value or method call as needed
-
+            gameObject.SetActive(false);
 
         }
     }

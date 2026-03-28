@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 // ============================================================
 // RespawnManager.cs — Stores the active checkpoint and teleports objects to it
@@ -47,6 +48,9 @@ public class RespawnManager : MonoBehaviour
     // Defaults to (0, 0, 0) — make sure a RespawnPoint near the level start sets this early.
     private Vector3 _respawnPoint = Vector3.zero;
 
+    // Cached player transform — grabbed from GameManager.Player in Start().
+    private Transform _playerTransform;
+
     // ─────────────────────────────────────────────────────────
     // Checkpoint API
     // ─────────────────────────────────────────────────────────
@@ -74,6 +78,57 @@ public class RespawnManager : MonoBehaviour
 
     private void Awake()
     {
+        // If a persisted instance already exists, destroy this duplicate (created by scene reload)
+        // but keep the checkpoint position stored in the original.
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         Instance = this;
+        DontDestroyOnLoad(gameObject); // Survive scene reloads so _respawnPoint is kept
+
+        // Re-wire after every scene load (player is a fresh object each reload)
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void OnDestroy()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    // Called by Unity after each scene finishes loading.
+    // Re-caches the new player instance and re-subscribes to the new GameManager.
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        // Wait one frame so all Awake() calls in the new scene have run
+        StartCoroutine(RewireAfterLoad());
+    }
+
+    private System.Collections.IEnumerator RewireAfterLoad()
+    {
+        yield return null; // Wait for GameManager.Awake() in the new scene
+        _playerTransform = GameManager.Instance.Player.transform;
+        GameManager.Instance.OnPlayerDied += HandlePlayerDied;
+    }
+
+    // ─────────────────────────────────────────────────────────
+    // Death Handler
+    // ─────────────────────────────────────────────────────────
+
+    // Called automatically when GameManager fires OnPlayerDied (health reached 0).
+    // Teleports the player to the last checkpoint, clears physics state, and
+    // restores full health so gameplay can continue immediately.
+    private void HandlePlayerDied()
+    {
+        Debug.Log($"[RespawnManager] HandlePlayerDied — respawning to {_respawnPoint}");
+        Respawn(_playerTransform);                                            // Move Transform to checkpoint
+        // Also sync the Rigidbody2D position — otherwise physics overrides the Transform next FixedUpdate
+        GameManager.Instance.Player.rb.position = _respawnPoint;
+        GameManager.Instance.Player.ResetState();                            // Clear velocity / input flags
+        GameManager.Instance.Heal(GameManager.Instance.MaxHealth);           // Restore full health
+        GameManager.Instance.StartInvincibility();                           // Brief iframes so nearby enemies can't instakill
+        GameManager.Instance.CurrentState = GameManager.Gamestate.Playing;   // Resume normal gameplay
     }
 }

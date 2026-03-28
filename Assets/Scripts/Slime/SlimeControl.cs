@@ -92,7 +92,7 @@ public class SlimeControl : MonoBehaviour, IDamageable
         if (collision.gameObject.CompareTag(playerTag)) // Check if slime collided with the player
         {
             Debug.Log("HIT PLAYER"); // remove later
-            gameManager.TakeDamage(10f); // Deal damage to player through GameManager
+            gameManager.TakeDamage(15f); // Deal damage to player through GameManager
         }
 
 
