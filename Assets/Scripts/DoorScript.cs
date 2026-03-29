@@ -1,5 +1,5 @@
 using UnityEngine;
-using UnityEngine.SceneManagement; // Scenemanager kiinni jotta p‰‰st‰‰n vaihtaa scenee
+using UnityEngine.SceneManagement;
 
 public class DoorScript : MonoBehaviour
 {
@@ -8,19 +8,12 @@ public class DoorScript : MonoBehaviour
     {
         if (other.CompareTag(playerTag))
         {
-            NextLevel();
+            LoadMainMenu();
         }
     }
 
-    void NextLevel()
+    public void LoadMainMenu()
     {
-<<<<<<< Updated upstream
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1); // scene seuraava. 
-=======
-        GameManager.Instance.LoadMainMenu();
-        GameManager.Instance.CompleteLevel(); // Kutsutaan GameManagerista metodia joka asettaa pelitilan LevelComplete tilaan ja kutsuu OnLevelCompleted tapahtuman
-
-        GameManager.Instance.LoadNextLevel(); // Kutsutaan GameManagerista metodia joka vaihtaa seuraavaan leveliin
->>>>>>> Stashed changes
+        SceneManager.LoadScene("_mainmenu");
     }
 }

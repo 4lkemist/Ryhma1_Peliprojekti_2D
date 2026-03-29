@@ -4,14 +4,24 @@ using UnityEngine.SceneManagement;
 
 public class TriggerAreaBed : MonoBehaviour
 {
-   
+    // UI panel shown when player enters the trigger area
     [Header("Canvas")]
     [SerializeField]
     public GameObject BedPanel;
 
 
     private bool playerInside = false;
-    private void OnTriggerEnter2D(Collider2D other)
+
+
+
+    void Start()
+    {
+        if (BedPanel == null)
+        {
+            Debug.LogError("BedPanel is NOT assigned!");
+        }
+    }
+    private void OnTriggerEnter2D(Collider2D other) // Called when another collider enters this trigger
     {
         if (other.tag == "Player")
         {
@@ -29,9 +39,13 @@ public class TriggerAreaBed : MonoBehaviour
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
-        BedPanel.SetActive(false);
-        playerInside = false;
+        // Show the Bed interaction panel
+        if (BedPanel != null)
+            BedPanel.SetActive(false);
+
+        playerInside = false;  // Player is no longer inside trigger
     }
+
 
     void Update()
     {
@@ -39,7 +53,11 @@ public class TriggerAreaBed : MonoBehaviour
         {
             Debug.Log("E pressed inside trigger");
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+
+
         }
+        
+
     }
 
 }

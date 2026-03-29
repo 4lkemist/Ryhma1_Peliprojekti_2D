@@ -3,30 +3,47 @@ using UnityEngine;
 public class FlowerBallScript : MonoBehaviour
 {
     [SerializeField]
-    public float speed = 5f;
+    public float speed = 5f; // speed of the projectile
 
     private string playerTag = "Player";
 
-    private GameManagerUI gameManagerUI;
+    // Reference to GameManager (used to damage player)
+    private GameManager gameManager;
+    // Determines bullet type (normal / fire)
     private bool bulletType;
 
     private Rigidbody2D rb;
+    Animator animator;
 
 
 
 
     void Start()
     {
-
-        gameManagerUI = FindFirstObjectByType<GameManagerUI>();
+        animator = GetComponent<Animator>();
+        // Find GameManager in the scene
+        gameManager = FindFirstObjectByType<GameManager>();
+        // Get Rigidbody2D component from this object
         rb = GetComponent<Rigidbody2D>();
+
+        if (gameManager == null)
+        {
+            Debug.LogError("GameManager not found in scene!");
+        }
+
+        if (rb == null)
+        {
+            Debug.LogError("Rigidbody2D missing from bullet prefab!");
+        }
     }
 
     void Update()
     {
+        
         // bullet type if / else -- change bullet bahivour 
         if (bulletType)
         {
+            
             // fire bullet
             transform.Translate(Vector3.left * speed * Time.deltaTime);
             rb.gravityScale = 0;
@@ -35,6 +52,7 @@ public class FlowerBallScript : MonoBehaviour
         }
         else
         {
+            
             // normal bullet
             transform.Translate(Vector3.left * speed * Time.deltaTime);
 
@@ -51,23 +69,31 @@ public class FlowerBallScript : MonoBehaviour
         if (collision.gameObject.CompareTag(playerTag))
         {
 
-            gameManagerUI.TakeDamageTrap1();
-            Destroy(gameObject);
+            gameManager.TakeDamage(10f); // How much damage. 
+            animator.SetTrigger("Hit"); // Inside animator is destroy..
+            
 
         }
 
         // object hit specific object to destroy -- WALL
         if (collision.gameObject.name == "TriggerDestroy")
         {
+            speed = 0f;
+            animator.SetTrigger("Hit"); // Inside animator is destroy..
 
-            Destroy(gameObject);
         }
 
     }
 
-    public void SetBulletType(bool type)
+    public void SetBulletType(bool type) // Called from FlowerScript to set bullet type(normal or fire)
     {
         bulletType = type;
     }
 
+
+
+    public void DestroySelf()
+    {
+        Destroy(gameObject);
+    }
 }

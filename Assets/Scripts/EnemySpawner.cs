@@ -27,6 +27,8 @@ public class EnemySpawner : MonoBehaviour
             float interval = Random.Range(minSpawnInterval, maxSpawnInterval);
             yield return new WaitForSeconds(interval);
 
+            if (GameManager.Instance == null || GameManager.Instance.CurrentState != GameManager.Gamestate.Playing) continue; // Only spawn enemies if the game is in the playing state
+
             int enemiesBatchSize = Random.Range(minEnemiesPerBatch, maxEnemiesPerBatch );
             for(int i = 0; i< enemiesBatchSize; i++)
             {

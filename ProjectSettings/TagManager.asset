@@ -6,6 +6,10 @@ TagManager:
   tags:
   - Trap_1
   - Heal_1
+  - Sword
+  - Spikes
+  - Cage
+  - Terrain
   layers:
   - Default
   - TransparentFX
@@ -15,7 +19,7 @@ TagManager:
   - UI
   - Ground
   - interactable
-  - 
+  - enemyLayers
   - 
   - 
   - 

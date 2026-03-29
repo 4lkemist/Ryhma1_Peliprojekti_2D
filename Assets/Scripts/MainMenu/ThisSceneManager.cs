@@ -19,6 +19,9 @@ public class ThisSceneManager : MonoBehaviour
     [SerializeField]
     private List<GameObject> objects;
 
+    [Header("Second camera \"Cameradisplay\" Here, for smooth camera switch")]
+    [SerializeField] private GameObject cameraDisable;
+
 
     [Header("MainCamera, Player + light")]
     [SerializeField]
@@ -35,6 +38,7 @@ public class ThisSceneManager : MonoBehaviour
 
     void Start()
     {
+        
         // Get lights from player and global light
         light2D = globalLight.GetComponent<Light2D>();
         PlayerLight2D = playerLight.GetComponent<Light2D>();
@@ -74,11 +78,14 @@ public class ThisSceneManager : MonoBehaviour
         background.gameObject.SetActive(false);
         Debug.Log("Background disabled!"); // remove later
         
+        
 
 
 
 
         mainCamera.transform.SetParent(player.transform); // camera transfer to player as a child object
+
+        
 
         //object enabling ! 
         for (int i = 0; i < 4; i++)
@@ -88,6 +95,7 @@ public class ThisSceneManager : MonoBehaviour
             Debug.Log(objects[i]);
         }
 
+        cameraDisable.gameObject.SetActive(false); // Here disable second camera. 
 
         // Light Settings
         float time = 0f;
