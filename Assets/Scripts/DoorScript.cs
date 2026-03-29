@@ -14,6 +14,13 @@ public class DoorScript : MonoBehaviour
 
     void NextLevel()
     {
+<<<<<<< Updated upstream
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1); // scene seuraava. 
+=======
+        GameManager.Instance.LoadMainMenu();
+        GameManager.Instance.CompleteLevel(); // Kutsutaan GameManagerista metodia joka asettaa pelitilan LevelComplete tilaan ja kutsuu OnLevelCompleted tapahtuman
+
+        GameManager.Instance.LoadNextLevel(); // Kutsutaan GameManagerista metodia joka vaihtaa seuraavaan leveliin
+>>>>>>> Stashed changes
     }
 }
