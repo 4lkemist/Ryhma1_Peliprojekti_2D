@@ -1345,7 +1345,7 @@ Canvas:
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
+  m_VertexColorAlwaysGammaSpace: 1
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -16288,6 +16288,10 @@ PrefabInstance:
       objectReference: {fileID: 488031052}
     - target: {fileID: 4705975144198658698, guid: c742e76ccb4d0174292a9b6b8424f863, type: 3}
       propertyPath: m_RenderMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4705975144198658698, guid: c742e76ccb4d0174292a9b6b8424f863, type: 3}
+      propertyPath: m_VertexColorAlwaysGammaSpace
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4935512797998122174, guid: c742e76ccb4d0174292a9b6b8424f863, type: 3}

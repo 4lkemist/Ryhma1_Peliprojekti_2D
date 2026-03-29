@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class DoorScript : MonoBehaviour
 {
@@ -7,13 +8,15 @@ public class DoorScript : MonoBehaviour
     {
         if (other.CompareTag(playerTag))
         {
-            NextLevel();
+            LoadMainMenu();
         }
     }
 
-    void NextLevel()
+    public void LoadMainMenu()
     {
-        GameManager.Instance.LoadNextLevel(); // Kutsutaan GameManagerista metodia joka vaihtaa seuraavaan leveliin
-        GameManager.Instance.CompleteLevel(); // Kutsutaan GameManagerista metodia joka asettaa pelitilan LevelComplete tilaan ja kutsuu OnLevelCompleted tapahtuman
+        SceneManager.LoadScene("_mainmenu");
+       // GameManager.Instance.LoadNextLevel(); // Kutsutaan GameManagerista metodia joka vaihtaa seuraavaan leveliin
+      //  GameManager.Instance.CompleteLevel(); // Kutsutaan GameManagerista metodia joka asettaa pelitilan LevelComplete tilaan ja kutsuu OnLevelCompleted tapahtuman
+
     }
 }
