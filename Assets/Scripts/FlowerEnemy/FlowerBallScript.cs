@@ -54,7 +54,6 @@ public class FlowerBallScript : MonoBehaviour
         }
         else
         {
-
             // normal bullet
             transform.Translate(Vector3.left * speed * Time.deltaTime);
 
@@ -76,7 +75,6 @@ public class FlowerBallScript : MonoBehaviour
             Debug.Log("HIT HAS HIT HIT TRUE");
             gameManager.TakeDamage(10f); // How much damage. 
             animator.SetTrigger("Hit"); // Inside animator is destroy..
-
 
         }
 
