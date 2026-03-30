@@ -15,6 +15,8 @@ public class FlowerBallScript : MonoBehaviour
     private Rigidbody2D rb;
     Animator animator;
 
+    private bool hasHit = false; // check for double hits.
+
 
 
 
@@ -39,11 +41,11 @@ public class FlowerBallScript : MonoBehaviour
 
     void Update()
     {
-        
+
         // bullet type if / else -- change bullet bahivour 
         if (bulletType)
         {
-            
+
             // fire bullet
             transform.Translate(Vector3.left * speed * Time.deltaTime);
             rb.gravityScale = 0;
@@ -52,7 +54,7 @@ public class FlowerBallScript : MonoBehaviour
         }
         else
         {
-            
+
             // normal bullet
             transform.Translate(Vector3.left * speed * Time.deltaTime);
 
@@ -64,14 +66,17 @@ public class FlowerBallScript : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        if (hasHit) return; // Double hit checker
 
         //object hit player tag -- PLAYEE
         if (collision.gameObject.CompareTag(playerTag))
         {
-
+            speed = 0f;
+            hasHit = true; // mark hit as true
+            Debug.Log("HIT HAS HIT HIT TRUE");
             gameManager.TakeDamage(10f); // How much damage. 
             animator.SetTrigger("Hit"); // Inside animator is destroy..
-            
+
 
         }
 
