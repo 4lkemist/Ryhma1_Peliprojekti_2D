@@ -7,17 +7,21 @@ public class MovingPlatform : MonoBehaviour
     public Transform[] points;
 
     private int i;
+    private Rigidbody2D rb;
+    private Rigidbody2D playerRb;
+    private Vector2 platformDelta;
 
     void Start()
     {
-        transform.position = points[startingPoint].position;
+        rb = GetComponent<Rigidbody2D>();
+        rb.position = points[startingPoint].position;
     }
 
-
-    void Update()
+    void FixedUpdate()
     {
+        Vector2 currentPos = rb.position;
 
-        if (Vector2.Distance(transform.position, points[i].position) < 0.02f)
+        if (Vector2.Distance(currentPos, points[i].position) < 0.02f)
         {
             i++;
             if (i == points.Length)
@@ -26,15 +30,21 @@ public class MovingPlatform : MonoBehaviour
             }
         }
 
-        transform.position = Vector2.MoveTowards(transform.position, points[i].position, speed * Time.deltaTime);
-        
+        Vector2 newPos = Vector2.MoveTowards(currentPos, points[i].position, speed * Time.fixedDeltaTime);
+        platformDelta = newPos - currentPos;
+        rb.position = newPos;
+
+        if (playerRb != null && playerRb.linearVelocity.y <= 1f)
+        {
+            playerRb.position += platformDelta;
+        }
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            collision.gameObject.transform.parent = transform;
+            playerRb = collision.gameObject.GetComponent<Rigidbody2D>();
         }
     }
 
@@ -42,7 +52,7 @@ public class MovingPlatform : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            collision.gameObject.transform.parent = null;
+            playerRb = null;
         }
     }
 }

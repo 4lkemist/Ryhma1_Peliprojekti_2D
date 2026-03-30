@@ -21,6 +21,8 @@ public class Player : MonoBehaviour
     public Rigidbody2D rb;          // The player's Rigidbody2D — required for physics movement
     public PlayerInput playerInput; // Unity's PlayerInput component — drives the On* callbacks below
     public Animator anim;           // Animator on the child sprite object
+    private SpriteRenderer sr;      // SpriteRenderer on the child sprite object — grabbed automatically in Start()
+    
                                     // Required animator parameters:
                                     //   bool  "IsRunning"  — true while moving horizontally
                                     //   bool  "IsGrounded" — true while on the ground
@@ -74,6 +76,7 @@ public class Player : MonoBehaviour
     private bool jumpReleased;  // True the frame Jump is released (for jump-cut)
 
 
+
     // ── Dash ────────────────────────────────────────────────
     // trail: assign a TrailRenderer on the player for a visual dash effect.
     [Header("Dash")]
@@ -92,7 +95,7 @@ public class Player : MonoBehaviour
     // ── Ground Check ────────────────────────────────────────
     // groundCheck: place a child Transform at the player's feet.
     // groundLayer: set to the layer(s) the floor is on in the Inspector.
-    [Header("Player Ground Check")]
+    [Header("Player GroundCheck")]
     public Transform groundCheck;     // Child Transform positioned at the player's feet
     public float groundCheckRadius;   // Radius of the ground-check overlap circle (red gizmo). Try 0.1–0.2.
     public LayerMask groundLayer;     // Which layers count as ground — set in Inspector
@@ -110,6 +113,7 @@ public class Player : MonoBehaviour
         // Grab the Animator from the child sprite object automatically —
         // no need to manually assign it unless the hierarchy is non-standard.
         anim = GetComponentInChildren<Animator>();
+        sr = GetComponentInChildren<SpriteRenderer>();
     }
 
     // Update runs every frame — used for input-driven or visual logic
@@ -349,18 +353,35 @@ public class Player : MonoBehaviour
     // other scripts (e.g. projectile launchers) to know which way the player faces.
     void Flip()
     {
-        if (moveInput.x > 0.1f)
+        if (moveInput.x > 0.1f && FacingDirection != 1)
         {
             FacingDirection = 1;
+            sr.flipX = false;
+            FlipPoints(FacingDirection);
         }
-        else if (moveInput.x < -0.1f)
+        else if (moveInput.x < -0.1f && FacingDirection != -1)
         {
             FacingDirection = -1;
+            sr.flipX = true;
+            FlipPoints(FacingDirection);
         }
 
         // Flipping via localScale avoids needing a separate mirrored sprite set.
         // If child objects (e.g. attackPoint) are parented correctly they flip too.
-        transform.localScale = new Vector3(FacingDirection, 1, 1);
+        //transform.localScale = new Vector3(FacingDirection, 1, 1);
+    }
+
+    private void FlipPoints(int direction)
+    {
+        if (attackPoint != null)
+        {
+            Vector3 pos = attackPoint.localPosition;
+            attackPoint.localPosition = new Vector3(Mathf.Abs(pos.x) * direction, pos.y, pos.z);
+        }
+        if (interactPoint != null){
+            Vector3 pos = interactPoint.localPosition;
+            interactPoint.localPosition = new Vector3(Mathf.Abs(pos.x) * direction, pos.y, pos.z);
+        }
     }
 
     // ─────────────────────────────────────────────────────────

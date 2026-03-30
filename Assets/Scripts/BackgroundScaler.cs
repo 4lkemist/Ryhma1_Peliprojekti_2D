@@ -14,6 +14,8 @@ public class BackgroundScaler : MonoBehaviour
     void Start()
     {
         _spriteRenderer = GetComponent<SpriteRenderer>();
+        
+        
 
         mainCam = Camera.main; // Aseta default camera
 
@@ -57,7 +59,7 @@ public class BackgroundScaler : MonoBehaviour
         float height = _spriteRenderer.sprite.bounds.size.y;
 
         float worldSCreenHeight = mainCam.orthographicSize * 2.0f;
-        // orthographicSize on pelimaailman kesipisteestä yläosan.
+        // orthographicSize on pelimaailman kesipisteestï¿½ ylï¿½osan.
         //2* tarkoittaa koko pelialueen korkeutta. Ei siis Screenin.
         float worldScreenWidth = (worldSCreenHeight / lastHeight) * lastWidth;
 
