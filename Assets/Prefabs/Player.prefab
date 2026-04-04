@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 813566430900275612}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.32, y: -2.51, z: 0}
+  m_LocalPosition: {x: -0.21, y: -0.6, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -47,7 +47,7 @@ GameObject:
   - component: {fileID: 8700516665716529817}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -83,7 +83,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
-  m_Actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_Actions: {fileID: -944628639613478452, guid: 1176a3b1458578b408045cbaa889e55a, type: 3}
   m_NotificationBehavior: 0
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
@@ -98,7 +98,7 @@ MonoBehaviour:
   m_ActionEvents: []
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
-  m_DefaultActionMap: 
+  m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
 --- !u!50 &3328375790779069168
@@ -162,8 +162,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.91348356, y: -3.0473032}
-  m_Size: {x: 1.8437585, y: 3.2366276}
+  m_Offset: {x: -0.10808492, y: -0.33760083}
+  m_Size: {x: 0.9341569, y: 1.9111397}
   m_Direction: 0
 --- !u!114 &3536210523001074332
 MonoBehaviour:
@@ -181,20 +181,20 @@ MonoBehaviour:
   playerInput: {fileID: 1711898318290558743}
   anim: {fileID: 3202522022264215203}
   speed: 10
-  jumpForce: 30
-  jumpCutMultiplier: 0
+  jumpForce: 25
+  jumpCutMultiplier: 0.4
   normalGravity: 6
   fallGravity: 9
   jumpGravity: 6
   attackPoint: {fileID: 6365944105507117935}
-  attackRange: 0.5
+  attackRange: 1
   attackDamage: 1
   attackCooldown: 0.5
   enemyLayers:
     serializedVersion: 2
     m_Bits: 0
   interactPoint: {fileID: 6466626682066653135}
-  interactRange: 2
+  interactRange: 0
   interactableLayers:
     serializedVersion: 2
     m_Bits: 128
@@ -204,7 +204,7 @@ MonoBehaviour:
   dashCooldown: 1
   trail: {fileID: 8700516665716529817}
   groundCheck: {fileID: 3042759984045874464}
-  groundCheckRadius: 0.3
+  groundCheckRadius: 0.5
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
@@ -353,7 +353,7 @@ Transform:
   m_GameObject: {fileID: 7195375187562058227}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.01, y: -4.412, z: 0}
+  m_LocalPosition: {x: -0.13, y: -1.04, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -384,7 +384,7 @@ Transform:
   m_GameObject: {fileID: 7876030234026525637}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.639, y: -3.511, z: 0}
+  m_LocalPosition: {x: 2.23, y: -0.74, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -417,8 +417,8 @@ Transform:
   m_GameObject: {fileID: 8963319129517045332}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.7283, y: -2.4131, z: 0}
-  m_LocalScale: {x: 0.9370361, y: 0.6962539, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6040904667020927083}
