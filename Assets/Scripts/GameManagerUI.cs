@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using TMPro;
 
 public class GameManagerUI : MonoBehaviour
 {
@@ -17,8 +18,11 @@ public class GameManagerUI : MonoBehaviour
     [Header("Death Freeze")]
     [SerializeField] private float deathFreezeDuration = 0.8f;
 
-    [Header("Collected Power UI Slots")]
-    [SerializeField] private GameObject[] powerSlots; // Array of UI elements (icons) shown on Canvas
+    //Power counter UI
+   [Header("Collected Power Counter")]
+   [SerializeField] private TextMeshProUGUI powerText; // UI text element
+
+    private int powerCount = 1; // Stores how many items player has collected
 
     private int currentIndex = 0; // Keeps track of which slot should be activated next
 
@@ -31,11 +35,8 @@ public class GameManagerUI : MonoBehaviour
         healthBar.SetHealth(Health); // Set the current health on the health bar UI
         _HpAnimatorScript.TestAnimation(Health); // Initialize the health animation based on the current health
 
-        // Disable all UI power icons at the start of the game
-        for (int i = 0; i < powerSlots.Length; i++)
-        {
-            powerSlots[i].SetActive(false);
-        }
+        UpdatePowerUI(); // Initialize UI text
+
 
         GameManager.Instance.OnHealthChanged += HandleHealthChanged; // Subscribe to the health changed event to update the UI when health changes
         GameManager.Instance.OnPlayerDied += HandlePlayerDied; // Subscribe to the player died event to handle player death (e.g., respawn, reset health)
@@ -76,21 +77,16 @@ public class GameManagerUI : MonoBehaviour
         Debug.Log("DIe");
     }
 
-    public void AddPowerToUI()
+    // CALLED when player collects item
+    public void AddPower()
     {
-        // Check if there is still space in the array
-        if (currentIndex < powerSlots.Length)
-        {
-            // Activate the next UI slot (show icon on Canvas)
-            powerSlots[currentIndex].SetActive(true);
+        powerCount++; // Increase count
+        UpdatePowerUI(); // Update UI text
+    }
 
-            // Move to next index for future pickups
-            currentIndex++;
-        }
-        else
-        {
-            // All slots already used
-            Debug.Log("All power UI slots are already active.");
-        }
+    // Updates UI text
+    private void UpdatePowerUI()
+    {
+        powerText.text = powerCount.ToString();
     }
 }

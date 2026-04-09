@@ -5,7 +5,7 @@ public class CollectPowerScript : MonoBehaviour
 
     [SerializeField] private string PlayerTag = "Player";  // Tag used to identify the player
     [SerializeField] private GameManagerUI gameManagerUI;  // Reference to UI manager script
-    [SerializeField] private ParticleSystem particlesPrefab;
+    //[SerializeField] private ParticleSystem particlesPrefab;
     [Header("Destroy after collect")]
     [SerializeField] private bool destroyOnCollect = true;
 
@@ -25,7 +25,7 @@ public class CollectPowerScript : MonoBehaviour
             collected = true; // Mark as collected so it doesn't trigger again
 
             // Inform GameManager to add a power icon to the UI
-            gameManagerUI.AddPowerToUI();
+            gameManagerUI.AddPower();
 
             // Remove or hide the object from the scene
             if (destroyOnCollect)
@@ -38,12 +38,17 @@ public class CollectPowerScript : MonoBehaviour
             }
         }
 
+        /* --------------- Particle effect disabled ! 
         {
             
             Instantiate(particlesPrefab, transform.position, Quaternion.identity);
 
             gameObject.SetActive(false);
+        // Add remove gameobject,, ---> no ghost objects
+
+
         }
+        */ 
 
     }
 }

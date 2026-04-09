@@ -8,26 +8,43 @@ public class RockBehaviorScript : MonoBehaviour
     [SerializeField] private string playerTag = "Player";
 
     [Header("Trap Damage")]
-    [SerializeField] private float damageAmount = 100f; // Change damage valua
+    [SerializeField] private float damageAmount = 100f; // Damage dealt to player
+    [SerializeField] float destroyDelay = 3f; // Time before broken rock is destroyed
+
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag(playerTag))
+        if (other.CompareTag(playerTag)) // Check If PlayerTag
         {
 
             SetToBroken();
             Debug.Log("Trap triggered by player!");
 
-            GameManager.Instance.TakeDamage(damageAmount); // Example of taking damage, replace with actual damage value or method call as needed
+            GameManager.Instance.TakeDamage(damageAmount); // Deal Damage
 
+        }
+
+        else if (other.gameObject.layer == LayerMask.NameToLayer("Ground")) // check if Ground layer
+        {
+            Debug.Log("Hit ground");
+
+            SetToBroken();
 
         }
     }
 
     public void SetToBroken()
     {
-        brokenRock.SetActive(true); // active rock peaces
-        gameObject.SetActive(false); // disable original rocl
+        // Copy Position for CrackRock. So impact position is same
+        // Pivot point is Fucked so thats why Only Y - position
+        Vector3 pos = brokenRock.transform.position;
+        pos.y = transform.position.y;
+        brokenRock.transform.position = pos;
+
+        brokenRock.SetActive(true); // Active rock peaces
+        
+        gameObject.SetActive(false); // Disable original rocl
+        Destroy(brokenRock, destroyDelay); // Activate timer
     }
 
 

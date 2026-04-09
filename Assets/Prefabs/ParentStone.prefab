@@ -421,6 +421,7 @@ MonoBehaviour:
   brokenRock: {fileID: 6915867736320402133}
   playerTag: Player
   damageAmount: 20
+  destroyDelay: 3
 --- !u!58 &1884171635497390945
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1123,7 +1124,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &7510007600046974766
 Transform:
   m_ObjectHideFlags: 0
@@ -1133,7 +1134,7 @@ Transform:
   m_GameObject: {fileID: 5784092721316019481}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 76.6, y: -4.1, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1624,7 +1625,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6973764161207496832
 Transform:
   m_ObjectHideFlags: 0
@@ -1634,7 +1635,7 @@ Transform:
   m_GameObject: {fileID: 6915867736320402133}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.25, y: -0.4, z: 0}
+  m_LocalPosition: {x: 5.27, y: -0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
