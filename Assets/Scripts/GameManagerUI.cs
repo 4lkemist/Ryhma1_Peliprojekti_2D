@@ -24,7 +24,7 @@ public class GameManagerUI : MonoBehaviour
 
     private int powerCount = 1; // Stores how many items player has collected
 
-    private int currentIndex = 0; // Keeps track of which slot should be activated next
+    //private int currentIndex = 0; // Keeps track of which slot should be activated next
 
 
     void Start()

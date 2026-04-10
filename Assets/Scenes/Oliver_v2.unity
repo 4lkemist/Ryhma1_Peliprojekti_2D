@@ -246,7 +246,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LeverScript
   playerTag: Player
-  GameObjectToEnable: {fileID: 1256430821}
+  targetObjects:
+  - {fileID: 753613066}
+  - {fileID: 629693844}
   cooldownTime: 1
 --- !u!1 &61152724
 GameObject:
@@ -2584,6 +2586,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2909035803469108421, guid: 63fc52fb2cd0c794d9cf870c7ed21454, type: 3}
   m_PrefabInstance: {fileID: 1749218422}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &629693844 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3667997329804883935, guid: 164fc9a3c8828e0419617808a2c4daf0, type: 3}
+  m_PrefabInstance: {fileID: 1617565345}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &645749767
 GameObject:
   m_ObjectHideFlags: 0
@@ -3003,6 +3010,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &753613066 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3667997329804883935, guid: 164fc9a3c8828e0419617808a2c4daf0, type: 3}
+  m_PrefabInstance: {fileID: 909835426}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &892122474
 GameObject:
   m_ObjectHideFlags: 0
@@ -3189,6 +3201,10 @@ PrefabInstance:
     - target: {fileID: 3667997329804883935, guid: 164fc9a3c8828e0419617808a2c4daf0, type: 3}
       propertyPath: m_Name
       value: Mushroom (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3667997329804883935, guid: 164fc9a3c8828e0419617808a2c4daf0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6110114294819740016, guid: 164fc9a3c8828e0419617808a2c4daf0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5124,7 +5140,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1256430822
 Transform:
   m_ObjectHideFlags: 0
@@ -5822,6 +5838,10 @@ PrefabInstance:
     - target: {fileID: 3667997329804883935, guid: 164fc9a3c8828e0419617808a2c4daf0, type: 3}
       propertyPath: m_Name
       value: Mushroom (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3667997329804883935, guid: 164fc9a3c8828e0419617808a2c4daf0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6110114294819740016, guid: 164fc9a3c8828e0419617808a2c4daf0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6617,11 +6637,11 @@ PrefabInstance:
       objectReference: {fileID: 1906132521}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 165.28929
+      value: 155.5993
       objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -23.927229
+      value: -13.887231
       objectReference: {fileID: 0}
     - target: {fileID: 5621989525144252306, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_Name
@@ -6911,11 +6931,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 210.93
+      value: 201.24
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -24.47
+      value: -14.43
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.z
