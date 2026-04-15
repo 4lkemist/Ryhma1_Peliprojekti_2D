@@ -239,8 +239,12 @@ public class Player : MonoBehaviour
             if (interactable != null)
             {
                 Debug.Log("Found interactable: " + interactable.name); // DEBUG: remove later
-                // Safe-call: only triggers objects that implement IInteractable
-                interactable.GetComponent<IInteractable>()?.Interact();
+                // Search the same object, then parents, for an IInteractable
+                IInteractable target = interactable.GetComponentInParent<IInteractable>();
+                if (target != null)
+                    target.Interact();
+                else
+                    Debug.LogWarning("Object has no IInteractable: " + interactable.name);
             }
             else
             {
