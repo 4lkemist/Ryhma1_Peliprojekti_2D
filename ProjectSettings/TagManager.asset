@@ -10,6 +10,15 @@ TagManager:
   - Spikes
   - Cage
   - Terrain
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+  - Key
+=======
+  - Teleport
+>>>>>>> Stashed changes
+=======
+  - Teleport
+>>>>>>> Stashed changes
   layers:
   - Default
   - TransparentFX
