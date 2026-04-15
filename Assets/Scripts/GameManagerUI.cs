@@ -78,9 +78,9 @@ public class GameManagerUI : MonoBehaviour
     }
 
     // CALLED when player collects item
-    public void AddPower()
+    public void AddPower(int amount)
     {
-        powerCount++; // Increase count
+        powerCount += amount; // Increase count
         UpdatePowerUI(); // Update UI text
     }
 
