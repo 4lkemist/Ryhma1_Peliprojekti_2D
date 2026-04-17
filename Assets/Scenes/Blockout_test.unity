@@ -335,6 +335,10 @@ PrefabInstance:
       value: Road (2)
       objectReference: {fileID: 0}
     - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -1385,7 +1389,7 @@ GameObject:
   - component: {fileID: 219355416}
   - component: {fileID: 219355418}
   - component: {fileID: 219355419}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Teleporter
   m_TagString: Teleport
   m_Icon: {fileID: 0}
@@ -1870,6 +1874,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1623888417}
     m_Modifications:
+    - target: {fileID: 3536210523001074332, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: groundLayer.m_Bits
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3536210523001074332, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: interactableLayers.m_Bits
+      value: 192
+      objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.24
@@ -3244,6 +3256,10 @@ PrefabInstance:
       value: Road (4)
       objectReference: {fileID: 0}
     - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -3675,7 +3691,7 @@ GameObject:
   - component: {fileID: 1299360682}
   - component: {fileID: 1299360684}
   - component: {fileID: 1299360685}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Teleporter (1)
   m_TagString: Teleport
   m_Icon: {fileID: 0}
@@ -4610,7 +4626,7 @@ GameObject:
   - component: {fileID: 1591945798}
   - component: {fileID: 1591945797}
   - component: {fileID: 1591945796}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: Rocky (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5972,6 +5988,10 @@ PrefabInstance:
       value: Road (3)
       objectReference: {fileID: 0}
     - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -6047,6 +6067,10 @@ PrefabInstance:
     - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
       propertyPath: m_Name
       value: Road
+      objectReference: {fileID: 0}
+    - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
       propertyPath: m_IsActive
@@ -6399,6 +6423,10 @@ PrefabInstance:
       value: Road (1)
       objectReference: {fileID: 0}
     - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 812213971980821862, guid: 17664628fc615154d9aa84c412e6a80b, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -6728,7 +6756,7 @@ GameObject:
   - component: {fileID: 1937836691}
   - component: {fileID: 1937836690}
   - component: {fileID: 1937836694}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: Rocky (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7078,18 +7106,21 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 2.035544, y: 4.189863}
-      - {x: -3.5358162, y: 4.1499863}
-      - {x: -3.0144577, y: 2.568091}
-      - {x: -3.7728271, y: -0.22412634}
-      - {x: -3.1287994, y: -2.0139863}
-      - {x: -3.49935, y: -3.6238635}
-      - {x: 5.700627, y: -3.1238463}
-      - {x: 9.706749, y: -3.03069}
-      - {x: 8.958199, y: -1.9568784}
-      - {x: 9.53492, y: 0.5660858}
-      - {x: 8.042847, y: 0.7923734}
-      - {x: 2.2087784, y: 0.42762232}
+    - - {x: -3.49586, y: -3.697398}
+      - {x: -3.1207533, y: -1.901502}
+      - {x: -3.7781968, y: -0.17992526}
+      - {x: -3.3334365, y: 1.0470535}
+      - {x: -3.0941658, y: 2.572431}
+      - {x: -3.538394, y: 4.1811194}
+      - {x: 2.0978327, y: 4.2163854}
+      - {x: 2.2806916, y: 0.4266976}
+      - {x: 8.096122, y: 0.83638835}
+      - {x: 9.513229, y: 0.58202326}
+      - {x: 9.500018, y: 0.09971955}
+      - {x: 8.944738, y: -1.8210263}
+      - {x: 9.854978, y: -3.1063461}
+      - {x: 5.1015186, y: -3.2706633}
+      - {x: -3.49586, y: -3.697398}
   m_UseDelaunayMesh: 1
 --- !u!1 &1940800064
 GameObject:
@@ -7192,7 +7223,7 @@ GameObject:
   - component: {fileID: 1955587762}
   - component: {fileID: 1955587761}
   - component: {fileID: 1955587765}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: Rocky
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7540,18 +7571,20 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 4.287792, y: 4.228443}
-      - {x: 4.175826, y: 0.8457694}
-      - {x: -3.5386908, y: 0.951612}
-      - {x: -3.452217, y: -3.9555893}
-      - {x: 9.284718, y: -4.0606055}
-      - {x: 10.238365, y: -3.6570363}
-      - {x: 10.537987, y: -3.1485133}
-      - {x: 10.135895, y: -2.2498312}
-      - {x: 9.696373, y: -1.7630863}
-      - {x: 9.96228, y: -0.808215}
-      - {x: 8.91243, y: 1.0386281}
-      - {x: 9.410813, y: 4.2120943}
+    - - {x: -3.468997, y: -3.9950604}
+      - {x: -3.538388, y: 0.8262303}
+      - {x: 4.3712497, y: 0.9419577}
+      - {x: 4.201583, y: 4.18742}
+      - {x: 9.378699, y: 4.233775}
+      - {x: 8.950692, y: 1.1879407}
+      - {x: 9.940001, y: -0.6951691}
+      - {x: 9.743108, y: -1.7377174}
+      - {x: 10.198311, y: -2.1721532}
+      - {x: 10.570467, y: -3.1266408}
+      - {x: 10.27839, y: -3.6512837}
+      - {x: 9.180498, y: -4.1017675}
+      - {x: 5.366306, y: -4.054507}
+      - {x: -3.468997, y: -3.9950604}
   m_UseDelaunayMesh: 1
 --- !u!1 &1957143475
 GameObject:
@@ -7836,7 +7869,7 @@ GameObject:
   - component: {fileID: 2004541549}
   - component: {fileID: 2004541548}
   - component: {fileID: 2004541547}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Road (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8101,7 +8134,7 @@ GameObject:
   - component: {fileID: 2076828854}
   - component: {fileID: 2076828853}
   - component: {fileID: 2076828852}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: Rocky (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
