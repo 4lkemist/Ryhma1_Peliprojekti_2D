@@ -15,12 +15,14 @@ public class CollectPowerScript : MonoBehaviour
     [SerializeField] private Transform pointA; // Start point
     [SerializeField] private Transform pointB; // Control point
     [SerializeField] private Transform pointC; // End point
+    private Vector3 pointAPosition;
+    private Vector3 pointBPosition;
+    private Vector3 pointCPosition;
 
     [Header("Movement Settings")]
     [SerializeField] private float moveSpeed = 0.5f; // Movement speed along curve
+    [SerializeField] private float startDelay = 1f; // Delay before movement starts
     [SerializeField] private bool moveOnStart = true; // Start moving automatically
-
-
 
     private bool collected = false; // Prevents multiple triggers
     private bool isMoivng = false; // Flag to control movement along the curve
@@ -39,6 +41,14 @@ public class CollectPowerScript : MonoBehaviour
 
     private void Start()
     {
+        pointAPosition = pointA.position;
+        pointBPosition = pointB.position;
+        pointCPosition = pointB.position;
+
+
+
+
+
         if (triggeredByBox)
         {
             StartCollectedMovement();
@@ -54,7 +64,7 @@ public class CollectPowerScript : MonoBehaviour
         t += Time.deltaTime / moveSpeed;
         float curveTime = Mathf.Clamp01(t);
 
-        transform.position = QuadraticBezier(pointA.position, pointB.position, pointC.position, curveTime);
+        transform.position = QuadraticBezier(pointAPosition, pointBPosition, pointCPosition, curveTime);
 
         if (t >= 1f)
         {
@@ -97,12 +107,19 @@ public class CollectPowerScript : MonoBehaviour
     }
     private void StartCollectedMovement()
     {
-        t = 0f; // Reset the parameter for the curve
-        isMoivng = true; // Start moving along the curve
+        StartCoroutine(StartMovementWithDelay());
 
-        transform.position = pointA.position; // Start at point A
     }
 
+    private System.Collections.IEnumerator StartMovementWithDelay()
+    {
+        yield return new WaitForSeconds(startDelay);
+
+        t = 0f;
+        isMoivng = true;
+
+        transform.position = pointAPosition;
+    }
     private void FinishCollectedMovement()
     {
         if (destroyOnCollect)
@@ -119,5 +136,7 @@ public class CollectPowerScript : MonoBehaviour
         float u = 1f - time;
         return (u * u * a) + (2f * u * time * b) + (time * time * c);
     }
+
+
 
 }

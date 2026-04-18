@@ -17,6 +17,11 @@ public class TrapFreeze : MonoBehaviour
     private GameManager gameManager;
     private bool isTriggered = false; // Prevents multiple triggers at the same time
 
+
+    private void OnEnable()
+    {
+        isTriggered = false;
+    }
     void Start()
     {
         // Find GameManager
@@ -78,4 +83,11 @@ public class TrapFreeze : MonoBehaviour
         isTriggered = false;
         gameObject.SetActive(false);
     }
+
+    public void AnimationEnd()
+    {
+        gameObject.SetActive(false);
+    }
+
+
 }

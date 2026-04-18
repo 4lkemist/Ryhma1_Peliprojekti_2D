@@ -44,7 +44,7 @@ public class RockBehaviorScript : MonoBehaviour
         brokenRock.SetActive(true); // Active rock peaces
         
         gameObject.SetActive(false); // Disable original rocl
-        Destroy(brokenRock, destroyDelay); // Activate timer
+        Destroy(transform.parent.gameObject, destroyDelay); // Activate timer
     }
 
 

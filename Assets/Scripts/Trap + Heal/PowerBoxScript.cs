@@ -28,6 +28,7 @@ public class PowerBoxScript : MonoBehaviour// ,IDamageable
     [Header("Health Potion")]
     [SerializeField] private bool dropHealthPotion; // if true box will drop health potion when destroyed
     [SerializeField] private GameObject healthPotionPrefab; // set health potion prefab in inspector
+    [SerializeField] private Transform potionSpawnpoint;
 
 
     [Header("FairyEnergy Settings")]
@@ -75,8 +76,12 @@ public class PowerBoxScript : MonoBehaviour// ,IDamageable
 
                 // ForceMode2D.Impulse = instant force (like a jump)
                 rb.AddForce(Vector2.up * bounceForce, ForceMode2D.Impulse);
+                if (currentBounces <= 0)
+                {
+                    BreakBox();
+                }
 
-                
+
             }
 
             else if (damagedByHit)
@@ -84,8 +89,7 @@ public class PowerBoxScript : MonoBehaviour// ,IDamageable
                 TakeDamage(1);
             }
 
-            BreakBox();
-
+       
 
         }
     }
@@ -101,7 +105,9 @@ public class PowerBoxScript : MonoBehaviour// ,IDamageable
     private void HealthPotionDrop()
     {
 
-        Instantiate(healthPotionPrefab, transform.position, Quaternion.identity);
+        Instantiate(healthPotionPrefab, potionSpawnpoint.position, Quaternion.identity);
+        dropHealthPotion = false;
+
     }
     /* do we need this ?? v 
     public void PowerEnergy(int fairyEnergy)
@@ -113,7 +119,8 @@ public class PowerBoxScript : MonoBehaviour// ,IDamageable
     {
         if (dropHealthPotion) HealthPotionDrop(); // drop health potion if true
 
-        GiveFairyEnergy(); // give fairy energy to player
+        
+            GiveFairyEnergy(); // give fairy energy to player
         
         for (int i = 0; i < fairyEnergy; i++)
         {
@@ -126,8 +133,17 @@ public class PowerBoxScript : MonoBehaviour// ,IDamageable
 
 
 
+        
+            //gameObject.SetActive(false); // disable box after breaking
         }
-        //gameObject.SetActive(false); // disable box after breaking
+        if (destroyOnBreak)
+        {
+            Destroy(gameObject, destroyDelay);
+        }
+        else
+        {
+            gameObject.SetActive(false);
+        }
 
     }
     private void GiveFairyEnergy()

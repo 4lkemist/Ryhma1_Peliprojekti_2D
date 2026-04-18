@@ -706,7 +706,7 @@ GameObject:
   - component: {fileID: 129380820}
   - component: {fileID: 129380819}
   - component: {fileID: 129380818}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: Bricky
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1662,6 +1662,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1780471060}
     - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
+      propertyPath: powerBoxUI
+      value: 
+      objectReference: {fileID: 356388791}
+    - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: _HpAnimatorScript
       value: 
       objectReference: {fileID: 1027330956}
@@ -1717,6 +1721,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2909035803469108421, guid: 63fc52fb2cd0c794d9cf870c7ed21454, type: 3}
   m_PrefabInstance: {fileID: 259772052}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &232791269
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 232791270}
+  m_Layer: 7
+  m_Name: PotionSpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &232791270
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 232791269}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.4, y: -0.96, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 569916111}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &256376730
 GameObject:
   m_ObjectHideFlags: 0
@@ -2483,6 +2518,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &356388791 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8443298300135508991, guid: bcde33d653ce5d1468f22121115ff5ac, type: 3}
+  m_PrefabInstance: {fileID: 283071224}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &363242057
 GameObject:
   m_ObjectHideFlags: 0
@@ -2606,7 +2646,7 @@ GameObject:
   - component: {fileID: 569916110}
   - component: {fileID: 569916112}
   - component: {fileID: 569916113}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: PowerBox
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2686,6 +2726,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1990470897}
+  - {fileID: 232791270}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &569916112
@@ -2705,14 +2746,15 @@ MonoBehaviour:
   boxHealth: 1
   fairyEnergy: 2
   bouncesToDestroy: 1
-  bounceForce: 10
-  destroyOnBreak: 0
+  bounceForce: 25
+  destroyOnBreak: 1
   destroyDelay: 0.5
   playerTag: Player
-  dropHealthPotion: 0
+  dropHealthPotion: 1
   healthPotionPrefab: {fileID: 4837688632678304112, guid: e1fae6450eaa17749b5976869755eb6d, type: 3}
+  potionSpawnpoint: {fileID: 232791270}
   fairyEnergyPrefab: {fileID: 8468960120807227990, guid: 63fc52fb2cd0c794d9cf870c7ed21454, type: 3}
-  energyMoveAmount: 2
+  energyMoveAmount: 1
   energyDelayMovement: 1
   energyFinalLocation: {fileID: 1990470897}
 --- !u!61 &569916113
@@ -3931,6 +3973,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!20 &1001965871 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 328782038697171054, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
+  m_PrefabInstance: {fileID: 1796677112}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1027330951
 GameObject:
   m_ObjectHideFlags: 0
@@ -5435,7 +5482,7 @@ Transform:
   m_GameObject: {fileID: 1280748694}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 223.076, y: 1.1669999, z: 0}
+  m_LocalPosition: {x: 235.69, y: 7.18, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5514,7 +5561,7 @@ SpriteShapeRenderer:
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
+  m_DynamicOccludee: 0
   m_StaticShadowCaster: 0
   m_MotionVectors: 1
   m_LightProbeUsage: 1
@@ -5797,7 +5844,7 @@ GameObject:
   - component: {fileID: 1461261072}
   m_Layer: 0
   m_Name: Main Camera
-  m_TagString: MainCamera
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6007,6 +6054,10 @@ PrefabInstance:
     - target: {fileID: 6449379238203052284, guid: 43a34296ce4851147aa525151d233acf, type: 3}
       propertyPath: m_Name
       value: SlimeMonster
+      objectReference: {fileID: 0}
+    - target: {fileID: 6449379238203052284, guid: 43a34296ce4851147aa525151d233acf, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 6449379238203052284, guid: 43a34296ce4851147aa525151d233acf, type: 3}
       propertyPath: m_IsActive
@@ -6974,7 +7025,7 @@ PrefabInstance:
     - target: {fileID: 2033122378848650271, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
-      objectReference: {fileID: 1906132521}
+      objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
       value: 176.2593
@@ -6989,7 +7040,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5621989525144252306, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_TagString
-      value: MainCamera
+      value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 8834899389568943163, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[7].x
@@ -7262,12 +7313,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1711898318290558743, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 1001965871}
+    - target: {fileID: 1711898318290558743, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_DefaultActionMap
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 3536210523001074332, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: enemyLayers.m_Bits
-      value: 256
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3536210523001074332, guid: bbc51795514716e269bac834a4da7693, type: 3}
+      propertyPath: groundLayer.m_Bits
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7665,7 +7724,7 @@ GameObject:
   - component: {fileID: 1990470897}
   m_Layer: 0
   m_Name: Movement last direction
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: -1412012063857583412, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7790,7 +7849,7 @@ GameObject:
   - component: {fileID: 2010312073}
   - component: {fileID: 2010312072}
   - component: {fileID: 2010312071}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: Bricky (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8197,6 +8256,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2495191764001857459, guid: e1fae6450eaa17749b5976869755eb6d, type: 3}
+      propertyPath: m_BodyType
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3863391301922649416, guid: e1fae6450eaa17749b5976869755eb6d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 114.14

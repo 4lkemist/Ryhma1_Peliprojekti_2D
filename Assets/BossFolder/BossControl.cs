@@ -42,7 +42,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private Transform insideRightSpawner;
 
     [Header("Spike Marker")]
-    [SerializeField] private GameObject spikeMarker;
+    [SerializeField] private GameObject spikeMarkerPrefab;
     [SerializeField] private float spikeMarkerDuration = 2f;
 
 
@@ -215,16 +215,13 @@ public class BossControl : MonoBehaviour, IDamageable
             trapSpawner.position.y, 0f
         );
 
-        // Show marker where spike will appear
-        spikeMarker.transform.position = attackPosition; spikeMarker.SetActive(true);
+        // Spawn marker prefab
+        GameObject marker = Instantiate(spikeMarkerPrefab, attackPosition, Quaternion.identity);
 
         // Wait before spawning spike
         yield return new WaitForSeconds(spikeMarkerDuration);
+        Destroy(marker);
 
-        // Hide marker
-        spikeMarker.SetActive(false);
-
-        // Spawn spike at the saved position
         Instantiate(spikeAttack, attackPosition, Quaternion.identity);
     }
 
@@ -287,23 +284,15 @@ public class BossControl : MonoBehaviour, IDamageable
             player.transform.position.x,
             trapSpawner.position.y, 0f);
 
-        // Show marker where trap will activate
-        spikeMarker.transform.position = trapPosition;
-        spikeMarker.SetActive(true);
+        GameObject marker = Instantiate(spikeMarkerPrefab, trapPosition, Quaternion.identity);
 
         // Wait before activating trap
         yield return new WaitForSeconds(spikeMarkerDuration);
 
-        // Hide marker
-        spikeMarker.SetActive(false);
+        Destroy(marker);
 
-        // Reset trap object first
         trapAttack.SetActive(false);
-
-        // Move trap to saved position
         trapAttack.transform.position = trapPosition;
-
-        // Activate trap
         trapAttack.SetActive(true);
     }
     public void SetSoulState(bool state)
