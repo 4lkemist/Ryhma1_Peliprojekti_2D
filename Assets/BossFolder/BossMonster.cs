@@ -10,6 +10,7 @@ public class BossMonster : MonoBehaviour, IDamageable
     [Header("Stats")]
     [SerializeField] private int maxHealth = 3; // Max HP of the monster
     [SerializeField] private float damageAmount = 10f; // Damage dealt to player on contact
+    [SerializeField] private float bounceForce = 5f; // Force applied to player on collision
 
     [Header("References")]
     [SerializeField] private SoulCage soulCage;
@@ -72,11 +73,14 @@ public class BossMonster : MonoBehaviour, IDamageable
         gameObject.SetActive(false);
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnCollisionEnter2D(Collision2D other)
     {
+        Rigidbody2D rb = other.gameObject.GetComponent<Rigidbody2D>();
+        rb.AddForce(Vector2.up * bounceForce, ForceMode2D.Impulse);
         // If colliding with player  deal damage
-        if (other.CompareTag(playerTag))
+        if (other.gameObject.CompareTag(playerTag))
         {
+
             gameManager.TakeDamage(damageAmount);
         }
     }

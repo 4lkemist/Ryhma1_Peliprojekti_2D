@@ -22,7 +22,7 @@ public class CollectPowerScript : MonoBehaviour
     [Header("Movement Settings")]
     [SerializeField] private float moveSpeed = 0.5f; // Movement speed along curve
     [SerializeField] private float startDelay = 1f; // Delay before movement starts
-    [SerializeField] private bool moveOnStart = true; // Start moving automatically
+    //[SerializeField] private bool moveOnStart = true; // Start moving automatically
 
     private bool collected = false; // Prevents multiple triggers
     private bool isMoivng = false; // Flag to control movement along the curve

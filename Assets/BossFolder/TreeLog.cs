@@ -6,7 +6,7 @@ public class TreeLog : MonoBehaviour
     [Header("Fall Settings")]
     [SerializeField] private float fallSpeed = 10f; // Downward speed
 
-    [SerializeField] private string groundLayerName = "Ground";
+    //[SerializeField] private string groundLayerName = "Ground";
     private int groundLayer;
     private Rigidbody2D rb;
     private bool hasHitGround = false;

@@ -14,7 +14,7 @@ public class BossSpike : MonoBehaviour
     [SerializeField] private float deactivationDelay = 2f; // How long spike stays before being destroyed
     [SerializeField] private float damageAmount = 15f;     // Damage dealt to player
 
-    [SerializeField] private float markerDuration = 2f;
+    //[SerializeField] private float markerDuration = 2f;
 
     // Start and target positions for movement
     private Vector3 startPosition;
