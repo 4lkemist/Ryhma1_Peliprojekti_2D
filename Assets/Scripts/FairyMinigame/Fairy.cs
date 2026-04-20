@@ -41,5 +41,11 @@ public class Fairy : MonoBehaviour
             Debug.Log("Player collected a key!"); // Debug.Log message saying that player has collected a key
             Destroy(other.gameObject); // Destroy the key gameObject aka "collect it"
         }
+        
+        if (other.gameObject.CompareTag("Obstacle"))
+        {
+            Debug.Log("OUCHIEEEEEEE THAT FUCKIN HURT");
+            Destroy(other.gameObject);
+        }
     }
 }

@@ -1161,6 +1161,18 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
+      propertyPath: obstacle.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
+      propertyPath: spawnIntervalObstacle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
+      propertyPath: 'obstacle.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2724667874516608260, guid: a253265e6499e6545a72e96c3d8918af, type: 3}
+    - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: collectibles.Array.size
       value: 1
       objectReference: {fileID: 0}
