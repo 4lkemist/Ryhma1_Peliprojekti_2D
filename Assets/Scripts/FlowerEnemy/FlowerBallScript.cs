@@ -27,7 +27,8 @@ public class FlowerBallScript : MonoBehaviour
         gameManager = FindFirstObjectByType<GameManager>();
         // Get Rigidbody2D component from this object
         rb = GetComponent<Rigidbody2D>();
-
+        if (rb == null)
+            Debug.LogError("Rigidbody2D missing from bullet prefab!");
         if (gameManager == null)
         {
             Debug.LogError("GameManager not found in scene!");
@@ -79,7 +80,7 @@ public class FlowerBallScript : MonoBehaviour
         }
 
         // object hit specific object to destroy -- WALL
-        if (collision.gameObject.name == "TriggerDestroy")
+        if (collision.gameObject.name == "TriggerDestroy" || collision.gameObject.name == "TriggerDestroy2")
         {
             speed = 0f;
             animator.SetTrigger("Hit"); // Inside animator is destroy..

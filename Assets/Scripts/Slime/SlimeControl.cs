@@ -4,7 +4,7 @@ public class SlimeControl : MonoBehaviour, IDamageable
 
 {
     // Reference to GameManager for dealing damage to the player
-    [Header("Add Gamemanager")]
+    [Header("Add Gamemanager Here")]
     [SerializeField] private GameManager gameManager;
 
     // Movement speed of the slime
@@ -40,6 +40,16 @@ public class SlimeControl : MonoBehaviour, IDamageable
 
     private Transform currentTarget; // Current patrol target that the slime is moving toward
 
+
+    
+
+    private void Awake()
+    {
+        if (gameManager == null)
+        {
+            gameManager = FindFirstObjectByType<GameManager>();
+        }
+    }
 
     void Start()
     {

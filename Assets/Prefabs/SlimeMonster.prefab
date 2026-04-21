@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 8065787959363738331}
   - component: {fileID: 6378517681738006918}
   - component: {fileID: 8181464244885689290}
-  - component: {fileID: 6515925638503222242}
   - component: {fileID: 5459358687490160060}
   - component: {fileID: 1633422631884016470}
   m_Layer: 8
@@ -140,43 +139,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!70 &6515925638503222242
-CapsuleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6449379238203052284}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: -0.73905593, y: 0.02008638}
-  m_Size: {x: 2.3609097, y: 2.3609097}
-  m_Direction: 1
 --- !u!61 &5459358687490160060
 BoxCollider2D:
   m_ObjectHideFlags: 0
