@@ -4,11 +4,11 @@
 - Active scene:
   - Name: Blockout_test
   - Tags:
-    - Untagged, Respawn, Finish, EditorOnly, MainCamera, Player, GameController, Key, Teleport, Spikes, Terrain
+    - Untagged, Respawn, Finish, EditorOnly, MainCamera, Player, GameController, Key, Teleport, Spikes, Cage, Terrain, Obstacle
   - Layers:
     - Default, TransparentFX, Ignore Raycast, Ground, Water, UI, interactable, enemyLayers
 - Active game object:
-  - Name: FallingPlatform (7)
+  - Name: GameManager
   - Tag: Untagged
-  - Layer: Ground
+  - Layer: UI
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->

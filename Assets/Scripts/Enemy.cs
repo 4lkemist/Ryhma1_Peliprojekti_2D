@@ -66,7 +66,7 @@ public class Enemy : MonoBehaviour, IDamageable
         if (!other.gameObject.CompareTag("Player")) return;
         if (damageTimer > 0f) return;
 
-        GameManager.Instance.TakeDamage(damageAmount);
+        GameManager.Instance.TakeDamage(damageAmount, transform.position);
         // Reset cooldown so the next hit can't trigger immediately
         damageTimer = damageCooldown;
     }

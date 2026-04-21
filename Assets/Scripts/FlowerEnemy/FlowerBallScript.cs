@@ -73,7 +73,7 @@ public class FlowerBallScript : MonoBehaviour
             speed = 0f;
             hasHit = true; // mark hit as true
             Debug.Log("HIT HAS HIT HIT TRUE");
-            gameManager.TakeDamage(10f); // How much damage. 
+            gameManager.TakeDamage(10f, transform.position); // How much damage. 
             animator.SetTrigger("Hit"); // Inside animator is destroy..
 
         }

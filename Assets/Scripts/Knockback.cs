@@ -7,6 +7,8 @@ public class Knockback : MonoBehaviour
     public float knockbackTime = 0.2f;
     public float horizontalForce = 8f;
     public float verticalForce = 5f;
+    public float hitDirectionalForce = 10f; // Extra force applied along the raw hit direction (both axes)
+    public AnimationCurve knockbackCurve; // Optional curve to modulate force over time (x: 0-1 normalized time, y: multiplier)
 
     private Rigidbody2D rb;
     private Coroutine activeKnockback;
@@ -29,14 +31,18 @@ public class Knockback : MonoBehaviour
     private IEnumerator KnockbackRoutine(Vector2 direction)
     {
         IsBeingKnockedBack = true;
+        
 
-        Vector2 force = new Vector2(direction.x * horizontalForce, verticalForce);
+        Vector2 force = new Vector2(direction.x * horizontalForce, verticalForce) + direction * hitDirectionalForce;
+        Debug.Log($"[Knockback] Triggered on {gameObject.name} | direction: {direction} | inputForce (horizontal): {direction.x * horizontalForce} | constForce (vertical): {verticalForce} | hitDirectionalForce: {direction * hitDirectionalForce} | total force: {force}");
 
         float elapsed = 0f;
         while (elapsed < knockbackTime)
         {
             elapsed += Time.fixedDeltaTime;
-            rb.linearVelocity = force;
+            float t = Mathf.Clamp01(elapsed / knockbackTime);
+            float multiplier = (knockbackCurve != null && knockbackCurve.length > 0) ? knockbackCurve.Evaluate(t) : 1f;
+            rb.linearVelocity = force * multiplier;
             yield return new WaitForFixedUpdate();
         }
 

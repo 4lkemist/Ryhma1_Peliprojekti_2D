@@ -44,7 +44,9 @@ GameObject:
   - component: {fileID: 3328375790779069168}
   - component: {fileID: 2895758438492199488}
   - component: {fileID: 3536210523001074332}
+  - component: {fileID: 3881255429866815075}
   - component: {fileID: 8700516665716529817}
+  - component: {fileID: 2471658250052031429}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -192,12 +194,12 @@ MonoBehaviour:
   attackCooldown: 0.5
   enemyLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   interactPoint: {fileID: 6466626682066653135}
   interactRange: 0
   interactableLayers:
     serializedVersion: 2
-    m_Bits: 128
+    m_Bits: 64
   FacingDirection: 1
   dashSpeed: 50
   dashDuration: 0.2
@@ -207,8 +209,21 @@ MonoBehaviour:
   groundCheckRadius: 0.5
   groundLayer:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 8
   isGrounded: 0
+--- !u!114 &3881255429866815075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6539878092023424056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cef0cab771003ed83abc2552da0fffc1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerTP
+  destination: {fileID: 0}
 --- !u!96 &8700516665716529817
 TrailRenderer:
   serializedVersion: 4
@@ -328,6 +343,28 @@ TrailRenderer:
   m_Autodestruct: 0
   m_Emitting: 0
   m_ApplyActiveColorSpace: 1
+--- !u!114 &2471658250052031429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6539878092023424056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a3e4cbbb1b92cb8b99a4250affbf908, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knockback
+  knockbackTime: 0.2
+  horizontalForce: 8
+  verticalForce: 5
+  hitDirectionalForce: 10
+  knockbackCurve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &7195375187562058227
 GameObject:
   m_ObjectHideFlags: 0
