@@ -40,7 +40,7 @@ public class Player : MonoBehaviour
     public float normalGravity;       // Gravity scale when grounded or at apex. Try 3.
     public float fallGravity;         // Gravity scale while falling — higher = faster fall. Try 5–7.
     public float jumpGravity;         // Gravity scale while rising — lower = floatier apex. Try 2–3.
-
+    private Knockback Knockback;
 
     // ── Attack ──────────────────────────────────────────────
     // attackPoint: place a child Transform at the fist/sword position.
@@ -114,6 +114,7 @@ public class Player : MonoBehaviour
         // no need to manually assign it unless the hierarchy is non-standard.
         anim = GetComponentInChildren<Animator>();
         sr = GetComponentInChildren<SpriteRenderer>();
+        Knockback = GetComponentInChildren<Knockback>();
     }
 
     // Update runs every frame — used for input-driven or visual logic
@@ -130,7 +131,7 @@ public class Player : MonoBehaviour
         HandleJump();               // Apply jump/jump-cut velocity
         TryDash();                  // Start, continue, or end the dash
         HandleAttack();             // Fire the attack when input + cooldown allow
-        if (!isDashing) HandleMovement(); // Normal horizontal movement — suppressed while dashing
+        if (!isDashing && (Knockback == null || !Knockback.IsBeingKnockedBack)) HandleMovement(); // Normal horizontal movement — suppressed while dashing or knocked back
         ApplyVariableGravity();     // Adjust gravity scale based on current vertical velocity
     }
 

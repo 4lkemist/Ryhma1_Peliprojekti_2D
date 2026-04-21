@@ -58,6 +58,7 @@ public class GameManager : MonoBehaviour
     // Reference to the Player script — found automatically via tag in Awake().
     // You can read Player.FacingDirection etc. from here if needed.
     public Player Player;
+    private Knockback _playerKnockback;
 
     // ── UI ───────────────────────────────────────────────────
     // Assign the root GameObject of your pause menu UI here.
@@ -110,6 +111,7 @@ public class GameManager : MonoBehaviour
         // Automatically locate the Player by tag — no manual drag-drop needed.
         // Will throw a NullReferenceException if no GameObject is tagged "Player".
         Player = GameObject.FindWithTag("Player").GetComponent<Player>();
+        _playerKnockback = Player.GetComponentInChildren<Knockback>();
 
         CurrentHealth = MaxHealth; // Always start at full health
     }
@@ -141,14 +143,38 @@ public class GameManager : MonoBehaviour
     // Example: GameManager.Instance.TakeDamage(10f);
     public void TakeDamage(float amount)
     {
-        if (IsInvincible) return; // Ignore damage during respawn invincibility window
+        if (IsInvincible) return;
 
         CurrentHealth -= amount;
         CurrentHealth = Mathf.Clamp(CurrentHealth, 0f, MaxHealth);
-        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth); // Notify health UI
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
+
+        // Push player opposite to their facing direction
+        if (_playerKnockback != null)
+            _playerKnockback.Trigger(new Vector2(-Player.FacingDirection, 0f));
 
         if (CurrentHealth <= 0f)
-            OnPlayerDied?.Invoke(); // Notify death listeners (game-over screen, etc.)
+            OnPlayerDied?.Invoke();
+    }
+
+    // Overload: pass the world position of the hit source for accurate push direction.
+    // Example: GameManager.Instance.TakeDamage(10f, enemy.transform.position);
+    public void TakeDamage(float amount, Vector2 sourcePosition)
+    {
+        if (IsInvincible) return;
+
+        CurrentHealth -= amount;
+        CurrentHealth = Mathf.Clamp(CurrentHealth, 0f, MaxHealth);
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
+
+        if (_playerKnockback != null)
+        {
+            Vector2 dir = ((Vector2)Player.transform.position - sourcePosition).normalized;
+            _playerKnockback.Trigger(dir);
+        }
+
+        if (CurrentHealth <= 0f)
+            OnPlayerDied?.Invoke();
     }
 
     // Call this to restore the player's health (pickups, checkpoints, etc.).
