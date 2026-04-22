@@ -4,7 +4,7 @@ public class SlimeControl : MonoBehaviour, IDamageable
 
 {
     // Reference to GameManager for dealing damage to the player
-    [Header("Add Gamemanager")]
+    [Header("Add Gamemanager Here")]
     [SerializeField] private GameManager gameManager;
 
     // Movement speed of the slime
@@ -36,14 +36,26 @@ public class SlimeControl : MonoBehaviour, IDamageable
 
     private Rigidbody2D rb;
     private Animator animator;
+    private DamageFlash damageFlash;
 
     private Transform currentTarget; // Current patrol target that the slime is moving toward
 
+
+    
+
+    private void Awake()
+    {
+        if (gameManager == null)
+        {
+            gameManager = FindFirstObjectByType<GameManager>();
+        }
+    }
 
     void Start()
     {
 
         animator = GetComponent<Animator>(); // Get Animator component from this object
+        damageFlash = GetComponentInChildren<DamageFlash>();
         currentHealth = MaxHealth; // Set current health to maximum at start
         currentTarget = pointA; // Start by moving toward pointA
 
@@ -67,6 +79,7 @@ public class SlimeControl : MonoBehaviour, IDamageable
     {
         currentHealth -= damage;
         Debug.Log($"{gameObject.name} took {damage} damage. Health: {currentHealth}/{MaxHealth}");
+        damageFlash?.CallDamageFlash();
 
         // Destroy the enemy when health reaches zero
         if (currentHealth <= 0) Destroy(gameObject);

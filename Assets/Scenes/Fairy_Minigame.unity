@@ -1171,7 +1171,7 @@ PrefabInstance:
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: 'obstacle.Array.data[0]'
       value: 
-      objectReference: {fileID: 2724667874516608260, guid: a253265e6499e6545a72e96c3d8918af, type: 3}
+      objectReference: {fileID: 5557269614760906962, guid: 801af2cf10723d84495aa318938e326f, type: 3}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: collectibles.Array.size
       value: 1
@@ -1179,7 +1179,7 @@ PrefabInstance:
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: 'collectibles.Array.data[0]'
       value: 
-      objectReference: {fileID: 8435861936026831309, guid: f19e128d8d5757547b23410903d76486, type: 3}
+      objectReference: {fileID: 937804672348862688, guid: 960ffa9ad18a37841b67b1be04e691fc, type: 3}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: 'collectibles.Array.data[1]'
       value: 

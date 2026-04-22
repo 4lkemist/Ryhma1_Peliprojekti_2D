@@ -20,7 +20,7 @@ public class RockBehaviorScript : MonoBehaviour
             SetToBroken();
             Debug.Log("Trap triggered by player!");
 
-            GameManager.Instance.TakeDamage(damageAmount); // Deal Damage
+            GameManager.Instance.TakeDamage(damageAmount, transform.position); // Deal Damage
 
         }
 
