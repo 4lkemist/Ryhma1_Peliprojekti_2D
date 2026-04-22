@@ -26,6 +26,8 @@ public class SlimeControl : MonoBehaviour, IDamageable
     // -1 = left, 1 = right
     private float moveDirection = -1f;
 
+    private bool isFacingRight = false; // Track the current facing direction of the slime
+
 
 
 
@@ -65,6 +67,8 @@ public class SlimeControl : MonoBehaviour, IDamageable
 
     void Update()
     {
+       
+
         // Move continuously left or right based on moveDirection
         transform.Translate(Vector2.right * moveDirection * speed * Time.deltaTime);
 

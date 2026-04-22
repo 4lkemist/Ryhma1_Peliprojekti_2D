@@ -34,10 +34,6 @@ public class FlowerBallScript : MonoBehaviour
             Debug.LogError("GameManager not found in scene!");
         }
 
-        if (rb == null)
-        {
-            Debug.LogError("Rigidbody2D missing from bullet prefab!");
-        }
     }
 
     void Update()
@@ -66,24 +62,27 @@ public class FlowerBallScript : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
+
         if (hasHit) return; // Double hit checker
 
         //object hit player tag -- PLAYEE
         if (collision.gameObject.CompareTag(playerTag))
         {
+            animator.SetTrigger("Hit"); // Inside animator is destroy..
             speed = 0f;
             hasHit = true; // mark hit as true
-            Debug.Log("HIT HAS HIT HIT TRUE");
+
             gameManager.TakeDamage(10f, transform.position); // How much damage. 
-            animator.SetTrigger("Hit"); // Inside animator is destroy..
+
 
         }
 
-        // object hit specific object to destroy -- WALL
+
         if (collision.gameObject.name == "TriggerDestroy" || collision.gameObject.name == "TriggerDestroy2")
         {
-            speed = 0f;
             animator.SetTrigger("Hit"); // Inside animator is destroy..
+            speed = 0f;
+
 
         }
 
