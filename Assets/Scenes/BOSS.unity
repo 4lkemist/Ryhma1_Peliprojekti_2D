@@ -1577,7 +1577,7 @@ Transform:
   m_GameObject: {fileID: 341021185}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 88.53, y: -16.19, z: 0}
+  m_LocalPosition: {x: 88.4, y: -16.31, z: 0}
   m_LocalScale: {x: 1.5935632, y: 3.0614932, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4148,11 +4148,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.1
+      value: 91.8
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.3
+      value: 19.2
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4573,6 +4573,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 899086901465722352, guid: ffc69ad8d13de364899681e884f06808, type: 3}
+      propertyPath: m_IncludeLayers.m_Bits
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1247546722809415047, guid: ffc69ad8d13de364899681e884f06808, type: 3}
       propertyPath: m_Name
       value: BossMob
@@ -5524,7 +5528,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 214f0ed8ab881b84aaf35502d2f78ac4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossHealth
-  maxHealth: 20
+  maxHealth: 16
   currentHealth: 0
   hpToPhase2: 15
   hpToPhase3: 10
@@ -5552,6 +5556,7 @@ MonoBehaviour:
   spawnMob: {fileID: 421428322}
   bossCage: {fileID: 1030656248}
   bossSoul: {fileID: 1781874160}
+  BossDeathWall: {fileID: 2111697906}
   soulDamageNeededToClose: 4
   soulCage: {fileID: 1030656253}
 --- !u!4 &1619111319
@@ -5913,11 +5918,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.388151
+      value: 91.68418
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.9985948
+      value: 15.884869
       objectReference: {fileID: 0}
     - target: {fileID: 1055537622852932865, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: layers.Array.size
@@ -5973,11 +5978,11 @@ PrefabInstance:
       objectReference: {fileID: 141289084}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.41739
+      value: 90.28261
       objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.6191701
+      value: 17.88083
       objectReference: {fileID: 0}
     - target: {fileID: 5621989525144252306, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_Name
@@ -6428,7 +6433,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &1781874161
 SpriteRenderer:
   serializedVersion: 2
@@ -7093,7 +7098,7 @@ GameObject:
   - component: {fileID: 2111697909}
   - component: {fileID: 2111697908}
   m_Layer: 0
-  m_Name: Static Sprite (8)
+  m_Name: Static Sprite - Remove This on boss death
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

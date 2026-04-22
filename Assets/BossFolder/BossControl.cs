@@ -57,6 +57,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [Header("Boss Sage and Soul")]
     [SerializeField] private GameObject bossCage;
     [SerializeField] private GameObject bossSoul;
+    [SerializeField] private GameObject BossDeathWall;
     // private bool isCageDeactivated = false; // If cage is destroyed, player can hit boss soul
 
     // Boss can only take damage while soul is open
@@ -183,6 +184,9 @@ public class BossControl : MonoBehaviour, IDamageable
     {
         // add here what happens when boss dies !
         Debug.Log("Boss Died");
+        BossDeathWall.SetActive(false); // remove wall when boss dies
+
+
     }
 
 
