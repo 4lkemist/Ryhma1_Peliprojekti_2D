@@ -19,9 +19,11 @@ public class FlowerScript : MonoBehaviour, IDamageable
 
 
     private Animator animator;
+    private DamageFlash damageFlash;
     void Start()
     {
         animator = GetComponent<Animator>();
+        damageFlash = GetComponentInChildren<DamageFlash>();
         currentHealth = MaxHealth;
 
         InvokeRepeating("SpawnBall", SpawnDelay, SpawnTimer);
@@ -51,7 +53,7 @@ public class FlowerScript : MonoBehaviour, IDamageable
     {
         currentHealth -= damage;
         Debug.Log($"{gameObject.name} took {damage} damage. Health: {currentHealth}/{MaxHealth}");
-
+        damageFlash?.CallDamageFlash();
         // Destroy the enemy when health reaches zero
         if (currentHealth <= 0) Destroy(gameObject);
     }

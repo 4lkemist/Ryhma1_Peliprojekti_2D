@@ -12,10 +12,10 @@ GameObject:
   - component: {fileID: 7057961765585786630}
   - component: {fileID: 7126209922911707545}
   - component: {fileID: 6653727906383120748}
-  - component: {fileID: 7113486398176772425}
+  - component: {fileID: 2402112602884596068}
   m_Layer: 0
   m_Name: Key_Placeholder
-  m_TagString: Untagged
+  m_TagString: Key
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -158,7 +158,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 4
---- !u!114 &7113486398176772425
+--- !u!114 &2402112602884596068
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

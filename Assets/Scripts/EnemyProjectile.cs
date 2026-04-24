@@ -49,7 +49,7 @@ public class EnemyProjectile : MonoBehaviour
 
         if(other.gameObject.CompareTag("Player"))
         {
-            gameManager.TakeDamage(10f); // How much damage.
+            gameManager.TakeDamage(10f, transform.position); // How much damage.
             Destroy(gameObject);
         }
 

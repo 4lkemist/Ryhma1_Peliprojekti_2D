@@ -31,7 +31,7 @@ public class TriggerAreaBed : MonoBehaviour
 
             if (Keyboard.current.eKey.isPressed)
             {
-                Debug.Log("Holding E"); // Interacti tähän 
+                Debug.Log("Holding E"); // Interacti tï¿½hï¿½n 
 
             }
 
@@ -52,7 +52,7 @@ public class TriggerAreaBed : MonoBehaviour
         if (playerInside && Keyboard.current.eKey.wasPressedThisFrame)
         {
             Debug.Log("E pressed inside trigger");
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+            LoadingScreenManager.Instance.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
 
 
         }

@@ -20,22 +20,26 @@ public class GameManagerUI : MonoBehaviour
 
     //Power counter UI
    [Header("Collected Power Counter")]
-   [SerializeField] private TextMeshProUGUI powerText; // UI text element
+    [SerializeField] private GameObject powerBoxUI; // Full UI panel / box
+    [SerializeField] private TextMeshProUGUI powerText; // UI text element
+    [SerializeField] private float powerUIVisibleTime = 2f; // ShowTimeDelay
 
-    private int powerCount = 1; // Stores how many items player has collected
+    private int powerCount = 1; // Stores how many items player has collected - 1 because 0 is = dead
+    private Coroutine hidePowerUICoroutine;
 
-    //private int currentIndex = 0; // Keeps track of which slot should be activated next
-
+   
 
     void Start()
     {
         MaxHealth = GameManager.Instance.MaxHealth; // Initialize MaxHealth from GameManager
         Health = GameManager.Instance.CurrentHealth; // Initialize Health from GameManager
+
         healthBar.SetMaxHealth(MaxHealth); // Set the max health on the health bar UI
         healthBar.SetHealth(Health); // Set the current health on the health bar UI
         _HpAnimatorScript.TestAnimation(Health); // Initialize the health animation based on the current health
 
         UpdatePowerUI(); // Initialize UI text
+        powerBoxUI.SetActive(false); // powerEnergy Hide UI on start
 
 
         GameManager.Instance.OnHealthChanged += HandleHealthChanged; // Subscribe to the health changed event to update the UI when health changes
@@ -78,15 +82,38 @@ public class GameManagerUI : MonoBehaviour
     }
 
     // CALLED when player collects item
-    public void AddPower()
+    public void AddPower(int amount)
     {
-        powerCount++; // Increase count
+        powerCount += amount; // Increase count
         UpdatePowerUI(); // Update UI text
+        ShowPowerUI();
     }
 
     // Updates UI text
     private void UpdatePowerUI()
     {
         powerText.text = powerCount.ToString();
+    }
+
+    private void ShowPowerUI() // Shows the power UI and starts/reset the hide timer
+    {
+        powerBoxUI.SetActive(true); // Make UI visible
+
+        // Stop previous coroutine if it's still running (prevents multiple timers)
+        if (hidePowerUICoroutine != null)
+        {
+            StopCoroutine(hidePowerUICoroutine);
+        }
+        // Start a new coroutine to hide the UI after a delay
+        hidePowerUICoroutine = StartCoroutine(HidePowerUIAfterDelay());
+    }
+    private IEnumerator HidePowerUIAfterDelay()  // Coroutine that hides the UI after a set amount of time
+    {
+        yield return new WaitForSeconds(powerUIVisibleTime);  // Wait for the defined visible time
+
+        powerBoxUI.SetActive(false); // Hide UI
+
+        // Clear coroutine reference 
+        hidePowerUICoroutine = null;
     }
 }

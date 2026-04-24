@@ -20,7 +20,7 @@ public class RockBehaviorScript : MonoBehaviour
             SetToBroken();
             Debug.Log("Trap triggered by player!");
 
-            GameManager.Instance.TakeDamage(damageAmount); // Deal Damage
+            GameManager.Instance.TakeDamage(damageAmount, transform.position); // Deal Damage
 
         }
 
@@ -44,7 +44,7 @@ public class RockBehaviorScript : MonoBehaviour
         brokenRock.SetActive(true); // Active rock peaces
         
         gameObject.SetActive(false); // Disable original rocl
-        Destroy(brokenRock, destroyDelay); // Activate timer
+        Destroy(transform.parent.gameObject, destroyDelay); // Activate timer
     }
 
 

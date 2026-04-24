@@ -4,22 +4,22 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Trap_1
-  - Heal_1
-  - Sword
+  - Key
+  - Teleport
   - Spikes
   - Cage
   - Terrain
+  - Obstacle
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Ground
   - Water
   - UI
-  - Ground
   - interactable
   - enemyLayers
+  - 
   - 
   - 
   - 
@@ -46,12 +46,6 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
-    locked: 0
-  - name: New Layer 1
-    uniqueID: 4269192521
-    locked: 0
-  - name: ParticleInLight
-    uniqueID: 3921708509
     locked: 0
   m_RenderingLayers:
   - Default
