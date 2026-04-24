@@ -79,7 +79,7 @@ public class BasicEnemy : MonoBehaviour, IDamageable
             if (timer > 2)
             {
                 timer = 0;
-                shoot();
+                Shoot();
             }
         }
     }
@@ -90,7 +90,7 @@ public class BasicEnemy : MonoBehaviour, IDamageable
     // The projectile itself that shoots out of this point has it's own script called EnemyProjectile
     // Basic Enemy prefab includes ProjectilePosition as it's child object so for this enemy you don't have to make a new one
 
-    void shoot()
+    void Shoot()
     {
         Instantiate(projectile, projectilePos.position, Quaternion.identity);
     }
