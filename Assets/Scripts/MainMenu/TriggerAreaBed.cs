@@ -31,7 +31,7 @@ public class TriggerAreaBed : MonoBehaviour
 
             if (Keyboard.current.eKey.isPressed)
             {
-                Debug.Log("Holding E"); // Interacti tähän 
+                Debug.Log("Holding E"); // Interacti tï¿½hï¿½n 
 
             }
 
