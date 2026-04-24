@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class KeyManager : MonoBehaviour
 {
@@ -32,5 +33,7 @@ public class KeyManager : MonoBehaviour
         Debug.Log("Player completed minigame! Changing scene in a couple of seconds..."); // scene change countdown start message for the Debug.Log
         yield return new WaitForSeconds(2); // Duration of the countdown (2 seconds)
         Debug.Log("Scene change complete!"); // scene changes
+        // Below is the next scene that will be loaded upon completion of the minigame
+        //SceneManager.LoadScene("Underground_blockout");
     }
 }

@@ -10,8 +10,7 @@ public class BossMonster : MonoBehaviour, IDamageable
     [Header("Stats")]
     [SerializeField] private int maxHealth = 3; // Max HP of the monster
     [SerializeField] private float damageAmount = 10f; // Damage dealt to player on contact
-    [SerializeField] private float bounceForce = 5f; // Force applied to player on collision
-
+  
     [Header("References")]
     [SerializeField] private SoulCage soulCage;
 
@@ -22,6 +21,7 @@ public class BossMonster : MonoBehaviour, IDamageable
 
     private Vector3 startPosition; // Spawn position (used for reset)
 
+    private DamageFlash damageFlash;
 
 
     private void Start()
@@ -30,8 +30,11 @@ public class BossMonster : MonoBehaviour, IDamageable
         gameManager = FindAnyObjectByType<GameManager>();
 
         GameObject playerObject = GameObject.FindGameObjectWithTag(playerTag); //Find player
-
+        damageFlash = GetComponentInChildren<DamageFlash>();
         player = playerObject.transform; // Store transform position
+
+
+
 
     }
 
@@ -48,15 +51,34 @@ public class BossMonster : MonoBehaviour, IDamageable
             player.position,
             moveSpeed * Time.deltaTime
         );
+
+        // Calculate horizontal direction to player
+        float direction = player.position.x - transform.position.x;
+
+        // Prevent jitter when monster is very close to player on X axis
+        if (Mathf.Abs(direction) < 0.01f) return;
+
+
+        // Flip sprite based on player direction
+        if (direction != 0) 
+        {
+            transform.localScale = new Vector3(
+                direction > 0 ? -1f : 1f,
+                1f,
+                1f
+            );
+        }
     }
 
     public void TakeDamage(int damage)
     {
+        damageFlash?.CallDamageFlash();
         // Reduce health when taking damage
         currentHealth -= damage;
 
         if (currentHealth <= 0)
         {
+            
             Die();
         }
     }
@@ -68,19 +90,21 @@ public class BossMonster : MonoBehaviour, IDamageable
 
         // Reset position back to original spawn point
         transform.position = startPosition;
-
+       
         // Disable instead of destroying (for reuse)
         gameObject.SetActive(false);
     }
 
     private void OnCollisionEnter2D(Collision2D other)
     {
-        Rigidbody2D rb = other.gameObject.GetComponent<Rigidbody2D>();
-        rb.AddForce(Vector2.up * bounceForce, ForceMode2D.Impulse);
+        // Only react to player collision
+        if (!other.gameObject.CompareTag(playerTag)) return;
+
+        
         // If colliding with player  deal damage
         if (other.gameObject.CompareTag(playerTag))
         {
-
+            // Deal damage to player through GameManager
             gameManager.TakeDamage(damageAmount);
         }
     }

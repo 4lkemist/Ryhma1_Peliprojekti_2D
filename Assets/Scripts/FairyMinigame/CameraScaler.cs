@@ -2,8 +2,6 @@ using UnityEngine;
 
 public class CameraScaler : MonoBehaviour
 {
-    // nevermind I didn't even need to make all this junk to have the game camera stay the same as the game window size gets adjusted
-    // and Unity does it much more cleanly than this code right here, though this kinda works too.
 
     public float targetAspect = 16f / 9f;
 
@@ -18,11 +16,10 @@ public class CameraScaler : MonoBehaviour
             Debug.LogError("CameraAspectRatioScaler requires a Camera component!");
             return;
         }
-        RecalculateCameraRect();
     }
 
 
-    void Update()
+    private void Update()
     {
         RecalculateCameraRect();
     }
