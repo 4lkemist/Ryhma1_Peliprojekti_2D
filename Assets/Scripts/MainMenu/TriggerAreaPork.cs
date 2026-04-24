@@ -4,6 +4,12 @@ using UnityEngine.InputSystem;
 
 public class TriggerAreaPork : MonoBehaviour
 {
+    [Header("Audio")]
+    [SerializeField] private AudioClip clip;
+    private AudioSource audioSource;
+
+    public Animator animator;
+
 
     [Header("Canvas")]
     [SerializeField]
@@ -15,6 +21,9 @@ public class TriggerAreaPork : MonoBehaviour
 
     void Start()
     {
+        animator = GetComponentInParent<Animator>();
+        audioSource = GetComponent<AudioSource>();
+
         // start corountine, will hide DogPArk after delay
         StartCoroutine(ShowPanel());
     }
@@ -30,6 +39,7 @@ public class TriggerAreaPork : MonoBehaviour
             if (Keyboard.current.eKey.isPressed)
             {
                 Debug.Log("Holding E"); // Interact
+
 
             }
 
@@ -49,6 +59,8 @@ public class TriggerAreaPork : MonoBehaviour
             DogPark.SetActive(true);
             Debug.Log("E pressed inside trigger");
 
+            audioSource.PlayOneShot(clip);
+            animator.SetTrigger("PetBark");
             StartCoroutine(ShowPanel()); // Start timer to hide DogPark after delay
 
         }
