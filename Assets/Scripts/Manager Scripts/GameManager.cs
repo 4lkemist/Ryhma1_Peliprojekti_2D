@@ -89,10 +89,10 @@ public class GameManager : MonoBehaviour
     // ── Scene Navigation ─────────────────────────────────────
     // Wire these to UI buttons via Inspector (Button → OnClick → GameManager → method).
     // Scenes must be added to Build Settings in the correct order for LoadNextLevel to work.
-    public void LoadNextLevel() => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
-    public void RestartLevel()  => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    public void LoadNextLevel() => LoadingScreenManager.Instance.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+    public void RestartLevel()  => LoadingScreenManager.Instance.LoadScene(SceneManager.GetActiveScene().buildIndex);
     // "MainMenu" must exactly match the scene name in Build Settings.
-    public void LoadMainMenu()  => SceneManager.LoadScene("MainMenu");
+    public void LoadMainMenu()  => LoadingScreenManager.Instance.LoadScene("MainMenu");
     // Does nothing in the Editor — only works in a built executable.
     public void QuitGame()      => Application.Quit();
 

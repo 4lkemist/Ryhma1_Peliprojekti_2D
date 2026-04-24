@@ -12,6 +12,9 @@ public enum SoundType
     Footstep,
     Attack,
     Death,
+    Interact,
+    Pickup,
+    
 }
 
 
@@ -41,21 +44,40 @@ public class SoundManager : MonoBehaviour
 
     public static void PlaySound(SoundType sound, float volume = 1f)
     {
-        AudioClip[] clip = _instance.soundlist[(int)sound].Sounds;
-        AudioClip randomClip = clip[UnityEngine.Random.Range(0, clip.Length)];
-         _instance._audioSource.PlayOneShot(randomClip, volume);
-        //_instance._audioSource.PlayOneShot(clip, volume);
+        int index = (int)sound;
+
+        if (_instance == null)
+        {
+            Debug.LogError("[SoundManager] No SoundManager instance found in scene.");
+            return;
+        }
+
+        if (index >= _instance.soundlist.Length)
+        {
+            Debug.LogError($"[SoundManager] SoundType '{sound}' index {index} is out of range. Soundlist has {_instance.soundlist.Length} entries. Did you add a new enum value? Save the scene to trigger OnValidate.");
+            return;
+        }
+
+        AudioClip[] clips = _instance.soundlist[index].Sounds;
+
+        if (clips == null || clips.Length == 0)
+        {
+            Debug.LogWarning($"[SoundManager] No AudioClips assigned for SoundType '{sound}'. Assign clips in the Inspector.");
+            return;
+        }
+
+        AudioClip randomClip = clips[UnityEngine.Random.Range(0, clips.Length)];
+        _instance._audioSource.PlayOneShot(randomClip, volume);
     }
-# if UNITY_EDITOR
-    private void OnEnable()
+#if UNITY_EDITOR
+    private void OnValidate()
     {
         string[] names = Enum.GetNames(typeof(SoundType));
         Array.Resize(ref soundlist, names.Length);
         for (int i = 0; i < soundlist.Length; i++)
             soundlist[i].name = names[i];
-        
     }
- #endif
+#endif
 }
 [Serializable]
 public struct Soundlist

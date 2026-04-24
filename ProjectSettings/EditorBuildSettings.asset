@@ -29,6 +29,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/_TestBoss.unity
     guid: 376d9fd487dcad84ca3afb057161b059
+    path: Assets/Scenes/Blockout_test.unity
+    guid: abfe28078ab8747419d3fea6f1b533dc
+  - enabled: 1
+    path: Assets/Scenes/Underground_blockout.unity
+    guid: 79c10959ced0af46981ef87874247391
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: db0ce29a6586d3d4f802f6ceaf108e56, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: a2fa1f8e22b3bcb44afd7c98707ee16f, type: 3}
