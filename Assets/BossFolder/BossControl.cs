@@ -41,6 +41,9 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private Transform insideLeftSpawner;
     [SerializeField] private Transform insideRightSpawner;
 
+    [Header("Spawn Area Limit")]
+    [SerializeField] private BoxCollider2D spawnArea;
+
     [Header("Spike Marker")]
     [SerializeField] private GameObject spikeMarkerPrefab;
     [SerializeField] private float spikeMarkerDuration = 2f;
@@ -193,10 +196,12 @@ public class BossControl : MonoBehaviour, IDamageable
 
     public void BossThrowRock()
     {
-        // Spawn a rock attack above the player's current X position. PREFAB
 
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-        Vector3 spawnPositionSky = new Vector3(player.transform.position.x, skySpawner.transform.position.y, 0f);
+
+        // Uuus commentiii!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+        float spawnX = GetClampedPlayerX();
+
+        Vector3 spawnPositionSky = new Vector3(spawnX, skySpawner.position.y, 0f);
 
         GameObject rock = Instantiate(rockAttack, spawnPositionSky, Quaternion.identity);
 
@@ -211,13 +216,9 @@ public class BossControl : MonoBehaviour, IDamageable
 
     private IEnumerator BossSpawnSpikeRoutine()
     {
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        float spawnX = GetClampedPlayerX();
 
-        // Save attack position immediately so player movement later does not affect it
-        Vector3 attackPosition = new Vector3(
-            player.transform.position.x,
-            trapSpawner.position.y, 0f
-        );
+        Vector3 attackPosition = new Vector3(spawnX, trapSpawner.position.y, 0f);
 
         // Spawn marker prefab
         GameObject marker = Instantiate(spikeMarkerPrefab, attackPosition, Quaternion.identity);
@@ -320,6 +321,18 @@ public class BossControl : MonoBehaviour, IDamageable
         soulCage.CloseSoul();
 
         Debug.Log("Soul phase closed. Boss cannot be damaged now.");
+    }
+
+
+    private float GetClampedPlayerX()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+
+        return Mathf.Clamp(
+            player.transform.position.x,
+            spawnArea.bounds.min.x,
+            spawnArea.bounds.max.x
+        );
     }
 }
 
