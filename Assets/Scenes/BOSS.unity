@@ -5016,7 +5016,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1385333535
 Transform:
   m_ObjectHideFlags: 0
@@ -5044,7 +5044,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e1affea6e0dc4514789d0790b28b2c9f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
-  soundlist: []
+  soundlist:
+  - name: SWORD
+    sounds: []
+  - name: Land
+    sounds: []
+  - name: Jump
+    sounds: []
+  - name: Hurt
+    sounds: []
+  - name: Footstep
+    sounds: []
+  - name: Attack
+    sounds: []
+  - name: Death
+    sounds: []
+  - name: Interact
+    sounds: []
+  - name: Pickup
+    sounds: []
 --- !u!82 &1385333537
 AudioSource:
   m_ObjectHideFlags: 0
