@@ -131,7 +131,7 @@ GameObject:
   - component: {fileID: 123596685}
   - component: {fileID: 123596684}
   - component: {fileID: 123596687}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: Bricky (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -548,7 +548,7 @@ GameObject:
   - component: {fileID: 690024924}
   - component: {fileID: 690024923}
   - component: {fileID: 690024926}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: Bricky (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1900,8 +1900,7 @@ EdgeCollider2D:
   - {x: 35.823673, y: 23.48614}
   - {x: 54.762074, y: 28.027472}
   - {x: 58.97521, y: 41.680264}
-  - {x: 59.6727, y: 47.769226}
-  - {x: 59.8686, y: 49.479412}
+  - {x: 59.42244, y: 49.92557}
   - {x: 65.609825, y: 49.924873}
   - {x: 155.64879, y: 49.77984}
   - {x: 155.52202, y: 42.449768}
