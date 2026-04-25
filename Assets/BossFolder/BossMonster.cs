@@ -18,21 +18,28 @@ public class BossMonster : MonoBehaviour, IDamageable
     private Transform player; // Player transform(position) reference
     private GameManager gameManager;
 
-
+    private SpriteRenderer spriteRenderer; 
+   
     private Vector3 startPosition; // Spawn position (used for reset)
 
     private DamageFlash damageFlash;
 
+    private void Awake()
+    {
+        // Get components in Awake so they are ready before OnEnable
+        damageFlash = GetComponentInChildren<DamageFlash>();
+        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+    }
 
     private void Start()
     {
 
+        // Find GameManager in scene
         gameManager = FindAnyObjectByType<GameManager>();
 
-        GameObject playerObject = GameObject.FindGameObjectWithTag(playerTag); //Find player
-        damageFlash = GetComponentInChildren<DamageFlash>();
-        player = playerObject.transform; // Store transform position
-
+        // Find player by tag and store transform
+        GameObject playerObject = GameObject.FindGameObjectWithTag(playerTag);
+        player = playerObject.transform;
 
 
 
@@ -42,6 +49,11 @@ public class BossMonster : MonoBehaviour, IDamageable
     {
         currentHealth = maxHealth;  // Reset health when monster is activated
         startPosition = transform.position;  // Save spawn position (used when resetting after death)
+
+        spriteRenderer.material.SetFloat("_FlashAmount", 0f);
+        // Reset color back to original on respawn
+
+        
     }
     private void Update()
     {

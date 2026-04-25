@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using UnityEngine;
 
 public class NyxCageScript : MonoBehaviour, IDamageable
@@ -6,6 +6,8 @@ public class NyxCageScript : MonoBehaviour, IDamageable
     [Header("Cage")]
     [SerializeField] private GameObject nyxMagicCage;
     [SerializeField] private float cageBreakDelay = 0.2f;
+    [SerializeField] private int fullHp = 2;
+    [SerializeField] private int currentHp;
 
     [Header("Nyx Dialogue")]
     [SerializeField] private GameObject dialogueBox;
@@ -24,8 +26,9 @@ public class NyxCageScript : MonoBehaviour, IDamageable
 
     [Header("End Objects")]
     [SerializeField] private GameObject objectToDisable;
-    [SerializeField] private GameObject objectToEnable;
+    [SerializeField] private GameObject objectRealNyxColor;
 
+    private SpriteRenderer spriteRenderer;
 
 
     private bool hasTriggered = false;
@@ -33,58 +36,74 @@ public class NyxCageScript : MonoBehaviour, IDamageable
 
     private void Start()
     {
-       // objectToEnable = objToEnab objectToEnable.GetComponent<SpriteRenderer>();
+        // Get SpriteRenderer from this object
+        spriteRenderer = GetComponent<SpriteRenderer>();
+   
+       
+
+        // Set current health to full at start
+        currentHp = fullHp;
     }
     private IEnumerator NyxCageSequence()
     {
+        // Step 1: Small delay before cage breaks
         yield return new WaitForSeconds(cageBreakDelay);
 
-        if (nyxMagicCage != null)
-            nyxMagicCage.SetActive(false);
+        // step 2:Nyx moves upward
 
-        if (nyx != null)
+        Vector3 startPos = nyx.position;
+        Vector3 targetPos = startPos + Vector3.up * moveUpAmount;
+
+        while (Vector3.Distance(nyx.position, targetPos) > 0.05f)
         {
-            Vector3 startPos = nyx.position;
-            Vector3 targetPos = startPos + Vector3.up * moveUpAmount;
+            nyx.position = Vector3.MoveTowards(
+                nyx.position,
+                targetPos,
+                moveUpSpeed * Time.deltaTime
+            );
 
-            while (Vector3.Distance(nyx.position, targetPos) > 0.05f)
-            {
-                nyx.position = Vector3.MoveTowards(
-                    nyx.position,
-                    targetPos,
-                    moveUpSpeed * Time.deltaTime
-                );
-
-                yield return null;
-            }
-
-            nyx.position = targetPos;
+            yield return null;
         }
 
-        if (dialogueBox != null)
-        {
-            dialogueBox.SetActive(true);
-            yield return new WaitForSeconds(dialogueTime);
-            dialogueBox.SetActive(false);
-        }
+        nyx.position = targetPos;
+
+        // Step 4: Show dialogue then hide it
+
+
+        dialogueBox.SetActive(true);
+        yield return new WaitForSeconds(dialogueTime);
+        dialogueBox.SetActive(false);
+
 
         yield return StartCoroutine(MoveNyxAlongCurve());
 
-       
-            objectToDisable.SetActive(false);
 
-        
-            //objectToEnable.
+        objectToDisable.SetActive(false);
+
+        // color  alpha change on objectToEnable;
+        SpriteRenderer sr = objectRealNyxColor.GetComponent<SpriteRenderer>();
+        Color color = sr.color;
+        color.a = 1f;
+        sr.color = color;
+
+        gameObject.SetActive(false);
+
     }
 
 
 
     private IEnumerator MoveNyxAlongCurve()
     {
-       
+        // Safety check — all three points required
+        if (nyx == null || pointA == null || pointB == null || pointC == null)
+        {
+            Debug.LogWarning("NyxCageScript: Bezier curve points missing!");
+            yield break;
+        }
 
         float t = 0f;
 
+        // Move Nyx along quadratic bezier curve A → B (control) → C
         while (t < 1f)
         {
             t += Time.deltaTime / curveSpeed;
@@ -94,12 +113,13 @@ public class NyxCageScript : MonoBehaviour, IDamageable
 
             yield return null;
         }
-
+        // Snap to exact end position
         nyx.position = pointC.position;
     }
 
     private Vector3 QuadraticBezier(float t, Vector3 a, Vector3 b, Vector3 c)
     {
+
         float u = 1f - t;
 
         return
@@ -112,9 +132,29 @@ public class NyxCageScript : MonoBehaviour, IDamageable
 
     public void TakeDamage(int damage)
     {
+       
         if (hasTriggered) return;
 
-        hasTriggered = true;
-        StartCoroutine(NyxCageSequence());
+        currentHp -= damage;
+
+
+        if (currentHp <= 0)
+        {
+            // Make sprite invisible
+            Color color = spriteRenderer.color;
+            color.a = 0f;
+            spriteRenderer.color = color;
+
+            hasTriggered = true;
+            StartCoroutine(NyxCageSequence());
+
+        }
     }
+
+
+    public void ChatBoxAuto()
+    {
+        dialogueBox.SetActive(true);
+    }
+
 }

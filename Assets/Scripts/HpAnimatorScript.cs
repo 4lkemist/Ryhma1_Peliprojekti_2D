@@ -52,5 +52,9 @@ public class HpAnimatorScript : MonoBehaviour
         }
     }
 
-   
+   public void PlayerRespawned()
+    {
+        healthChangeAnimationController.SetBool("IsLowHp", false);
+        healthChangeAnimationController.SetBool("IsFullHp", true);
+    }
 }

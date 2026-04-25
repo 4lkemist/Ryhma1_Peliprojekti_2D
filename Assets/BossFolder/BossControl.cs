@@ -42,7 +42,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private Transform insideRightSpawner;
 
     [Header("Spawn Area Limit")]
-    [SerializeField] private BoxCollider2D spawnArea;
+    [SerializeField] private BoxCollider2D spawnArea;  // Defines valid X range for attacks
 
     [Header("Spike Marker")]
     [SerializeField] private GameObject spikeMarkerPrefab;
@@ -56,6 +56,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private GameObject bossMeleeAttack;
     [SerializeField] private GameObject trapAttack;
     [SerializeField] private GameObject spawnMob;
+    [SerializeField] private GameObject platformAttack;
 
     [Header("Boss Sage and Soul")]
     [SerializeField] private GameObject bossCage;
@@ -93,24 +94,6 @@ public class BossControl : MonoBehaviour, IDamageable
         director.Play();
 
     }
-
-    /* COLOR FLASH
-    private IEnumerator Invincibility()
-    {
-        isInvincible = true; // Make boss temporarily invincible and flash white
-
-        for (int i = 0; i < 3; i++)
-        {
-            sprite.color = Color.white;
-            yield return new WaitForSeconds(0.5f);
-            sprite.color = originalColor;
-            yield return new WaitForSeconds(0.05f);
-        }
-
-        isInvincible = false;
-    }
-
-    */
 
     public void TakeDamage(int damage) // Called when this enemy receives damage
     {
@@ -198,9 +181,8 @@ public class BossControl : MonoBehaviour, IDamageable
     {
 
 
-        // Uuus commentiii!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+        // Spawn rock above player's clamped X position
         float spawnX = GetClampedPlayerX();
-
         Vector3 spawnPositionSky = new Vector3(spawnX, skySpawner.position.y, 0f);
 
         GameObject rock = Instantiate(rockAttack, spawnPositionSky, Quaternion.identity);
@@ -216,11 +198,11 @@ public class BossControl : MonoBehaviour, IDamageable
 
     private IEnumerator BossSpawnSpikeRoutine()
     {
+        // Get clamped player X and set attack position
         float spawnX = GetClampedPlayerX();
-
         Vector3 attackPosition = new Vector3(spawnX, trapSpawner.position.y, 0f);
 
-        // Spawn marker prefab
+        // Spawn warning marker at attack position
         GameObject marker = Instantiate(spikeMarkerPrefab, attackPosition, Quaternion.identity);
 
         // Wait before spawning spike
@@ -273,6 +255,16 @@ public class BossControl : MonoBehaviour, IDamageable
 
     }
 
+    public void RockPlatformGround()
+    {
+        // Get clamped player X position within spawn area
+        float spawnX = GetClampedPlayerX();
+
+        // Spawn platform at ground spawner height at player X position
+        Vector3 spawnPosition = new Vector3(spawnX, groundSpawner.position.y, 0f);
+
+        Instantiate(platformAttack, spawnPosition, Quaternion.identity);
+    }
 
 
     public void BossTrapAttack()

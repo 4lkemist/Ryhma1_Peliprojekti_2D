@@ -79,6 +79,7 @@ public class GameManagerUI : MonoBehaviour
     public void DieFreeze() // when we do die mechanic for player, we add it maybe here? - jyri/oliver
     {
         Debug.Log("DIe");
+
     }
 
     // CALLED when player collects item

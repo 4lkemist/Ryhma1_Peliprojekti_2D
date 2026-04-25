@@ -12,4 +12,9 @@ public class CreditsScript : MonoBehaviour
         creditsBox.SetActive(false);
         mainMenuBox.SetActive(true);
     }
+
+    public void OnEndGame()
+    {
+        LoadingScreenManager.Instance.LoadScene("_MainMenu");
+    }
 }
