@@ -771,6 +771,7 @@ GameObject:
   - component: {fileID: 818765005}
   - component: {fileID: 818765008}
   - component: {fileID: 818765009}
+  - component: {fileID: 818765010}
   m_Layer: 3
   m_Name: Bricky
   m_TagString: Untagged
@@ -2038,7 +2039,7 @@ PolygonCollider2D:
     serializedVersion: 2
     m_Bits: 4294967295
   m_IsTrigger: 0
-  m_UsedByEffector: 0
+  m_UsedByEffector: 1
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
@@ -2163,6 +2164,24 @@ PolygonCollider2D:
       - {x: 132.67415, y: -12.505672}
       - {x: -1.9578407, y: -12.91636}
   m_UseDelaunayMesh: 1
+--- !u!252 &818765010
+SurfaceEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 818765004}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_Speed: 1
+  m_SpeedVariation: 0
+  m_ForceScale: 0.1
+  m_UseContactForce: 0
+  m_UseFriction: 1
+  m_UseBounce: 1
 --- !u!1 &979929320
 GameObject:
   m_ObjectHideFlags: 0
