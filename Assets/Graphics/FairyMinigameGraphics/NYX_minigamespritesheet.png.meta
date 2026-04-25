@@ -108,10 +108,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1024
+        width: 1011
         height: 1024
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.6836669, y: 0.6437392}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -128,12 +128,12 @@ TextureImporter:
       name: NYX_minigamespritesheet_1
       rect:
         serializedVersion: 2
-        x: 1024
+        x: 1012
         y: 0
-        width: 1024
+        width: 1036
         height: 1024
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.68366694, y: 0.6437392}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
