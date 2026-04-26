@@ -43,6 +43,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private Transform woodLogSpawner;
     [SerializeField] private Transform insideLeftSpawner;
     [SerializeField] private Transform insideRightSpawner;
+    [SerializeField] private Transform platformSpawner;
 
     [Header("Spawn Area Limit")]
     [SerializeField] private BoxCollider2D spawnArea;  // Defines valid X range for attacks
@@ -273,13 +274,7 @@ public class BossControl : MonoBehaviour, IDamageable
 
     public void RockPlatformGround()
     {
-        // Get clamped player X position within spawn area
-        float spawnX = GetClampedPlayerX();
-
-        // Spawn platform at ground spawner height at player X position
-        Vector3 spawnPosition = new Vector3(spawnX, groundSpawner.position.y, 0f);
-
-        Instantiate(platformAttack, spawnPosition, Quaternion.identity);
+        Instantiate(platformAttack, platformSpawner.position, Quaternion.identity);
     }
 
 
@@ -337,7 +332,7 @@ public class BossControl : MonoBehaviour, IDamageable
 
     private float GetClampedPlayerX()
     {
-        
+
         return Mathf.Clamp(
             _player.position.x,
             spawnArea.bounds.min.x,

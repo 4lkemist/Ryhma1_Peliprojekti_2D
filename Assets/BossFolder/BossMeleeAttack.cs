@@ -1,40 +1,36 @@
+﻿using System.Collections;
 using UnityEngine;
-using System.Collections;
 
 public class BossMeleeAttack : MonoBehaviour
 {
 
     private GameManager gameManager;
-    
-    private string playerTag = "Player";
-    
 
-    [Header("Log")]
-    [SerializeField] private GameObject treeLog; // get treeLog gameobject
+    private string playerTag = "Player";
 
     [Header("Attack")]
     [SerializeField] private bool isActive = true;  // Controls if attack is currently active
     [SerializeField] private Transform spawnPoint;  // Starting position for the attack
     [SerializeField] private float dmgAmount = 5f;  // Damage dealt to player
     [SerializeField] private float attackSpeed = 5f; // Movement speed of attack
-    [SerializeField] private float delayDisable = 5f; // Delay before disabling attack and log
+    [SerializeField] private float delayDisable = 2f; // Delay before disabling attack and log
 
     private bool isDisabling = false; // Prevents multiple coroutine calls
 
-
+    private GameObject platformToDestroy; // destoy this on impact
 
     void Start()
     {
         // Find GameManager
         gameManager = FindAnyObjectByType<GameManager>();
-       
+
 
     }
 
     // Update is called once per frame
     private void Update()
     {
-        if(!isActive) return; // Stop movement if attack is not active
+        if (!isActive) return; // Stop movement if attack is not active
 
         // Move right -> left
         transform.position += Vector3.left * attackSpeed * Time.deltaTime; // Move attack from right to left
@@ -47,7 +43,7 @@ public class BossMeleeAttack : MonoBehaviour
         isActive = true;
         isDisabling = false;
 
-        
+
         if (spawnPoint != null)
         {
             transform.position = spawnPoint.position; // Move attack to starting position
@@ -71,19 +67,15 @@ public class BossMeleeAttack : MonoBehaviour
 
         if (other.gameObject.CompareTag(playerTag))
         {
-                gameManager.TakeDamage(dmgAmount); // Deal damage to player 
+            gameManager.TakeDamage(dmgAmount); // Deal damage to player 
         }
-        else if (treeLog != null && other.gameObject == treeLog)
+        else if (other.gameObject.layer == LayerMask.NameToLayer("PlatformToDestroy"))
         {
-            // Prevent multiple triggers
             if (isDisabling) return;
-
             isDisabling = true;
-
-            // Start delayed disable logic
+            platformToDestroy = other.gameObject; 
             StartCoroutine(DisableAfterDelay());
         }
-
 
 
     }
@@ -93,9 +85,9 @@ public class BossMeleeAttack : MonoBehaviour
         //isActive = false; // Stop movement immediately
         yield return new WaitForSeconds(delayDisable); // Wait before disabling objects
 
-       
-            treeLog.SetActive(false); // Disable TreeLog object
-        
+
+        platformToDestroy.SetActive(false); // Disable TreeLog object
+
 
         ResetAndDisable(); // Disable melee attack object
         isDisabling = false;
