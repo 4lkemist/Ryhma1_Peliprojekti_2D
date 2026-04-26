@@ -1,6 +1,8 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Playables;
+using UnityEngine.SceneManagement;
+
 
 public class BossControl : MonoBehaviour, IDamageable
 {
@@ -30,6 +32,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private PlayableAsset phase1Timeline;
     [SerializeField] private PlayableAsset phase2Timeline;
     [SerializeField] private PlayableAsset phase3Timeline;
+    [SerializeField] private PlayableAsset phaseEndTimeline;
 
 
     [Header("Spawners")]
@@ -72,11 +75,16 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private int soulDamageNeededToClose = 20;
     [SerializeField] private SoulCage soulCage;
 
+    [Header("Animations")]
+    [SerializeField] private Animator bossAnimator;
+
+    private Transform _player; // Cached player reference
 
 
 
     private void Awake()
     {
+        _player = GameObject.FindGameObjectWithTag("Player").transform; // Cache player
         sprite = GetComponentInChildren<SpriteRenderer>();  // Get boss sprite and save original color for effect
         originalColor = sprite.color;
         currentHealth = maxHealth; // Set current health to maximum at start
@@ -112,7 +120,8 @@ public class BossControl : MonoBehaviour, IDamageable
         if (currentHealth <= 0)
         {
             Die();
-            Destroy(gameObject);
+            ChangeToPhase4();
+            return;
         }
         // Close soul phase after enough damage has been dealt
         if (soulDamageCounter >= soulDamageNeededToClose)
@@ -152,8 +161,17 @@ public class BossControl : MonoBehaviour, IDamageable
         PlayTimeline(phase3Timeline);
     }
 
+    private void ChangeToPhase4()
+    {
+
+        currentPhase = 4;
+        Debug.Log("Boss Died Start EndPhase");
+        PlayTimeline(phaseEndTimeline);
+
+    }
     private void CheckPhaseChange()
     {
+
         // Change from phase 1 to phase 2
         if (currentPhase == 1 && currentHealth <= hpToPhase2)
         {
@@ -164,6 +182,7 @@ public class BossControl : MonoBehaviour, IDamageable
         {
             ChangeToPhase3();
         }
+
     }
 
     private void Die()
@@ -230,12 +249,9 @@ public class BossControl : MonoBehaviour, IDamageable
     {
         // Do not spawn if mob is already active
         if (spawnMob.activeSelf) return;
-
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-
         // Check which inside spawner is farther from player
-        float distanceToLeft = Vector2.Distance(player.transform.position, insideLeftSpawner.position);
-        float distanceToRight = Vector2.Distance(player.transform.position, insideRightSpawner.position);
+        float distanceToLeft = Vector2.Distance(_player.position, insideLeftSpawner.position);
+        float distanceToRight = Vector2.Distance(_player.position, insideRightSpawner.position);
 
         Vector3 spawnPosition;
 
@@ -274,11 +290,9 @@ public class BossControl : MonoBehaviour, IDamageable
     }
     private IEnumerator BossTrapAttackRoutine()
     {
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-
         // Save trap position immediately
         Vector3 trapPosition = new Vector3(
-            player.transform.position.x,
+            _player.position.x,
             trapSpawner.position.y, 0f);
 
         GameObject marker = Instantiate(spikeMarkerPrefab, trapPosition, Quaternion.identity);
@@ -315,13 +329,17 @@ public class BossControl : MonoBehaviour, IDamageable
         Debug.Log("Soul phase closed. Boss cannot be damaged now.");
     }
 
+    public void ToEndScene()
+    {
+        LoadingScreenManager.Instance.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+    }
+
 
     private float GetClampedPlayerX()
     {
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-
+        
         return Mathf.Clamp(
-            player.transform.position.x,
+            _player.position.x,
             spawnArea.bounds.min.x,
             spawnArea.bounds.max.x
         );
