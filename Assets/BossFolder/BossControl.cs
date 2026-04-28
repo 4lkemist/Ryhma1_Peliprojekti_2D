@@ -274,7 +274,13 @@ public class BossControl : MonoBehaviour, IDamageable
 
     public void RockPlatformGround()
     {
-        Instantiate(platformAttack, platformSpawner.position, Quaternion.identity);
+        // Get random X position within spawn area bounds
+        float randomX = Random.Range(spawnArea.bounds.min.x, spawnArea.bounds.max.x);
+
+        // Spawn platform at ground spawner height at random X position
+        Vector3 spawnPosition = new Vector3(randomX, groundSpawner.position.y, 0f);
+
+        Instantiate(platformAttack, spawnPosition, Quaternion.identity);
     }
 
 

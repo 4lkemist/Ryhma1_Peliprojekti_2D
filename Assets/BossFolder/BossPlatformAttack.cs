@@ -1,39 +1,82 @@
+using System.Collections;
 using UnityEngine;
 
-public class BossPlatformAttack : MonoBehaviour
+public class RockPlatform : MonoBehaviour
 {
+    [SerializeField] private float moveDistance = 3f;     // How far platform rises
+    [SerializeField] private float moveSpeed = 5f;        // How fast platform rises
+    [SerializeField] private float sideMoveDist = 1f;     // How far side platform rises (less)
+    [SerializeField] private float sideSpawnOffset = 2f;  // How far to the side second platform spawns
+    [SerializeField] private GameObject sidePrefab;       // Side platform prefab
 
-    [SerializeField] private float moveAmount = 5f; // how much object will raise
-    [SerializeField] private float raiseSpeed = 2f; // how fast will raise start to finish
+    // Prevent side platform from spawning another side platform
+    private bool isSidePlatform = false;
 
-    private Vector3 _startPosition;
-    private Vector3 _targetPosition;
-    private bool _isMoving = false;
+    
+    private Vector3 spawnPosition;
+    private float sideOffset;
+    private bool hasSideSpawn = false;
 
-    private void OnEnable()
+    private void Start()
     {
-       
-        // Reset and start moving when object is activated
-        _startPosition = transform.position;
-        _targetPosition = _startPosition + new Vector3(0f, moveAmount, 0f);
-        
-        _isMoving = true;
+        // Start rising movement
+        StartCoroutine(RiseRoutine());
     }
 
-    private void Update()
+    public void SetSideSpawn(GameObject prefab, Vector3 originPos, float offset)
     {
-        if (!_isMoving) return;
+        // Store side spawn info for use after reaching target
+        sidePrefab = prefab;
+        spawnPosition = originPos;
+        sideOffset = offset;
+        hasSideSpawn = true;
+    }
 
-        transform.position = Vector3.MoveTowards(
-            transform.position,
-            _targetPosition,
-            raiseSpeed * Time.deltaTime
+ 
+
+    private IEnumerator RiseRoutine()
+    {
+        // Save ground position before moving
+        Vector3 groundPos = transform.position;
+        Vector3 targetPos = groundPos + Vector3.up * moveDistance;
+
+        // Move platform upward
+        while (Vector3.Distance(transform.position, targetPos) > 0.05f)
+        {
+            transform.position = Vector3.MoveTowards(
+                transform.position,
+                targetPos,
+                moveSpeed * Time.deltaTime
+            );
+            yield return null;
+        }
+
+        // Snap to target
+        transform.position = targetPos;
+
+        if (!isSidePlatform && sidePrefab != null)
+        {
+            SpawnSidePlatform(groundPos);
+        }
+    }
+
+    private void SpawnSidePlatform(Vector3 groundPos)
+    {
+        // Spawn side platform next to main platform at ground level
+        Vector3 sidePos = new Vector3(
+            groundPos.x + sideSpawnOffset,
+            groundPos.y,
+            0f
         );
 
-        // Stop when target reached
-        if (transform.position == _targetPosition)
+        GameObject side = Instantiate(sidePrefab, sidePos, Quaternion.identity);
+
+        // Set side platform to rise less and prevent infinite chain
+        RockPlatform sideRock = side.GetComponent<RockPlatform>();
+        if (sideRock != null)
         {
-            _isMoving = false;
+            sideRock.moveDistance = sideMoveDist;
+            sideRock.isSidePlatform = true;
         }
     }
 }
