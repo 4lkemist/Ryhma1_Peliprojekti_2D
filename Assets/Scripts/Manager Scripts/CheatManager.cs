@@ -174,6 +174,12 @@ public class CheatManager : MonoBehaviour
         godModeActive = !godModeActive;
         Debug.Log("[Cheat] IDDQD — God Mode " + (godModeActive ? "ON" : "OFF"));
     }
+
+    public void ToggleGodMode()
+    {
+        godModeActive = !godModeActive;
+        Debug.Log("[Cheat] ToggleGodMode() called — God Mode " + (godModeActive ? "ON" : "OFF"));
+    }
 }
 
 
