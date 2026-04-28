@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 9041212858060327164}
   - component: {fileID: 4907428810645172297}
   - component: {fileID: 1465376349576194428}
-  m_Layer: 10
+  m_Layer: 3
   m_Name: PlatformAttack Side
   m_TagString: Untagged
   m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
@@ -64,10 +64,10 @@ BoxCollider2D:
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -85,7 +85,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.30217013, y: -0.79709625}
+  m_Offset: {x: 0.006298423, y: 3.4184096}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -95,7 +95,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.39565974, y: 6.3253355}
+  m_Size: {x: 2.1115377, y: 0.51730585}
   m_EdgeRadius: 0
 --- !u!1 &6100854264813349297
 GameObject:
@@ -108,7 +108,7 @@ GameObject:
   - component: {fileID: 497293011911598673}
   - component: {fileID: 889991880461774653}
   - component: {fileID: 6512087433545293930}
-  m_Layer: 3
+  m_Layer: 10
   m_Name: BOSSPILLAR_PLACEHOLDER_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -219,11 +219,11 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.011479497, y: 3.5184143}
+  m_Offset: {x: 0.9055863, y: -0.27555525}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -233,5 +233,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.4043725, y: 0.5397048}
+  m_Size: {x: 0.57024086, y: 7.4317513}
   m_EdgeRadius: 0
