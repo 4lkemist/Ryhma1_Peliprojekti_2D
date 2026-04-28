@@ -1,4 +1,5 @@
 ﻿using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class BossMeleeAttack : MonoBehaviour
@@ -18,7 +19,7 @@ public class BossMeleeAttack : MonoBehaviour
     private bool isDisabling = false; // Prevents multiple coroutine calls
 
     private GameObject platformToDestroy; // destoy this on impact
-
+    private List<GameObject> platformsToDestroy = new List<GameObject>(); // List of platforms to destroy on impact
     void Start()
     {
         // Find GameManager
@@ -71,25 +72,34 @@ public class BossMeleeAttack : MonoBehaviour
         }
         else if (other.gameObject.layer == LayerMask.NameToLayer("PlatformToDestroy"))
         {
+            Debug.Log("BossMeleeAttack hit a platform to destroy: " + other.gameObject.name);
+            // add platform to list of platforms to destroy
+            platformsToDestroy.Add(other.gameObject);
+
+            
             if (isDisabling) return;
             isDisabling = true;
-            platformToDestroy = other.gameObject; 
+            platformToDestroy = other.gameObject;
             StartCoroutine(DisableAfterDelay());
         }
-
-
     }
+
 
     private IEnumerator DisableAfterDelay()
     {
-        //isActive = false; // Stop movement immediately
+        
         yield return new WaitForSeconds(delayDisable); // Wait before disabling objects
 
-
-        platformToDestroy.SetActive(false); // Disable TreeLog object
-
-
-        ResetAndDisable(); // Disable melee attack object
+        foreach (GameObject platform in platformsToDestroy)
+        {
+            if (platform != null)
+            {
+                platform.SetActive(false); // Disable all platforms in the list
+            }
+        }
+        platformsToDestroy.Clear(); // Clear the list after disabling platforms
+        ResetAndDisable();
         isDisabling = false;
+       
     }
 }

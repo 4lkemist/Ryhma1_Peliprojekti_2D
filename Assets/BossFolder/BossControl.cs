@@ -334,6 +334,10 @@ public class BossControl : MonoBehaviour, IDamageable
     {
         LoadingScreenManager.Instance.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
+    public void CompleteLevel()
+    {
+        GameManager.Instance.CompleteLevel();
+    }
 
 
     private float GetClampedPlayerX()
