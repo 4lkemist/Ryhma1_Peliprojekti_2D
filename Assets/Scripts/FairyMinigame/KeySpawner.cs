@@ -15,6 +15,9 @@ public class KeySpawner : MonoBehaviour
     // spawnAmount determines how many objects will be spawned at the same time upon spawn event triggering
     public int spawnAmount;
 
+    // this is for how many falling hazards will be spawned upon activation of the spawn event
+    public int spawnAmountObstacle;
+
     // This is just fetching the boxcollider of the spawner, which is set to trigger
     private BoxCollider2D box;
 
@@ -47,7 +50,7 @@ public class KeySpawner : MonoBehaviour
 
     void SpawnObstacle()
     {
-        for (int i = 0; i < spawnAmount; i++)
+        for (int i = 0; i < spawnAmountObstacle; i++)
         {
             // Call for the spawn position pick function
             Vector2 spawnPos = GetRandomPointInBounds();

@@ -689,6 +689,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1955986071922968195, guid: 456ca7bdcffed7c4fa1f54e00a47573f, type: 3}
+      propertyPath: gameOver
+      value: 
+      objectReference: {fileID: 8306164051217924499, guid: c02233ad9915ee149a22e82fa4ffa84f, type: 3}
+    - target: {fileID: 1955986071922968195, guid: 456ca7bdcffed7c4fa1f54e00a47573f, type: 3}
       propertyPath: explosionParticles
       value: 
       objectReference: {fileID: 1531512715189989789, guid: 78e023757debfc64f92e68d6235b8879, type: 3}
@@ -781,6 +785,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1471468363504127196, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
     - target: {fileID: 1973470639188578641, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
       propertyPath: m_Camera
       value: 
@@ -865,9 +873,57 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2449152537326446575, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2449152537326446575, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2449152537326446575, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2449152537326446575, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4144257537879297376, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4144257537879297376, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4144257537879297376, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4144257537879297376, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5302927432932206373, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
       propertyPath: m_Name
       value: Canvas_FairyMinigame
+      objectReference: {fileID: 0}
+    - target: {fileID: 7271139731656258097, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7271139731656258097, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7271139731656258097, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7271139731656258097, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -887,8 +943,20 @@ PrefabInstance:
       value: 0.8461298
       objectReference: {fileID: 0}
     - target: {fileID: 1928091956382288199, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
+      propertyPath: m_Size.y
+      value: 7.740141
+      objectReference: {fileID: 0}
+    - target: {fileID: 1928091956382288199, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: m_Offset.x
       value: -0.003281951
+      objectReference: {fileID: 0}
+    - target: {fileID: 1928091956382288199, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
+      propertyPath: m_Offset.y
+      value: 2.5938458
+      objectReference: {fileID: 0}
+    - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
+      propertyPath: spawnAmount
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: spawnInterval
@@ -897,6 +965,10 @@ PrefabInstance:
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: obstacle.Array.size
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
+      propertyPath: spawnAmountObstacle
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: spawnIntervalObstacle

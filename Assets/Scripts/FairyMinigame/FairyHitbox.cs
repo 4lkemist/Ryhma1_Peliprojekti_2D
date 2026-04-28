@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class FairyHitbox : MonoBehaviour
@@ -12,6 +13,8 @@ public class FairyHitbox : MonoBehaviour
 
     public ParticleSystem explosionParticles; // Referencing particle system for the death explosion effect
 
+    public GameObject gameOver; // referoidaan Game Overia mikä tapahtuu jos pelaaja menettää kaikki elämät
+
     public void LoseLife()
     {
         // decrease lives remaining
@@ -23,6 +26,7 @@ public class FairyHitbox : MonoBehaviour
         {
             Debug.Log("You lost haha too bad");
             Instantiate(explosionParticles, transform.position, Quaternion.identity); // This spawns particle explosion upon death, similar to Megaman death explosion
+            Instantiate(gameOver); // spawnaa GameOver GameObjecktin mikä odottaa muutaman sekunnin ja sitten lataa scenen
             Destroy(transform.parent.gameObject); // Destroy Fairy player and it's childobjects along with it
         }
 
