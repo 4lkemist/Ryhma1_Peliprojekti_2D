@@ -144,6 +144,8 @@ public class GameManager : MonoBehaviour
     public void TakeDamage(float amount)
     {
         if (IsInvincible) return;
+        Debug.Log($"TakeDamage called. CheatInstance={CheatManager.Instance != null}, GodMode={CheatManager.Instance?.godModeActive}");
+        if (CheatManager.Instance != null && CheatManager.Instance.godModeActive) return;
 
         CurrentHealth -= amount;
         CurrentHealth = Mathf.Clamp(CurrentHealth, 0f, MaxHealth);
@@ -162,7 +164,8 @@ public class GameManager : MonoBehaviour
     public void TakeDamage(float amount, Vector2 sourcePosition)
     {
         if (IsInvincible) return;
-
+        Debug.Log($"TakeDamage called. CheatInstance={CheatManager.Instance != null}, GodMode={CheatManager.Instance?.godModeActive}");
+        if (CheatManager.Instance != null && CheatManager.Instance.godModeActive) return;
         CurrentHealth -= amount;
         CurrentHealth = Mathf.Clamp(CurrentHealth, 0f, MaxHealth);
         OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
