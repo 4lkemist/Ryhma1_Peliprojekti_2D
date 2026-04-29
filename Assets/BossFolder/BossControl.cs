@@ -61,6 +61,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private GameObject trapAttack;
     [SerializeField] private GameObject spawnMob;
     [SerializeField] private GameObject platformAttack;
+    [SerializeField] private GameObject RangedMob;
 
     [Header("Boss Sage and Soul")]
     [SerializeField] private GameObject bossCage;
@@ -244,6 +245,33 @@ public class BossControl : MonoBehaviour, IDamageable
         // Restart melee attack object
         bossMeleeAttack.SetActive(false);
         bossMeleeAttack.SetActive(true);
+    }
+
+    public void BossSpawnRangedMobs()
+    {
+        // Do not spawn if mob is already active
+       // if (spawnMob.activeSelf) return;
+
+        // Check which inside spawner is farther from player
+        float distanceToLeft = Vector2.Distance(_player.position, insideLeftSpawner.position);
+        float distanceToRight = Vector2.Distance(_player.position, insideRightSpawner.position);
+
+        Vector3 spawnPosition;
+
+        // Spawn mob at the spawner farther away from player
+        if (distanceToRight < distanceToLeft)
+        {
+            spawnPosition = insideLeftSpawner.position;
+        }
+        else
+        {
+            spawnPosition = insideRightSpawner.position;
+        }
+
+        // 
+        RangedMob.transform.position = spawnPosition;
+        RangedMob.SetActive(true);
+
     }
 
     public void BossSpawnMobs()

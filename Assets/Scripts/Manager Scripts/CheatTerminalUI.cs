@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class CheatTerminalUI : MonoBehaviour
 {
@@ -28,7 +29,7 @@ public class CheatTerminalUI : MonoBehaviour
 
         if (entered == GodModeCode)
         {
-            if (CheatManger.Instance != null)
+            if (CheatManager.Instance != null)
             CheatManager.Instance.ToggleGodMode();
 
             if (feedbackText != null)
