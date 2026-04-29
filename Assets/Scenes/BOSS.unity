@@ -4473,7 +4473,7 @@ Transform:
   m_GameObject: {fileID: 1016023168}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 59.3, y: -11.1, z: 50}
+  m_LocalPosition: {x: 50.95, y: -11.1, z: 50}
   m_LocalScale: {x: 2.6932302, y: 2.2953334, z: 0.41378525}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5787,6 +5787,15 @@ MonoBehaviour:
     sounds: []
   - name: Pickup
     sounds: []
+  - name: BossAttacks
+    sounds:
+    - {fileID: 8300000, guid: 9455fd00c71bb9345af666c4a05b5864, type: 3}
+    - {fileID: 8300000, guid: f988837f60a4189458adf1f55a3967a1, type: 3}
+    - {fileID: 8300000, guid: a049fc1897e180740bbdb748f70933ce, type: 3}
+    - {fileID: 8300000, guid: 5bd9526b33e1cad42b81a5500e9f7ea3, type: 3}
+    - {fileID: 8300000, guid: d95749c96bc94b643bff145f8d045eca, type: 3}
+    - {fileID: 8300000, guid: 5e78897250273b34cad7e2b16b5fea65, type: 3}
+    - {fileID: 8300000, guid: 2a1c42347dc73a841848183db556090d, type: 3}
 --- !u!82 &1385333537
 AudioSource:
   m_ObjectHideFlags: 0
@@ -5925,7 +5934,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1418525750}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: ada7465235657a04383bdf1c956129e3, type: 2}
   m_InitialState: 0
   m_WrapMode: 1
   m_DirectorUpdateMode: 1
@@ -5950,7 +5959,7 @@ PlayableDirector:
   - key: {fileID: -7501978943236828291, guid: 0f7e18358ceb9634981cadfc7d41ca7c, type: 2}
     value: {fileID: 1619111321}
   - key: {fileID: -7444041307955018718, guid: 0f7e18358ceb9634981cadfc7d41ca7c, type: 2}
-    value: {fileID: 0}
+    value: {fileID: 1948343623}
   - key: {fileID: 3239625600070882650, guid: 174aacdfe78887945aacf77691b660dc, type: 2}
     value: {fileID: 1619111321}
   - key: {fileID: 4989485621660951788, guid: 174aacdfe78887945aacf77691b660dc, type: 2}
@@ -5960,7 +5969,7 @@ PlayableDirector:
   - key: {fileID: -7444041307955018718, guid: 174aacdfe78887945aacf77691b660dc, type: 2}
     value: {fileID: 0}
   - key: {fileID: -8252290424909837690, guid: ada7465235657a04383bdf1c956129e3, type: 2}
-    value: {fileID: 0}
+    value: {fileID: 1948343623}
   - key: {fileID: -6778890189815883008, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
     value: {fileID: 621149028}
   - key: {fileID: -232711070967667347, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
@@ -6023,6 +6032,12 @@ PlayableDirector:
     value: {fileID: 1331581137}
   - key: {fileID: 5665344781209221238, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
     value: {fileID: 1960986730}
+  - key: {fileID: -2184916671309969477, guid: 0f7e18358ceb9634981cadfc7d41ca7c, type: 2}
+    value: {fileID: 1016023171}
+  - key: {fileID: 8882310009999448188, guid: 174aacdfe78887945aacf77691b660dc, type: 2}
+    value: {fileID: 1016023171}
+  - key: {fileID: 7943382212544606960, guid: 174aacdfe78887945aacf77691b660dc, type: 2}
+    value: {fileID: 1948343623}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &1496743589
@@ -7829,7 +7844,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1948343624
 RectTransform:
   m_ObjectHideFlags: 0

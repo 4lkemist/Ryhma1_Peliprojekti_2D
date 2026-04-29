@@ -39,6 +39,11 @@ public class HellMobScript : MonoBehaviour,IDamageable
 
         player = GameObject.FindGameObjectWithTag("Player");
     }
+    private void OnEnable()
+    {
+        currentHealth = MaxHealth;
+        
+    }
 
 
     void Update()
@@ -48,47 +53,16 @@ public class HellMobScript : MonoBehaviour,IDamageable
         // I made an EnemyHandler prefab, which comes with Point A and Point B as it's child objects. At first the points and the line between them won't be visible in the scene
         // when placed. But when you put an enemy there, and set its Point A and Point B points in the editor, the points and the line between them shows up.
         // I also made a prefab of the said basic enemy
+        float distance = Vector2.Distance(transform.position, player.transform.position);
 
         Vector2 point = currentPoint.position - transform.position;
-        if (currentPoint == pointB.transform)
-        {
-            rb.linearVelocity = new Vector2(speed, 0);
-        }
-        else
-        {
-            rb.linearVelocity = new Vector2(-speed, 0);
-        }
-
-        if (Vector2.Distance(transform.position, currentPoint.position) < 0.5f && currentPoint == pointB.transform)
-        {
-            currentPoint = pointA.transform;
-        }
-        if (Vector2.Distance(transform.position, currentPoint.position) < 0.5f && currentPoint == pointA.transform)
-        {
-            currentPoint = pointB.transform;
-        }
-
-        float distance = Vector2.Distance(transform.position, player.transform.position);
-       // Debug.Log(distance);
-
-        // Below is the attack logic. When distance value is less than detection, the enemy will stop patrolling and begin firing projectiles at the player
-        // You can adjust the detection value in the editor, which affects from how close / far away the enemy detects the player and starts attacking
-        // When if statements are true, it proceedes to the void shoot section
-
-
         if (distance < detection)
         {
-            float direction = player.transform.position.x - transform.position.x;
-            // Flip sprite based on player direction
-            if (direction != 0)
-            {
-                transform.localScale = new Vector3(
-                    direction > 0 ? -1f : 1f,
-                    1f,
-                    1f
-                );
-            }
+            // Stop patrolling and face player when in range
             rb.linearVelocity = Vector2.zero;
+
+            // Flip towards player
+            FlipTowards(player.transform.position.x);
 
             timer += Time.deltaTime;
 
@@ -96,22 +70,53 @@ public class HellMobScript : MonoBehaviour,IDamageable
             {
                 timer = 0;
                 animator.SetTrigger("IsAttacking");
-                //Shoot();
             }
+        }
+        else
+        {
+            // Patrol between points
+            if (currentPoint == pointB.transform)
+                rb.linearVelocity = new Vector2(speed, 0);
+            else
+                rb.linearVelocity = new Vector2(-speed, 0);
+
+            // Flip towards patrol direction
+            FlipTowards(currentPoint.position.x);
+
+            // Switch patrol point when reached
+            if (Vector2.Distance(transform.position, currentPoint.position) < 0.5f && currentPoint == pointB.transform)
+                currentPoint = pointA.transform;
+
+            if (Vector2.Distance(transform.position, currentPoint.position) < 0.5f && currentPoint == pointA.transform)
+                currentPoint = pointB.transform;
         }
     }
 
+    private void FlipTowards(float targetX)
+    {
+        // Calculate direction to target
+        float direction = targetX - transform.position.x;
 
-    // NOTE! Basic enemy needs an empty child object called ProjectilePosition
-    // This ProjectilePosition shall be set to where you want the projectiles to appear from.
-    // The projectile itself that shoots out of this point has it's own script called EnemyProjectile
-    // Basic Enemy prefab includes ProjectilePosition as it's child object so for this enemy you don't have to make a new one
+        // Prevent jitter when very close
+        if (Mathf.Abs(direction) < 0.01f) return;
 
+        // Flip sprite based on direction
+        transform.localScale = new Vector3(
+            direction > 0 ? -Mathf.Abs(transform.localScale.x) : Mathf.Abs(transform.localScale.x),
+            transform.localScale.y,
+            transform.localScale.z
+        );
+        // NOTE! Basic enemy needs an empty child object called ProjectilePosition
+        // This ProjectilePosition shall be set to where you want the projectiles to appear from.
+        // The projectile itself that shoots out of this point has it's own script called EnemyProjectile
+        // Basic Enemy prefab includes ProjectilePosition as it's child object so for this enemy you don't have to make a new one
+
+        
+    }
     void Shoot()
     {
         Instantiate(projectile, projectilePos.position, Quaternion.identity);
     }
-
     public void TakeDamage(int damage) // Called when this enemy receives damage
     {
         currentHealth -= damage;

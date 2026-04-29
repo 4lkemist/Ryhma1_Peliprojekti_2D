@@ -14,6 +14,7 @@ public enum SoundType
     Death,
     Interact,
     Pickup,
+    BossAttacks,
     
 }
 

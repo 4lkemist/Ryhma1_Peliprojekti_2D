@@ -17,6 +17,7 @@ public class TrapFreeze : MonoBehaviour
     private GameManager gameManager;
     private bool isTriggered = false; // Prevents multiple triggers at the same time
 
+    private Coroutine freezeCoroutine; // Track the freeze coroutine
 
     private void OnEnable()
     {
@@ -32,23 +33,23 @@ public class TrapFreeze : MonoBehaviour
     {
         // Prevent multiple triggers
         if (isTriggered) return;
-
-        if (other.CompareTag(playerTag))   // Check if the object entering is the player
+        if (other.CompareTag(playerTag))
         {
             isTriggered = true;
+            gameManager.TakeDamage(dmgAmount);
 
-            gameManager.TakeDamage(dmgAmount); // Deal dmg
-
-
-            // Get player's Rigidbody2D for freezing movement
             Rigidbody2D playerRb = other.GetComponent<Rigidbody2D>();
 
-            // Start freezing the player
-            StartCoroutine(FreezePlayer(playerRb));
+            if (playerRb != null)
+            {
+                // Stop any existing freeze before starting a new one
+                if (freezeCoroutine != null)
+                    StopCoroutine(freezeCoroutine);
 
-            // Start trap disable timer
+                freezeCoroutine = StartCoroutine(FreezePlayer(playerRb));
+            }
+
             StartCoroutine(DisableTrapAfterDelay());
-
         }
     }
 
@@ -67,11 +68,21 @@ public class TrapFreeze : MonoBehaviour
                                RigidbodyConstraints2D.FreezePositionY |
                                RigidbodyConstraints2D.FreezeRotation;
 
-        // Wait for freeze duration
-        yield return new WaitForSeconds(freezeTime);
+        try
+        {
+            yield return new WaitForSeconds(freezeTime);
+        }
+        finally
+        {
+            // finally block ALWAYS runs — even if coroutine is stopped or object disabled
+            if (playerRb != null)
+            {
+                playerRb.constraints = originalConstraints;
+                playerRb.linearVelocity = Vector2.zero; // clean release
+            }
 
-        // Restore original constraints
-        playerRb.constraints = originalConstraints;
+            freezeCoroutine = null;
+        }
     }
 
     private IEnumerator DisableTrapAfterDelay()
