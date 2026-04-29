@@ -24,7 +24,7 @@ public class GameManagerUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI powerText; // UI text element
     [SerializeField] private float powerUIVisibleTime = 2f; // ShowTimeDelay
 
-    private int powerCount = 1; // Stores how many items player has collected - 1 because 0 is = dead
+    private int powerCount = 0; // Stores how many items player has collected - 1 because 0 is = dead
     private Coroutine hidePowerUICoroutine;
 
    
