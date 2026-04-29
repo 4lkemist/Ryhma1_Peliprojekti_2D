@@ -44,6 +44,8 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private Transform insideLeftSpawner;
     [SerializeField] private Transform insideRightSpawner;
     [SerializeField] private Transform platformSpawner;
+    [SerializeField] private Transform PointATest;
+    [SerializeField] private Transform pointBTest;
 
     [Header("Spawn Area Limit")]
     [SerializeField] private BoxCollider2D spawnArea;  // Defines valid X range for attacks
@@ -62,6 +64,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private GameObject spawnMob;
     [SerializeField] private GameObject platformAttack;
     [SerializeField] private GameObject RangedMob;
+    [SerializeField] private GameObject RangedMob2;
 
     [Header("Boss Sage and Soul")]
     [SerializeField] private GameObject bossCage;
@@ -249,28 +252,18 @@ public class BossControl : MonoBehaviour, IDamageable
 
     public void BossSpawnRangedMobs()
     {
-        // Do not spawn if mob is already active
-       // if (spawnMob.activeSelf) return;
-
-        // Check which inside spawner is farther from player
-        float distanceToLeft = Vector2.Distance(_player.position, insideLeftSpawner.position);
-        float distanceToRight = Vector2.Distance(_player.position, insideRightSpawner.position);
-
-        Vector3 spawnPosition;
-
-        // Spawn mob at the spawner farther away from player
-        if (distanceToRight < distanceToLeft)
+        if (!RangedMob.activeSelf) // if mobs are already active, do not spawn again  
         {
-            spawnPosition = insideLeftSpawner.position;
+            RangedMob.transform.position = PointATest.position; // move mob 1 to its spawn point
+            RangedMob.SetActive(true); // set mob 1 active
+           
         }
-        else
+        if (!RangedMob2.activeSelf)
         {
-            spawnPosition = insideRightSpawner.position;
+            RangedMob2.transform.position = pointBTest.position; // move mob 2 to its spawn point
+            RangedMob2.SetActive(true); // set mob 2 active
+            
         }
-
-        // 
-        RangedMob.transform.position = spawnPosition;
-        RangedMob.SetActive(true);
 
     }
 

@@ -1,11 +1,15 @@
 using UnityEngine;
 
-public class HellMobScript : MonoBehaviour
+public class HellMobScript : MonoBehaviour,IDamageable
 {
     // Health values for this enemy
     [Header("Health")]
     public int MaxHealth = 3;
     private int currentHealth;
+
+
+    [Header("References")]
+    [SerializeField] private SoulCage soulCage;
 
     public GameObject pointA;
     public GameObject pointB;
@@ -24,6 +28,7 @@ public class HellMobScript : MonoBehaviour
     private GameObject player;
 
     private Animator animator;
+
 
     void Start()
     {
@@ -64,7 +69,7 @@ public class HellMobScript : MonoBehaviour
         }
 
         float distance = Vector2.Distance(transform.position, player.transform.position);
-        Debug.Log(distance);
+       // Debug.Log(distance);
 
         // Below is the attack logic. When distance value is less than detection, the enemy will stop patrolling and begin firing projectiles at the player
         // You can adjust the detection value in the editor, which affects from how close / far away the enemy detects the player and starts attacking
@@ -102,7 +107,7 @@ public class HellMobScript : MonoBehaviour
         Debug.Log($"{gameObject.name} took {damage} damage. Health: {currentHealth}/{MaxHealth}");
 
         // Destroy the enemy when health reaches zero
-        if (currentHealth <= 0) Destroy(gameObject);
+        if (currentHealth <= 0) Die();
     }
 
     // OnDrawGizmos logic below is the one that makes the points and the line appear in editor when they're all set up with the enemy
@@ -114,4 +119,12 @@ public class HellMobScript : MonoBehaviour
         Gizmos.DrawLine(pointA.transform.position, pointB.transform.position);
     }
 
+    private void Die()
+    {
+        // Deal damage to boss cage (used for boss mechanics)
+        soulCage.TakeCageDamage(1);
+
+        // Disable instead of destroying (for reuse)
+        gameObject.SetActive(false);
+    }
 }
