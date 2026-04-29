@@ -11,6 +11,10 @@ public class KeyManager : MonoBehaviour
 
     bool eventTrigger = false; // this is for the ending once player has collected enough keys so that it only triggers once instead of every frame upon completion of minigame
 
+    public GameObject net; // this is so we can access the net hitbox on the fairy, which will be disabled when keys left count reaches 0
+
+    public GameObject fairyBox; // and this is for accessing fairy's hitbox for the hazards, which will also be disabled upon completion of the minigame
+
     void Update()
     {
         keysLeftText.text = keyCount.ToString(); // this turns the keys left text part to the set numerical value of keyCount
@@ -25,6 +29,8 @@ public class KeyManager : MonoBehaviour
         {
             StartCoroutine(MinigameCompleteCountdown()); // jump to MinigameCompleteCountdown()
             eventTrigger = true; // set the eventTrigger to true so that the countdown and scene change won't repeat itself again
+            DisableNet(); // go to DisableNet function where net hitbox will be disabled
+            DisableFairyHitBox();
         }
     }
 
@@ -33,8 +39,18 @@ public class KeyManager : MonoBehaviour
         Debug.Log("Player completed minigame! Changing scene in a couple of seconds..."); // scene change countdown start message for the Debug.Log
         yield return new WaitForSeconds(2); // Duration of the countdown (2 seconds)
         Debug.Log("Scene change complete!"); // scene changes
-        SceneManager.LoadScene("Fairy_Minigame"); // Load the next scene
+        SceneManager.LoadScene("Underground_blockout"); // Load the next scene
         // Below is the next scene that will be loaded upon completion of the minigame
         //SceneManager.LoadScene("Underground_blockout");
+    }
+    // Fairy_Minigame
+    void DisableNet()
+    {
+        net.SetActive(false); // setting the net hitbox to false so we can't go to negatives with the keys left counter
+    }
+
+    void DisableFairyHitBox()
+    {
+        fairyBox.SetActive(false);
     }
 }

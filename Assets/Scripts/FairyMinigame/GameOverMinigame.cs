@@ -7,12 +7,12 @@ public class GameOverMinigame : MonoBehaviour
 
     void Start()
     {
-        StartCoroutine(GameOverCountdown());
+        StartCoroutine(GameOverCountdown()); // start GameOverCountdown
     }
 
     IEnumerator GameOverCountdown()
     {
-        yield return new WaitForSeconds(3);
-        SceneManager.LoadScene("Fairy_Minigame");
+        yield return new WaitForSeconds(3); // counts for 3 seconds
+        SceneManager.LoadScene("Fairy_Minigame"); // load the scene written here
     }
 }

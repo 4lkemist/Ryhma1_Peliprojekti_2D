@@ -12,10 +12,11 @@ public class SoulCage : MonoBehaviour
     private int currentMonsterKills = 0; // Current kill counter
     private bool soulOpen = false;  // Is soul currently open?
 
-
+   
 
     private void Start()
     {
+        
         // Initialize cage state at start
         cageObject.SetActive(true);
         soulObject.SetActive(false);
@@ -23,7 +24,7 @@ public class SoulCage : MonoBehaviour
     public void TakeCageDamage(int amount)
     {
         if (soulOpen) return;  // Do nothing if soul is already open
-
+       
         currentMonsterKills += amount; // Increase kill counter
 
         Debug.Log("Cage counter: " + currentMonsterKills + "/" + monstersNeededToBreak);

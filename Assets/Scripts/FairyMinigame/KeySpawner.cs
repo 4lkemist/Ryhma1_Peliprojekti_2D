@@ -28,6 +28,8 @@ public class KeySpawner : MonoBehaviour
 
         // The line below is calling the void spawn method repeatedly in a set interval. This is determined by what value you have given to the spawnInterval
         InvokeRepeating(nameof(Spawn), 0f, spawnInterval);
+
+        // spawnInterval for the falling hazards
         InvokeRepeating(nameof(SpawnObstacle), 0f, spawnIntervalObstacle);
 
         //Ignore the comment below, it was me just trying to make some extra randomness to the spawning
