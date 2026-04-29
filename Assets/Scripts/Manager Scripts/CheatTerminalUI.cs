@@ -1,7 +1,7 @@
 using UnityEngine;
 using TMPro;
-
-public class CheatTerminalUI : MonoBehaviour
+using UnityEngine.InputSystem;
+public class TerminalUI : MonoBehaviour
 {
     [SerializeField] private GameObject panel;
     [SerializeField] private TMP_InputField inputField;

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7225893350327013609}
   - component: {fileID: 6025469862951746619}
   - component: {fileID: 3786938762799947601}
+  - component: {fileID: 4355762461868193498}
   m_Layer: 0
   m_Name: BossSpikes
   m_TagString: Untagged
@@ -50,7 +51,6 @@ MonoBehaviour:
   moveSpeed: 10
   deactivationDelay: 2
   damageAmount: 15
-  markerDuration: 2
 --- !u!212 &6025469862951746619
 SpriteRenderer:
   serializedVersion: 2
@@ -132,3 +132,49 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!61 &4355762461868193498
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5486586127216622220}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.13066101, y: -0.9215288}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 10.24, y: 10.244999}
+    newSize: {x: 10.24, y: 10.244999}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 4.961151, y: 0.562047}
+  m_EdgeRadius: 0

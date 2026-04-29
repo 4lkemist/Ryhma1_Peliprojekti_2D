@@ -75,8 +75,19 @@ public class HellMobScript : MonoBehaviour,IDamageable
         // You can adjust the detection value in the editor, which affects from how close / far away the enemy detects the player and starts attacking
         // When if statements are true, it proceedes to the void shoot section
 
+
         if (distance < detection)
         {
+            float direction = player.transform.position.x - transform.position.x;
+            // Flip sprite based on player direction
+            if (direction != 0)
+            {
+                transform.localScale = new Vector3(
+                    direction > 0 ? -1f : 1f,
+                    1f,
+                    1f
+                );
+            }
             rb.linearVelocity = Vector2.zero;
 
             timer += Time.deltaTime;
