@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3894075172849533849}
   - component: {fileID: 9050169340539025313}
   m_Layer: 0
-  m_Name: "Joku_syd\xE4n_iconi_pop_partikkeli"
+  m_Name: Heart_Pop_Effect
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

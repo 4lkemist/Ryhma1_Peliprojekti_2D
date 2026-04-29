@@ -11,6 +11,8 @@ public class KeyManager : MonoBehaviour
 
     bool eventTrigger = false; // this is for the ending once player has collected enough keys so that it only triggers once instead of every frame upon completion of minigame
 
+    public GameObject net; // this is so we can access the net hitbox on the fairy, which will be disabled when keys left count reaches 0
+
     void Update()
     {
         keysLeftText.text = keyCount.ToString(); // this turns the keys left text part to the set numerical value of keyCount
@@ -25,6 +27,7 @@ public class KeyManager : MonoBehaviour
         {
             StartCoroutine(MinigameCompleteCountdown()); // jump to MinigameCompleteCountdown()
             eventTrigger = true; // set the eventTrigger to true so that the countdown and scene change won't repeat itself again
+            DisableNet(); // go to DisableNet function where net hitbox will be disabled
         }
     }
 
@@ -37,4 +40,10 @@ public class KeyManager : MonoBehaviour
         // Below is the next scene that will be loaded upon completion of the minigame
         //SceneManager.LoadScene("Underground_blockout");
     }
+
+    void DisableNet()
+    {
+        net.SetActive(false); // setting the net hitbox to false so we can't go to negatives with the keys left counter
+    }
+
 }

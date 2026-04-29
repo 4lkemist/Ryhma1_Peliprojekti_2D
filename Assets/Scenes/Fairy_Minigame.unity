@@ -130,6 +130,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!1 &338389835 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 455645445273591821, guid: 456ca7bdcffed7c4fa1f54e00a47573f, type: 3}
+  m_PrefabInstance: {fileID: 1713446467881872596}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &709253501 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7997673292073590030, guid: 2159e8515864e4042a4d4f2ce915485f, type: 3}
@@ -757,12 +762,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1948020099}
     - target: {fileID: 6762190402202253481, guid: 456ca7bdcffed7c4fa1f54e00a47573f, type: 3}
+      propertyPath: m_Size.x
+      value: 0.53491557
+      objectReference: {fileID: 0}
+    - target: {fileID: 6762190402202253481, guid: 456ca7bdcffed7c4fa1f54e00a47573f, type: 3}
       propertyPath: m_Offset.x
-      value: -0.48
+      value: -0.47336096
       objectReference: {fileID: 0}
     - target: {fileID: 6762190402202253481, guid: 456ca7bdcffed7c4fa1f54e00a47573f, type: 3}
       propertyPath: m_Offset.y
-      value: -0.43
+      value: -0.42999995
       objectReference: {fileID: 0}
     - target: {fileID: 9110559509963670602, guid: 456ca7bdcffed7c4fa1f54e00a47573f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -944,7 +953,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1928091956382288199, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: m_Size.y
-      value: 7.740141
+      value: 12.740141
       objectReference: {fileID: 0}
     - target: {fileID: 1928091956382288199, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: m_Offset.x
@@ -952,11 +961,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1928091956382288199, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: m_Offset.y
-      value: 2.5938458
+      value: 5.0938454
       objectReference: {fileID: 0}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: spawnAmount
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: spawnInterval
@@ -968,7 +977,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: spawnAmountObstacle
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5094463941794899816, guid: 1a34bf8e65b9ddc48973294930a454b4, type: 3}
       propertyPath: spawnIntervalObstacle
@@ -1047,6 +1056,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5172240919140950848, guid: 7a19eff224c14cc428a5f28b58152755, type: 3}
+      propertyPath: net
+      value: 
+      objectReference: {fileID: 338389835}
     - target: {fileID: 5172240919140950848, guid: 7a19eff224c14cc428a5f28b58152755, type: 3}
       propertyPath: keyCount
       value: 15
