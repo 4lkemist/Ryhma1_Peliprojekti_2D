@@ -547,6 +547,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 473e41cdd19be7444ac194d161b90f98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeyManager
+--- !u!1 &2016754639 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7989209035372975691, guid: 456ca7bdcffed7c4fa1f54e00a47573f, type: 3}
+  m_PrefabInstance: {fileID: 1713446467881872596}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2128098281
 GameObject:
   m_ObjectHideFlags: 0
@@ -1060,6 +1065,10 @@ PrefabInstance:
       propertyPath: net
       value: 
       objectReference: {fileID: 338389835}
+    - target: {fileID: 5172240919140950848, guid: 7a19eff224c14cc428a5f28b58152755, type: 3}
+      propertyPath: fairyBox
+      value: 
+      objectReference: {fileID: 2016754639}
     - target: {fileID: 5172240919140950848, guid: 7a19eff224c14cc428a5f28b58152755, type: 3}
       propertyPath: keyCount
       value: 15
