@@ -52,7 +52,7 @@ public class FlowerBallScript : MonoBehaviour
         else
         {
             // normal bullet
-            transform.Translate(Vector3.right * speed * Time.deltaTime);
+            transform.Translate(Vector3.left * speed * Time.deltaTime);
 
         }
 
