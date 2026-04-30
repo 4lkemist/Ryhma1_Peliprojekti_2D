@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 1b6efee946bb7a7c3827f8dd4274be6c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1084862147235084935
+    second: pilvet_0
+  - first:
+      213: 4813634233613403726
+    second: pilvet_1
+  - first:
+      213: -8569380860848826579
+    second: pilvet_2
+  - first:
+      213: 1658733910115102117
+    second: pilvet_3
+  - first:
+      213: 5825880122883931472
+    second: pilvet_4
+  - first:
+      213: -4697119359512619080
+    second: pilvet_5
+  - first:
+      213: 7980592660922044076
+    second: pilvet_6
+  - first:
+      213: -628836954170583999
+    second: pilvet_7
+  - first:
+      213: 4776411254976251284
+    second: pilvet_8
+  - first:
+      213: 2341690439525357261
+    second: pilvet_9
+  - first:
+      213: 6739519826185167301
+    second: pilvet_10
+  - first:
+      213: -2358783976048169790
+    second: pilvet_11
+  - first:
+      213: 6497849389408130295
+    second: pilvet_12
+  - first:
+      213: -8418511092983141486
+    second: pilvet_13
+  - first:
+      213: -7463624273119158747
+    second: pilvet_14
+  - first:
+      213: -7320452169890626125
+    second: pilvet_15
+  - first:
+      213: -4105147363512065771
+    second: pilvet_16
+  - first:
+      213: 1095597077541303793
+    second: pilvet_17
+  - first:
+      213: -5260221603752900596
+    second: pilvet_18
+  - first:
+      213: -1872827560610496709
+    second: pilvet_19
+  - first:
+      213: -3432858314091523985
+    second: pilvet_20
+  - first:
+      213: 3467794489122497981
+    second: pilvet_21
+  - first:
+      213: -8740768317994967488
+    second: pilvet_22
+  - first:
+      213: 9162190073139616175
+    second: pilvet_23
+  - first:
+      213: 1861606487750368100
+    second: pilvet_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pilvet_0
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 864
+        width: 260
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97509cbff9bc1f0f0800000000000000
+      internalID: -1084862147235084935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_1
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 857
+        width: 74
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46cf2de4d67dc240800000000000000
+      internalID: 4813634233613403726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_2
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 850
+        width: 137
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2713147281731980800000000000000
+      internalID: -8569380860848826579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_3
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 833
+        width: 231
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad2e41f3b1050710800000000000000
+      internalID: 1658733910115102117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_4
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 722
+        width: 408
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d718cda1fa9d050800000000000000
+      internalID: 5825880122883931472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 566
+        width: 178
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7d3a434da70deb0800000000000000
+      internalID: -4697119359512619080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_6
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 570
+        width: 331
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae095bfdb2c0ce60800000000000000
+      internalID: 7980592660922044076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_7
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 741
+        width: 178
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14416053f1ce547f0800000000000000
+      internalID: -628836954170583999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_8
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 409
+        width: 978
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495890adab8394240800000000000000
+      internalID: 4776411254976251284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_9
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 567
+        width: 124
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc656d54c0b5f7020800000000000000
+      internalID: 2341690439525357261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_10
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 447
+        width: 100
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1287c0395978d50800000000000000
+      internalID: 6739519826185167301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_11
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 484
+        width: 184
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cce3cd987ae34fd0800000000000000
+      internalID: -2358783976048169790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 87
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f419a3b79ffc2a50800000000000000
+      internalID: 6497849389408130295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_13
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 216
+        width: 370
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bed0d93c07b2b80800000000000000
+      internalID: -8418511092983141486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_14
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 135
+        width: 929
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52edfbf7441eb6890800000000000000
+      internalID: -7463624273119158747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_15
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 433
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b58e627987886a90800000000000000
+      internalID: -7320452169890626125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_16
+      rect:
+        serializedVersion: 2
+        x: 1885
+        y: 371
+        width: 163
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5116b3f09369707c0800000000000000
+      internalID: -4105147363512065771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_17
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 323
+        width: 162
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f53ecfbcb7543f00800000000000000
+      internalID: 1095597077541303793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_18
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 179
+        width: 395
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08097c3250fff6b0800000000000000
+      internalID: -5260221603752900596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 243
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fff3c91416206e0800000000000000
+      internalID: -1872827560610496709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_20
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 243
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6014582d890c50d0800000000000000
+      internalID: -3432858314091523985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 93
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db52436f6b4102030800000000000000
+      internalID: 3467794489122497981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_22
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 58
+        width: 279
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04edbed768d82b680800000000000000
+      internalID: -8740768317994967488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_23
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 52
+        width: 237
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9d8120453a62f70800000000000000
+      internalID: 9162190073139616175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pilvet_24
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 0
+        width: 291
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b5ce5cc31c5d910800000000000000
+      internalID: 1861606487750368100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pilvet_0: -1084862147235084935
+      pilvet_1: 4813634233613403726
+      pilvet_10: 6739519826185167301
+      pilvet_11: -2358783976048169790
+      pilvet_12: 6497849389408130295
+      pilvet_13: -8418511092983141486
+      pilvet_14: -7463624273119158747
+      pilvet_15: -7320452169890626125
+      pilvet_16: -4105147363512065771
+      pilvet_17: 1095597077541303793
+      pilvet_18: -5260221603752900596
+      pilvet_19: -1872827560610496709
+      pilvet_2: -8569380860848826579
+      pilvet_20: -3432858314091523985
+      pilvet_21: 3467794489122497981
+      pilvet_22: -8740768317994967488
+      pilvet_23: 9162190073139616175
+      pilvet_24: 1861606487750368100
+      pilvet_3: 1658733910115102117
+      pilvet_4: 5825880122883931472
+      pilvet_5: -4697119359512619080
+      pilvet_6: 7980592660922044076
+      pilvet_7: -628836954170583999
+      pilvet_8: 4776411254976251284
+      pilvet_9: 2341690439525357261
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
