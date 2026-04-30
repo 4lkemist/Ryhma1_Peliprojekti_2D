@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class HellMobScript : MonoBehaviour,IDamageable
+public class HellMobScript : MonoBehaviour, IDamageable
 {
     // Health values for this enemy
     [Header("Health")]
@@ -42,7 +42,7 @@ public class HellMobScript : MonoBehaviour,IDamageable
     private void OnEnable()
     {
         currentHealth = MaxHealth;
-        
+
     }
 
 
@@ -111,7 +111,7 @@ public class HellMobScript : MonoBehaviour,IDamageable
         // The projectile itself that shoots out of this point has it's own script called EnemyProjectile
         // Basic Enemy prefab includes ProjectilePosition as it's child object so for this enemy you don't have to make a new one
 
-        
+
     }
     void Shoot()
     {
@@ -137,10 +137,14 @@ public class HellMobScript : MonoBehaviour,IDamageable
 
     private void Die()
     {
-        // Deal damage to boss cage (used for boss mechanics)
-        soulCage.TakeCageDamage(1);
+        if (soulCage != null) 
+        {
 
-        // Disable instead of destroying (for reuse)
-        gameObject.SetActive(false);
+            // Deal damage to boss cage (used for boss mechanics)
+            soulCage.TakeCageDamage(1);
+
+            // Disable instead of destroying (for reuse)
+            gameObject.SetActive(false);
+        }
     }
 }
