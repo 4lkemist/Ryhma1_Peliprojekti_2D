@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 863f1c67038da7a4dba25b876269ee56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4703524920623111129
+    second: lyhty_spritesheet_0
+  - first:
+      213: -5708607877812201557
+    second: lyhty_spritesheet_1
+  - first:
+      213: 3531663120196292744
+    second: lyhty_spritesheet_2
+  - first:
+      213: -3139765713471441114
+    second: lyhty_spritesheet_3
+  - first:
+      213: 3548001125380044887
+    second: lyhty_spritesheet_4
+  - first:
+      213: 5751531473346175029
+    second: lyhty_spritesheet_5
+  - first:
+      213: -5770734748720349616
+    second: lyhty_spritesheet_6
+  - first:
+      213: -1325493798638829788
+    second: lyhty_spritesheet_7
+  - first:
+      213: 4608054878171703387
+    second: lyhty_spritesheet_8
+  - first:
+      213: -6950284315071254649
+    second: lyhty_spritesheet_9
+  - first:
+      213: -4245696493911980715
+    second: lyhty_spritesheet_10
+  - first:
+      213: -5153055622242989729
+    second: lyhty_spritesheet_11
+  - first:
+      213: -9192204865005242120
+    second: lyhty_spritesheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lyhty_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1023
+        width: 192
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724ef0a4109b9beb0800000000000000
+      internalID: -4703524920623111129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 1023
+        width: 192
+        height: 987
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7d1017163f6c0b0800000000000000
+      internalID: -5708607877812201557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 3488
+        y: 1023
+        width: 192
+        height: 940
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880d5a175ecf20130800000000000000
+      internalID: 3531663120196292744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 3573
+        y: 1911
+        width: 34
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627759208bf4d64d0800000000000000
+      internalID: -3139765713471441114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 4512
+        y: 1023
+        width: 192
+        height: 959
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758b6f4b9380d3130800000000000000
+      internalID: 3548001125380044887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 4592
+        y: 1924
+        width: 29
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530274fe66b81df40800000000000000
+      internalID: 5751531473346175029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1023
+        width: 192
+        height: 866
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e3589125b3aefa0800000000000000
+      internalID: -5770734748720349616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 192
+        height: 968
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f3624b966ea9de0800000000000000
+      internalID: -1325493798638829788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 943
+        width: 28
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b582ee64f7913ff30800000000000000
+      internalID: 4608054878171703387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 192
+        height: 1008
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f65385d31ab8f90800000000000000
+      internalID: -6950284315071254649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 0
+        width: 192
+        height: 1003
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555414098814415c0800000000000000
+      internalID: -4245696493911980715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 3573
+        y: 887
+        width: 34
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f598060b63bac78b0800000000000000
+      internalID: -5153055622242989729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lyhty_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 3488
+        y: 0
+        width: 192
+        height: 939
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8bebea06abe6080800000000000000
+      internalID: -9192204865005242120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lyhty_spritesheet_0: -4703524920623111129
+      lyhty_spritesheet_1: -5708607877812201557
+      lyhty_spritesheet_10: -4245696493911980715
+      lyhty_spritesheet_11: -5153055622242989729
+      lyhty_spritesheet_12: -9192204865005242120
+      lyhty_spritesheet_2: 3531663120196292744
+      lyhty_spritesheet_3: -3139765713471441114
+      lyhty_spritesheet_4: 3548001125380044887
+      lyhty_spritesheet_5: 5751531473346175029
+      lyhty_spritesheet_6: -5770734748720349616
+      lyhty_spritesheet_7: -1325493798638829788
+      lyhty_spritesheet_8: 4608054878171703387
+      lyhty_spritesheet_9: -6950284315071254649
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
