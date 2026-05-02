@@ -1,94 +1,79 @@
 fileFormatVersion: 2
-guid: b988f7aa3393ad21bb0133d76c41860f
+guid: 296b3e9bf0a6312aca45cb3a13429fb5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4084202290460481916
-    second: Player_Spritesheet_v2_0
+      213: 8020143640844766479
+    second: spritesheet_0
   - first:
-      213: -2237504040448915796
-    second: Player_Spritesheet_v2_1
+      213: -6251682230944352461
+    second: spritesheet_1
   - first:
-      213: 537719352344873793
-    second: Player_Spritesheet_v2_2
+      213: -1259408508766424310
+    second: spritesheet_2
   - first:
-      213: -3214870286064743777
-    second: Player_Spritesheet_v2_3
+      213: -5962389079421231736
+    second: spritesheet_3
   - first:
-      213: -7213854199534747070
-    second: Player_Spritesheet_v2_4
+      213: 2788568348960109317
+    second: spritesheet_4
   - first:
-      213: -7936670733698092320
-    second: Player_Spritesheet_v2_5
+      213: 226702753830753226
+    second: spritesheet_5
   - first:
-      213: -661480286609973138
-    second: Player_Spritesheet_v2_6
+      213: -7921052967969465774
+    second: spritesheet_6
   - first:
-      213: 8645262580586238820
-    second: Player_Spritesheet_v2_7
+      213: -1370661682523340017
+    second: spritesheet_7
   - first:
-      213: 7199921086120461164
-    second: Player_Spritesheet_v2_8
+      213: -8276262488406422588
+    second: spritesheet_8
   - first:
-      213: -3985269015647186998
-    second: Player_Spritesheet_v2_9
+      213: -5906973516983679737
+    second: spritesheet_9
   - first:
-      213: -1359590516390801837
-    second: Player_Spritesheet_v2_10
+      213: 5777552420452043588
+    second: spritesheet_10
   - first:
-      213: 1177022635311459191
-    second: Player_Spritesheet_v2_11
+      213: 1269540525142108225
+    second: spritesheet_11
   - first:
-      213: 512039273650879307
-    second: Player_Spritesheet_v2_12
+      213: -2630129836624287915
+    second: spritesheet_12
   - first:
-      213: -3846097216859085159
-    second: Player_Spritesheet_v2_13
+      213: -7676219313036738927
+    second: spritesheet_13
   - first:
-      213: 8145260037821036325
-    second: Player_Spritesheet_v2_14
+      213: 6985626698306143173
+    second: spritesheet_14
   - first:
-      213: -1206826615268429235
-    second: Player_Spritesheet_v2_15
+      213: 4773514653529381359
+    second: spritesheet_15
   - first:
-      213: 6705911611846936995
-    second: Player_Spritesheet_v2_16
+      213: 6413020478584453356
+    second: spritesheet_16
   - first:
-      213: 5377618346284424625
-    second: Player_Spritesheet_v2_17
+      213: -6420534950463556919
+    second: spritesheet_17
   - first:
-      213: -9098938767428395378
-    second: Player_Spritesheet_v2_18
+      213: 8367830406354533065
+    second: spritesheet_18
   - first:
-      213: -4404446019198375156
-    second: Player_Spritesheet_v2_19
+      213: -4721245407534591264
+    second: spritesheet_19
   - first:
-      213: 7725620983134720761
-    second: Player_Spritesheet_v2_20
+      213: -2642393358525368334
+    second: spritesheet_20
   - first:
-      213: -4380581090183692226
-    second: Player_Spritesheet_v2_21
+      213: 182515998739034355
+    second: spritesheet_21
   - first:
-      213: 1857843140494552606
-    second: Player_Spritesheet_v2_22
+      213: 5390129371266227295
+    second: spritesheet_22
   - first:
-      213: -3498360856646897237
-    second: Player_Spritesheet_v2_23
-  - first:
-      213: 2672989825544797319
-    second: Player_Spritesheet_v2_24
-  - first:
-      213: -1652955046434791787
-    second: Player_Spritesheet_v2_25
-  - first:
-      213: -5057646339867864949
-    second: Player_Spritesheet_v2_26
-  - first:
-      213: -2971771404995692992
-    second: Player_Spritesheet_v2_27
-  - first:
-      213: 1503348828562699230
-    second: Player_Spritesheet_v2_28
+      213: 1111231892956182058
+    second: spritesheet_23
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -132,10 +117,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 80
+  spritePixelsToUnits: 200
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -156,7 +141,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 8192
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -184,7 +169,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_0
+      name: spritesheet_0
       rect:
         serializedVersion: 2
         x: 0
@@ -199,14 +184,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c79dbb918500ea830800000000000000
-      internalID: 4084202290460481916
+      spriteID: f0d092816264d4f60800000000000000
+      internalID: 8020143640844766479
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_1
+      name: spritesheet_1
       rect:
         serializedVersion: 2
         x: 512
@@ -221,14 +206,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ca68a851ee9c2f0e0800000000000000
-      internalID: -2237504040448915796
+      spriteID: 337b0ff32209d39a0800000000000000
+      internalID: -6251682230944352461
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_2
+      name: spritesheet_2
       rect:
         serializedVersion: 2
         x: 1024
@@ -243,14 +228,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 14b8e59e6ec567700800000000000000
-      internalID: 537719352344873793
+      spriteID: a037fd742aea58ee0800000000000000
+      internalID: -1259408508766424310
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_3
+      name: spritesheet_3
       rect:
         serializedVersion: 2
         x: 1536
@@ -265,14 +250,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f9a0728028c7263d0800000000000000
-      internalID: -3214870286064743777
+      spriteID: 88ddd6ce8b6514da0800000000000000
+      internalID: -5962389079421231736
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_4
+      name: spritesheet_4
       rect:
         serializedVersion: 2
         x: 2048
@@ -287,14 +272,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 242854f73dd33eb90800000000000000
-      internalID: -7213854199534747070
+      spriteID: 5033aaf832cf2b620800000000000000
+      internalID: 2788568348960109317
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_5
+      name: spritesheet_5
       rect:
         serializedVersion: 2
         x: 0
@@ -309,14 +294,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0e2bfaa94084bd190800000000000000
-      internalID: -7936670733698092320
+      spriteID: ac35fa714f8652300800000000000000
+      internalID: 226702753830753226
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_6
+      name: spritesheet_6
       rect:
         serializedVersion: 2
         x: 512
@@ -331,14 +316,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e6060ba1f23f1d6f0800000000000000
-      internalID: -661480286609973138
+      spriteID: 25a502d0b44c21290800000000000000
+      internalID: -7921052967969465774
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_7
+      name: spritesheet_7
       rect:
         serializedVersion: 2
         x: 1024
@@ -353,14 +338,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 463d1d133842af770800000000000000
-      internalID: 8645262580586238820
+      spriteID: f0305f9367e6afce0800000000000000
+      internalID: -1370661682523340017
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_8
+      name: spritesheet_8
       rect:
         serializedVersion: 2
         x: 1536
@@ -375,14 +360,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c630e0db4124be360800000000000000
-      internalID: 7199921086120461164
+      spriteID: 4cb05a6cd1fc42d80800000000000000
+      internalID: -8276262488406422588
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_9
+      name: spritesheet_9
       rect:
         serializedVersion: 2
         x: 2048
@@ -397,14 +382,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: acf8af3f1fa71b8c0800000000000000
-      internalID: -3985269015647186998
+      spriteID: 7054c8ef1e6360ea0800000000000000
+      internalID: -5906973516983679737
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_10
+      name: spritesheet_10
       rect:
         serializedVersion: 2
         x: 2560
@@ -419,14 +404,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 35e4986f0a3c12de0800000000000000
-      internalID: -1359590516390801837
+      spriteID: 44b0e3cc05dfd2050800000000000000
+      internalID: 5777552420452043588
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_11
+      name: spritesheet_11
       rect:
         serializedVersion: 2
         x: 3072
@@ -441,14 +426,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 77b6556c9df955010800000000000000
-      internalID: 1177022635311459191
+      spriteID: 148ee0d91605e9110800000000000000
+      internalID: 1269540525142108225
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_12
+      name: spritesheet_12
       rect:
         serializedVersion: 2
         x: 0
@@ -463,14 +448,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b4b7209a1012b1700800000000000000
-      internalID: 512039273650879307
+      spriteID: 5576ade39d6ef7bd0800000000000000
+      internalID: -2630129836624287915
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_13
+      name: spritesheet_13
       rect:
         serializedVersion: 2
         x: 512
@@ -485,14 +470,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 996ee7175faef9ac0800000000000000
-      internalID: -3846097216859085159
+      spriteID: 19eb3748437987590800000000000000
+      internalID: -7676219313036738927
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_14
+      name: spritesheet_14
       rect:
         serializedVersion: 2
         x: 1024
@@ -507,14 +492,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 527f18559d6c90170800000000000000
-      internalID: 8145260037821036325
+      spriteID: 5c3c50e787ee1f060800000000000000
+      internalID: 6985626698306143173
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_15
+      name: spritesheet_15
       rect:
         serializedVersion: 2
         x: 1536
@@ -529,14 +514,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d423073669d704fe0800000000000000
-      internalID: -1206826615268429235
+      spriteID: fe99db5494eee3240800000000000000
+      internalID: 4773514653529381359
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_17
+      name: spritesheet_17
       rect:
         serializedVersion: 2
         x: 0
@@ -551,14 +536,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1bd18e3e46321aa40800000000000000
-      internalID: 5377618346284424625
+      spriteID: 9c2b3a1ea7da5e6a0800000000000000
+      internalID: -6420534950463556919
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_18
+      name: spritesheet_18
       rect:
         serializedVersion: 2
         x: 512
@@ -573,14 +558,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e8e566636631ab180800000000000000
-      internalID: -9098938767428395378
+      spriteID: 9ca797f7b61802470800000000000000
+      internalID: 8367830406354533065
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_19
+      name: spritesheet_19
       rect:
         serializedVersion: 2
         x: 1024
@@ -595,14 +580,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c0b2c496ea340e2c0800000000000000
-      internalID: -4404446019198375156
+      spriteID: 0e2d47ae054ca7eb0800000000000000
+      internalID: -4721245407534591264
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_20
+      name: spritesheet_20
       rect:
         serializedVersion: 2
         x: 1536
@@ -617,14 +602,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9f29c012a5be63b60800000000000000
-      internalID: 7725620983134720761
+      spriteID: 2f77e3c8d35545bd0800000000000000
+      internalID: -2642393358525368334
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_21
+      name: spritesheet_21
       rect:
         serializedVersion: 2
         x: 2048
@@ -639,14 +624,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e30cec135bc0533c0800000000000000
-      internalID: -4380581090183692226
+      spriteID: 3f07aa6755d688200800000000000000
+      internalID: 182515998739034355
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Spritesheet_v2_22
+      name: spritesheet_22
       rect:
         serializedVersion: 2
         x: 2560
@@ -661,96 +646,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e1ee2953e7268c910800000000000000
-      internalID: 1857843140494552606
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Spritesheet_v2_23
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1536
-        width: 512
-        height: 512
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ba13e630653537fc0800000000000000
-      internalID: -3498360856646897237
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Spritesheet_v2_24
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 1536
-        width: 512
-        height: 512
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 78cb4df851e581520800000000000000
-      internalID: 2672989825544797319
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Spritesheet_v2_25
-      rect:
-        serializedVersion: 2
-        x: 1024
-        y: 1536
-        width: 512
-        height: 512
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 59e909b94268f09e0800000000000000
-      internalID: -1652955046434791787
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Player_Spritesheet_v2_26
-      rect:
-        serializedVersion: 2
-        x: 1536
-        y: 1536
-        width: 512
-        height: 512
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b801f905371afc9b0800000000000000
-      internalID: -5057646339867864949
+      spriteID: f5c19b3ea169dca40800000000000000
+      internalID: 5390129371266227295
       vertices: []
       indices: 
       edges: []
@@ -759,7 +656,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 12a19c7cfa8e67883ba6362b444ba346
+    spriteID: c2e81244a38d77628bf92876c0f7a37f
     internalID: 0
     vertices: []
     indices: 
@@ -771,36 +668,32 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Player_Spritesheet_v2_0: 4084202290460481916
-      Player_Spritesheet_v2_1: -2237504040448915796
-      Player_Spritesheet_v2_10: -1359590516390801837
-      Player_Spritesheet_v2_11: 1177022635311459191
-      Player_Spritesheet_v2_12: 512039273650879307
-      Player_Spritesheet_v2_13: -3846097216859085159
-      Player_Spritesheet_v2_14: 8145260037821036325
-      Player_Spritesheet_v2_15: -1206826615268429235
-      Player_Spritesheet_v2_16: 6705911611846936995
-      Player_Spritesheet_v2_17: 5377618346284424625
-      Player_Spritesheet_v2_18: -9098938767428395378
-      Player_Spritesheet_v2_19: -4404446019198375156
-      Player_Spritesheet_v2_2: 537719352344873793
-      Player_Spritesheet_v2_20: 7725620983134720761
-      Player_Spritesheet_v2_21: -4380581090183692226
-      Player_Spritesheet_v2_22: 1857843140494552606
-      Player_Spritesheet_v2_23: -3498360856646897237
-      Player_Spritesheet_v2_24: 2672989825544797319
-      Player_Spritesheet_v2_25: -1652955046434791787
-      Player_Spritesheet_v2_26: -5057646339867864949
-      Player_Spritesheet_v2_27: -2971771404995692992
-      Player_Spritesheet_v2_28: 1503348828562699230
-      Player_Spritesheet_v2_29: 1661529535
-      Player_Spritesheet_v2_3: -3214870286064743777
-      Player_Spritesheet_v2_4: -7213854199534747070
-      Player_Spritesheet_v2_5: -7936670733698092320
-      Player_Spritesheet_v2_6: -661480286609973138
-      Player_Spritesheet_v2_7: 8645262580586238820
-      Player_Spritesheet_v2_8: 7199921086120461164
-      Player_Spritesheet_v2_9: -3985269015647186998
+      spritesheet_0: 8020143640844766479
+      spritesheet_1: -6251682230944352461
+      spritesheet_10: 5777552420452043588
+      spritesheet_11: 1269540525142108225
+      spritesheet_12: -2630129836624287915
+      spritesheet_13: -7676219313036738927
+      spritesheet_14: 6985626698306143173
+      spritesheet_15: 4773514653529381359
+      spritesheet_16: 6413020478584453356
+      spritesheet_17: -6420534950463556919
+      spritesheet_18: 8367830406354533065
+      spritesheet_19: -4721245407534591264
+      spritesheet_2: -1259408508766424310
+      spritesheet_20: -2642393358525368334
+      spritesheet_21: 182515998739034355
+      spritesheet_22: 5390129371266227295
+      spritesheet_23: 781183241
+      spritesheet_24: -89606202
+      spritesheet_25: 948522716
+      spritesheet_3: -5962389079421231736
+      spritesheet_4: 2788568348960109317
+      spritesheet_5: 226702753830753226
+      spritesheet_6: -7921052967969465774
+      spritesheet_7: -1370661682523340017
+      spritesheet_8: -8276262488406422588
+      spritesheet_9: -5906973516983679737
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
