@@ -118,12 +118,12 @@ TextureImporter:
       name: Blood_face_spritesheet_0
       rect:
         serializedVersion: 2
-        x: 216
+        x: 215
         y: 0
-        width: 592
-        height: 1002
+        width: 596
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,12 +140,12 @@ TextureImporter:
       name: Blood_face_spritesheet_1
       rect:
         serializedVersion: 2
-        x: 1240
+        x: 1238
         y: 0
-        width: 592
-        height: 1002
+        width: 596
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -162,12 +162,12 @@ TextureImporter:
       name: Blood_face_spritesheet_2
       rect:
         serializedVersion: 2
-        x: 2264
+        x: 2261
         y: 0
-        width: 592
-        height: 1002
+        width: 596
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -184,12 +184,12 @@ TextureImporter:
       name: Blood_face_spritesheet_3
       rect:
         serializedVersion: 2
-        x: 3288
+        x: 3287
         y: 0
-        width: 592
-        height: 1002
+        width: 596
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -206,12 +206,12 @@ TextureImporter:
       name: Blood_face_spritesheet_4
       rect:
         serializedVersion: 2
-        x: 4312
+        x: 4310
         y: 0
-        width: 592
-        height: 1002
+        width: 596
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,12 +228,12 @@ TextureImporter:
       name: Blood_face_spritesheet_5
       rect:
         serializedVersion: 2
-        x: 5336
+        x: 5333
         y: 0
-        width: 592
-        height: 1002
+        width: 596
+        height: 1024
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,7 +250,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 995ea90af518dd545b3511196bfb1cc0
     internalID: 0
     vertices: []
     indices: 
@@ -258,7 +258,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":1024.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Blood_face_spritesheet_0: 787252566933621949
       Blood_face_spritesheet_1: 5920438216203827765
