@@ -25,6 +25,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] GameManager gameManager;
 
     [SerializeField] private BossHealthBar _healthBar;
+    [SerializeField] private BossTrigger bossTrigger;
 
     [Header("Timelines")]
     [SerializeField] private GameObject timelineGameobject;
@@ -369,6 +370,17 @@ public class BossControl : MonoBehaviour, IDamageable
             spawnArea.bounds.min.x,
             spawnArea.bounds.max.x
         );
+    }
+
+    public void ResetBoss()
+    {
+        director.Stop(); // stop timeline
+        director.time = 0; // set time to 0 
+        director.Evaluate();
+        currentHealth = maxHealth; // reset Hp to max 
+        timelineGameobject.SetActive( false); // close Timeliner, trigger will enable again
+        bossTrigger.ResetTrigger(); // reset boss trigger
+
     }
 }
 

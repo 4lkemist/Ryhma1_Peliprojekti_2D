@@ -66,7 +66,7 @@ public class HellMobScript : MonoBehaviour, IDamageable
 
             timer += Time.deltaTime;
 
-            if (timer > 2)
+            if (timer > 1)
             {
                 timer = 0;
                 animator.SetTrigger("IsAttacking");

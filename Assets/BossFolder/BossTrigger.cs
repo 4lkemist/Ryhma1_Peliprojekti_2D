@@ -23,5 +23,11 @@ public class BossTrigger : MonoBehaviour
 
         // Activate boss if reference exists
         boss.ActivateBoss();
+
+    }
+
+    public void ResetTrigger()
+    {
+        triggered = false;
     }
 }

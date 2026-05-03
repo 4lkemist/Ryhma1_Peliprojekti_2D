@@ -153,7 +153,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrapFreeze
   disableDelay: 5
-  freezeTime: 5
+  freezeTime: 2
   dmgAmount: 15
   playerTag: Player
 --- !u!95 &4583700107342675140
