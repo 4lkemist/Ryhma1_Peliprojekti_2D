@@ -6760,7 +6760,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1418525751
 Transform:
   m_ObjectHideFlags: 0
@@ -6785,7 +6785,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1418525750}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: ada7465235657a04383bdf1c956129e3, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: 0f7e18358ceb9634981cadfc7d41ca7c, type: 2}
   m_InitialState: 0
   m_WrapMode: 1
   m_DirectorUpdateMode: 1
@@ -10122,6 +10122,8 @@ SceneRoots:
   - {fileID: 1785674161}
   - {fileID: 900731522}
   - {fileID: 1115570717}
+  - {fileID: 1385333535}
+  - {fileID: 2117228442}
   - {fileID: 1523752006}
   - {fileID: 1298102641}
   - {fileID: 1043782740}
@@ -10133,7 +10135,6 @@ SceneRoots:
   - {fileID: 171612015}
   - {fileID: 1619111319}
   - {fileID: 1418525751}
-  - {fileID: 2117228442}
   - {fileID: 705684137}
   - {fileID: 934189615}
   - {fileID: 8587149395160042724}
@@ -10142,7 +10143,6 @@ SceneRoots:
   - {fileID: 1304859033}
   - {fileID: 96182914}
   - {fileID: 70882354}
-  - {fileID: 1385333535}
   - {fileID: 39444392}
   - {fileID: 55189001}
   - {fileID: 621149026}
