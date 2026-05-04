@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 578157695871927953}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 31.4, y: 54.7, z: 0}
+  m_LocalPosition: {x: 25.33, y: 18.99, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -44,7 +44,7 @@ GameObject:
   - component: {fileID: 2775296355382501992}
   - component: {fileID: 7791119137009388159}
   - component: {fileID: 5485411664694469334}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: MovingPlatform
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59,13 +59,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2831100927738776063}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.7097379, w: 0.7044659}
+  m_LocalRotation: {x: -0.0006105986, y: 0.018776767, z: -0.00008728463, w: 0.9998236}
   m_LocalPosition: {x: 26.1532, y: 5.1293, z: 0}
-  m_LocalScale: {x: -1.239972, y: 9.128041, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4681994525762933620}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90.427}
+  m_LocalEulerAnglesHint: {x: -0.07, y: 2.152, z: -0.011}
 --- !u!212 &6813515005113590803
 SpriteRenderer:
   serializedVersion: 2
@@ -115,7 +115,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: -8086275836540485448, guid: ce8ee21948c36476ab3fb95b940b2de9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -159,17 +159,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0273273, y: 0.10014281}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 3.16, y: 0.756}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2.9129658, y: 0.39922005}
   m_EdgeRadius: 0
 --- !u!50 &7791119137009388159
 Rigidbody2D:
@@ -210,7 +210,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f90d5aec5dd17d34f8b2437ef84bd14e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
-  speed: 20
+  speed: 15
   startingPoint: 0
   points:
   - {fileID: 2936640453755186983}
@@ -240,7 +240,7 @@ Transform:
   m_GameObject: {fileID: 3886776445678025972}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 28.3, y: -51.1, z: 0}
+  m_LocalPosition: {x: 25.4, y: -15.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
