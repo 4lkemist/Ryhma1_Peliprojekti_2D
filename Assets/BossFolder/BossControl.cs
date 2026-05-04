@@ -374,12 +374,17 @@ public class BossControl : MonoBehaviour, IDamageable
 
     public void ResetBoss()
     {
-        director.Stop(); // stop timeline
-        director.time = 0; // set time to 0 
-        director.Evaluate();
-        currentHealth = maxHealth; // reset Hp to max 
-        timelineGameobject.SetActive( false); // close Timeliner, trigger will enable again
-        bossTrigger.ResetTrigger(); // reset boss trigger
+        director.Stop();
+        currentHealth = maxHealth;
+        _healthBar.UpdateHealthBar(maxHealth, currentHealth);
+
+        timelineGameobject.SetActive(false); // tämä piilottaa kaiken timelineen liittyvän
+
+        bossTrigger.ResetTrigger();
+        isActive = false;
+        soulOpen = false;
+        soulDamageCounter = 0;
+        currentPhase = 1;
 
     }
 }

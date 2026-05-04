@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 8310386216426517079}
   - component: {fileID: 2611561061421721324}
   - component: {fileID: 2895304743429950259}
-  m_Layer: 8
+  m_Layer: 7
   m_Name: Flower
   m_TagString: Untagged
   m_Icon: {fileID: 0}

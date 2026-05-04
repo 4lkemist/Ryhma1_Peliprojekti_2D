@@ -74,12 +74,20 @@ public class BossMeleeAttack : MonoBehaviour
         {
             Debug.Log("BossMeleeAttack hit a platform to destroy: " + other.gameObject.name);
             // add platform to list of platforms to destroy
-            platformsToDestroy.Add(other.gameObject);
+
+           
+            // Get the parent object instead of the child
+            GameObject platform = other.transform.parent != null? other.transform.parent.gameObject: other.gameObject;
+
+
+            // Add parent object to list
+            platformsToDestroy.Add(platform);
+           
 
             
             if (isDisabling) return;
             isDisabling = true;
-            platformToDestroy = other.gameObject;
+            platformToDestroy = platform;
             StartCoroutine(DisableAfterDelay());
         }
     }

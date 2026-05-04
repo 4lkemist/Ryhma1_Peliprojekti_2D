@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 6025469862951746619}
   - component: {fileID: 3786938762799947601}
   - component: {fileID: 4355762461868193498}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: BossSpikes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -148,7 +148,7 @@ BoxCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
