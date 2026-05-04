@@ -69,6 +69,14 @@ public class RespawnPoint : MonoBehaviour
     // Ignored for the other two modes.
     [SerializeField] private Vector3 _respawnCoordinates;
 
+
+    // Set to true once this checkpoint has charged the player.
+    // Re-walking through it after that is free and just refreshes the respawn position.
+    private bool _alreadyPaid = false; 
+
+    [Tooltip("Tick this on the very first checkpoint if you want it to be free (no power cost). Only the first checkpoint can be free")]
+    [SerializeField] private bool _isFreeStartCheckpoint = false;
+
     // ─────────────────────────────────────────────────────────
     // Trigger Detection
     // ─────────────────────────────────────────────────────────
@@ -80,10 +88,22 @@ public class RespawnPoint : MonoBehaviour
     {
         if (!other.CompareTag("Player"))
         {
-            // Something other than the player entered — log it and do nothing.
-            // If you see this message for the player, fix the tag on the player GameObject.
+            
             Debug.Log($"[RespawnPoint] '{name}' trigger hit by '{other.name}' — skipped (not tagged Player)");
             return;
+        }
+        if(!_alreadyPaid && !_isFreeStartCheckpoint)
+        {
+            if (!RespawnManager.Instance.TryPayForCheckpoint())
+            {
+                Debug.Log($"[RespawnPoint] '{name}' checkpoint requires power but player can't pay! Checkpoint not registered.");
+                return; // Player can't pay for this checkpoint yet, so don't register it.
+            }
+            else
+            {
+                _alreadyPaid = true; // Mark this checkpoint as paid for, so future hits are free
+                Debug.Log($"[RespawnPoint] '{name}' checkpoint paid for and activated!");
+            }
         }
 
         // Player entered — decide which position to register based on the chosen source,

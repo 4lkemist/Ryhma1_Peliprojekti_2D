@@ -38,6 +38,8 @@ using UnityEngine.SceneManagement;
 // ============================================================
 public class RespawnManager : MonoBehaviour
 {
+    
+
     // ── Singleton ────────────────────────────────────────────
     // Access from anywhere via RespawnManager.Instance.
     // Only one RespawnManager should exist per scene.
@@ -50,6 +52,15 @@ public class RespawnManager : MonoBehaviour
 
     // Cached player transform — grabbed from GameManager.Player in Start().
     private Transform _playerTransform;
+
+    private GameManagerUI _gameManagerUI;
+
+    [Header("Checkpoint Cost")]
+    [SerializeField] private int _baseCost = 25; // 1st checkpoint costs 25, 2nd costs 50, etc.
+    [SerializeField] private int _costIncrement = 25; // Each subsequent checkpoint costs this much more than the previous
+
+     private int _checkpointsPaid = 0; // Tracks how many checkpoints the player has paid for so far
+
 
     // ─────────────────────────────────────────────────────────
     // Checkpoint API
@@ -72,6 +83,27 @@ public class RespawnManager : MonoBehaviour
     public void Respawn(Transform respawnable) =>
         respawnable.SetPositionAndRotation(_respawnPoint, Quaternion.identity);
 
+    public int GetCurrentCheckpointCost() => _baseCost + _costIncrement * _checkpointsPaid; // Calculate cost based on how many checkpoints have been paid for
+
+    public bool TryPayForCheckpoint()
+    {
+        if (_gameManagerUI == null)
+        {
+            Debug.LogError("[RespawnManager] GameManagerUI reference is missing! Cannot check power count.");
+            return false;
+        }
+
+        int cost = GetCurrentCheckpointCost();
+        if (_gameManagerUI.TrySpendPower(cost))
+        {
+            _checkpointsPaid++; // Increment the count of checkpoints paid for
+            Debug.Log($"[RespawnManager] Checkpoint paid for! Total checkpoints paid: {_checkpointsPaid}. Next checkpoint cost: {GetCurrentCheckpointCost()}");
+            return true;
+        }
+        
+        return false;
+       
+    }
     // ─────────────────────────────────────────────────────────
     // Unity Lifecycle
     // ─────────────────────────────────────────────────────────
@@ -110,7 +142,9 @@ public class RespawnManager : MonoBehaviour
     {
         yield return null; // Wait for GameManager.Awake() in the new scene
         _playerTransform = GameManager.Instance.Player.transform;
+        _gameManagerUI = FindFirstObjectByType<GameManagerUI>(); // re-find each scene
         GameManager.Instance.OnPlayerDied += HandlePlayerDied;
+
     }
 
     // ─────────────────────────────────────────────────────────
