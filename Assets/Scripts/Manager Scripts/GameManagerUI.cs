@@ -24,7 +24,10 @@ public class GameManagerUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI powerText; // UI text element
     [SerializeField] private float powerUIVisibleTime = 2f; // ShowTimeDelay
 
+
+
     private int powerCount = 0; // Stores how many items player has collected - 1 because 0 is = dead
+    public int PowerCount => powerCount; // Public getter for other scripts to read the current power count if needed
     private Coroutine hidePowerUICoroutine;
 
    
@@ -80,6 +83,27 @@ public class GameManagerUI : MonoBehaviour
     {
         Debug.Log("DIe");
 
+    }
+
+    public bool TrySpendPower(int amount)
+    {
+        if (powerCount >= amount)
+        {
+            powerCount -= amount; // Deduct the cost from the current power count
+            UpdatePowerUI(); // Update the UI to reflect the new power count
+            ShowPowerUI(); // Show the UI to indicate the change
+            return true; // Indicate that the power was successfully spent
+        }
+        else
+        {
+            Debug.Log("Not enough power to spend!"); // Optional: feedback if player tries to spend more power than they have
+            return false; // Indicate that the power could not be spent
+        }
+    }
+
+    public bool CanAffordPower(int amount)
+    {
+        return powerCount >= amount; // Returns true if the player has enough power to afford the cost
     }
 
     // CALLED when player collects item

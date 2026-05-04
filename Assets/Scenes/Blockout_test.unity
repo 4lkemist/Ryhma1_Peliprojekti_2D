@@ -2850,7 +2850,7 @@ SpriteShapeRenderer:
   - {fileID: -1347532211411968617, guid: 20ba3d9cbeb01ce459f743d903bbeb43, type: 3}
   m_LocalAABB:
     m_Center: {x: 5.7823944, y: 0, z: 0}
-    m_Extent: {x: 7.7823944, y: 0.72499996, z: 0}
+    m_Extent: {x: 7.7823944, y: 0.36249998, z: 0}
   m_SpriteSortPoint: 0
 --- !u!4 &455563164
 Transform:
@@ -4160,7 +4160,7 @@ SpriteShapeRenderer:
   - {fileID: -1347532211411968617, guid: 20ba3d9cbeb01ce459f743d903bbeb43, type: 3}
   m_LocalAABB:
     m_Center: {x: 21.558777, y: 0, z: 0}
-    m_Extent: {x: 23.558777, y: 0.72499996, z: 0}
+    m_Extent: {x: 23.558777, y: 0.36249998, z: 0}
   m_SpriteSortPoint: 0
 --- !u!1001 &845914024
 PrefabInstance:
@@ -6830,8 +6830,8 @@ SpriteShapeRenderer:
   m_Sprites:
   - {fileID: -1347532211411968617, guid: 20ba3d9cbeb01ce459f743d903bbeb43, type: 3}
   m_LocalAABB:
-    m_Center: {x: 27.808813, y: 0.054795206, z: 0}
-    m_Extent: {x: 29.810146, y: 0.779794, z: 0}
+    m_Center: {x: 27.808817, y: 0.054795235, z: 0}
+    m_Extent: {x: 29.809483, y: 0.41729462, z: 0}
   m_SpriteSortPoint: 0
 --- !u!4 &1548521041
 Transform:
@@ -8794,8 +8794,8 @@ SpriteShapeRenderer:
   m_Sprites:
   - {fileID: -1347532211411968617, guid: 20ba3d9cbeb01ce459f743d903bbeb43, type: 3}
   m_LocalAABB:
-    m_Center: {x: 25.361824, y: 0.07704067, z: 0}
-    m_Extent: {x: 27.363865, y: 0.8020378, z: 0}
+    m_Center: {x: 25.361826, y: 0.07704064, z: 0}
+    m_Extent: {x: 27.362846, y: 0.4395392, z: 0}
   m_SpriteSortPoint: 0
 --- !u!4 &1676184779
 Transform:
@@ -10304,7 +10304,7 @@ SpriteShapeRenderer:
   - {fileID: -1347532211411968617, guid: 20ba3d9cbeb01ce459f743d903bbeb43, type: 3}
   m_LocalAABB:
     m_Center: {x: 5.7823944, y: 0, z: 0}
-    m_Extent: {x: 7.7823944, y: 0.72499996, z: 0}
+    m_Extent: {x: 7.7823944, y: 0.36249998, z: 0}
   m_SpriteSortPoint: 0
 --- !u!1 &1933275996
 GameObject:
@@ -11325,8 +11325,8 @@ SpriteShapeRenderer:
   m_Sprites:
   - {fileID: -1347532211411968617, guid: 20ba3d9cbeb01ce459f743d903bbeb43, type: 3}
   m_LocalAABB:
-    m_Center: {x: 34.772884, y: -0.066776276, z: 0}
-    m_Extent: {x: 39.892277, y: 0.8760048, z: 0}
+    m_Center: {x: 34.77288, y: -0.066776276, z: 0}
+    m_Extent: {x: 39.890903, y: 0.5135074, z: 0}
   m_SpriteSortPoint: 0
 --- !u!4 &1957143478
 Transform:
@@ -13363,6 +13363,14 @@ PrefabInstance:
     - target: {fileID: 2007539838015245199, guid: 24ca5019113d08e4eb26cd9a50b05b3a, type: 3}
       propertyPath: m_Name
       value: ---------CheatTerminal--------------
+      objectReference: {fileID: 0}
+    - target: {fileID: 2007539838015245199, guid: 24ca5019113d08e4eb26cd9a50b05b3a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3513802663582165251, guid: 24ca5019113d08e4eb26cd9a50b05b3a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5933473118530248067, guid: 24ca5019113d08e4eb26cd9a50b05b3a, type: 3}
       propertyPath: m_LocalPosition.x
