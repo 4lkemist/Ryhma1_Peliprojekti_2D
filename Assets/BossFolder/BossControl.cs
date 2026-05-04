@@ -84,6 +84,11 @@ public class BossControl : MonoBehaviour, IDamageable
     [Header("Animations")]
     [SerializeField] private Animator bossAnimator;
 
+    [Header("Phases")]
+    [SerializeField] private GameObject phase1Folder;
+    [SerializeField] private GameObject phase2Folder;
+    [SerializeField] private GameObject phase3Folder;
+
     private Transform _player; // Cached player reference
 
 
@@ -378,11 +383,18 @@ public class BossControl : MonoBehaviour, IDamageable
         currentHealth = maxHealth;
         _healthBar.UpdateHealthBar(maxHealth, currentHealth);
 
+        // Disable all phases
+        phase1Folder.SetActive(false);
+        phase2Folder.SetActive(false);
+        phase3Folder.SetActive(false);
         timelineGameobject.SetActive(false); // tämä piilottaa kaiken timelineen liittyvän
 
         bossTrigger.ResetTrigger();
         isActive = false;
+
+        bossSoul.SetActive(false);
         soulOpen = false;
+
         soulDamageCounter = 0;
         currentPhase = 1;
 

@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class HellMobScript : MonoBehaviour, IDamageable
 {
@@ -28,12 +29,15 @@ public class HellMobScript : MonoBehaviour, IDamageable
     private GameObject player;
 
     private Animator animator;
+    private DamageFlash damageFlash;
 
+    private bool isDying = false;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         currentPoint = pointB.transform;
+        damageFlash = GetComponentInChildren<DamageFlash>();
         currentHealth = MaxHealth; // Set current health to maximum at start
         animator = GetComponent<Animator>();
 
@@ -42,6 +46,7 @@ public class HellMobScript : MonoBehaviour, IDamageable
     private void OnEnable()
     {
         currentHealth = MaxHealth;
+        isDying = false;
 
     }
 
@@ -119,11 +124,16 @@ public class HellMobScript : MonoBehaviour, IDamageable
     }
     public void TakeDamage(int damage) // Called when this enemy receives damage
     {
+        damageFlash?.CallDamageFlash();
         currentHealth -= damage;
         Debug.Log($"{gameObject.name} took {damage} damage. Health: {currentHealth}/{MaxHealth}");
 
         // Destroy the enemy when health reaches zero
-        if (currentHealth <= 0) Die();
+        if (currentHealth <= 0)
+        {
+            isDying = true;
+            StartCoroutine(DieAfterFlash());
+        }
     }
 
     // OnDrawGizmos logic below is the one that makes the points and the line appear in editor when they're all set up with the enemy
@@ -135,9 +145,15 @@ public class HellMobScript : MonoBehaviour, IDamageable
         Gizmos.DrawLine(pointA.transform.position, pointB.transform.position);
     }
 
+
+    private IEnumerator DieAfterFlash()
+    {
+        yield return new WaitForSeconds(0.25f); // sama kuin DamageFlash flashTime
+        Die();
+    }
     private void Die()
     {
-        if (soulCage != null) 
+        if (soulCage != null)
         {
 
             // Deal damage to boss cage (used for boss mechanics)
