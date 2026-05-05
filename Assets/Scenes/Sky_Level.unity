@@ -2721,7 +2721,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5485411664694469334, guid: 5b44d6b68e0b8db3d8ddc8a1a87b5319, type: 3}
       propertyPath: startingPoint
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5485411664694469334, guid: 5b44d6b68e0b8db3d8ddc8a1a87b5319, type: 3}
       propertyPath: points.Array.size
