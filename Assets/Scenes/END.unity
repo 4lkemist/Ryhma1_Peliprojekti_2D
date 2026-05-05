@@ -383,8 +383,8 @@ MonoBehaviour:
     Masters\r\nCalle\r\nJenni\r\n\r\nProgrammer Masters\r\nJyri\r\nJoonas\r\nOliver\n\nSpecial
     Thanks\nYoutube\nTutorial videos & Guides\nAI\r\nUnity"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
+  m_sharedMaterial: {fileID: -4141916273223533560, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1171,6 +1171,8 @@ MonoBehaviour:
   - name: Interact
     sounds: []
   - name: Pickup
+    sounds: []
+  - name: BossAttacks
     sounds: []
 --- !u!82 &1723708318
 AudioSource:
