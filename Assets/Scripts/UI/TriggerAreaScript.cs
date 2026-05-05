@@ -15,12 +15,16 @@ public class TriggerAreaScript : MonoBehaviour
 
     // Tracks if trigger has already been used
     private bool hasTriggered = false;
-
+    // Tracks if player is still inside the trigger
+    private bool playerInsideTrigger = false; 
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         // Only react to player
         if (!other.CompareTag("Player")) return;
+
+        // Player entered the trigger
+        playerInsideTrigger = true; 
 
         // If triggerOnce and already triggered, do nothing
         if (triggerOnce && hasTriggered) return;
@@ -37,6 +41,7 @@ public class TriggerAreaScript : MonoBehaviour
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
+        playerInsideTrigger = false; // Player left the trigger
         // Only hide on exit if not in trigger once mode
         if (!triggerOnce) chatBoxcanvas.SetActive(false);
 
@@ -47,6 +52,7 @@ public class TriggerAreaScript : MonoBehaviour
         // Wait then hide chatbox after delay
         yield return new WaitForSeconds(delayOnTriggerOnce);
         chatBoxcanvas.SetActive(false);
+
         // Start countdown then show last chatbox
         StartCoroutine(ShowLastChatBox());
     }
@@ -55,6 +61,10 @@ public class TriggerAreaScript : MonoBehaviour
     {
         // Wait for countdown before showing last chatbox
         yield return new WaitForSeconds(startCountDown);
+
+        // Only show last chatbox if player is still inside the trigger
+        if (!playerInsideTrigger) yield break;
+
         chatLastBoxcanvas.SetActive(true);
         yield return new WaitForSeconds(delayOnTriggerOnce);
         chatLastBoxcanvas.SetActive(false);
