@@ -867,6 +867,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4623401556618826636, guid: 1e6f617a71e70844e8caab3424e5b618, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6352498683353342352, guid: 1e6f617a71e70844e8caab3424e5b618, type: 3}
       propertyPath: m_Name
       value: NoNoAttackZone
@@ -5535,7 +5539,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3999743192710677791, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4672782787553161225, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5575,6 +5579,22 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4672782787553161225, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7729472723532377602, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_text
+      value: Hey Help Me !
+      objectReference: {fileID: 0}
+    - target: {fileID: 7729472723532377602, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
+    - target: {fileID: 7729472723532377602, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -4141916273223533560, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
+    - target: {fileID: 7729472723532377602, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8146234539608383799, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
@@ -5657,11 +5677,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -17.692802
+      value: -5.617523
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -5.5894175
+      value: -5.8179994
       objectReference: {fileID: 0}
     - target: {fileID: 1049702605888644938, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: TargetOffset.x
@@ -5861,11 +5881,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -17.796452
+      value: -5.7458572
       objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.32189
+      value: -7.963057
       objectReference: {fileID: 0}
     - target: {fileID: 5621989525144252306, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_Name
@@ -7763,11 +7783,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -119.58059
+      value: -107.53
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.7988331
+      value: -2.44
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.z
