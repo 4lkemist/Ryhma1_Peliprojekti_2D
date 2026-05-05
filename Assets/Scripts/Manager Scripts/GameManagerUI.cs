@@ -19,18 +19,23 @@ public class GameManagerUI : MonoBehaviour
     [SerializeField] private float deathFreezeDuration = 0.8f;
 
     //Power counter UI
-   [Header("Collected Power Counter")]
+    [Header("Collected Power Counter")]
     [SerializeField] private GameObject powerBoxUI; // Full UI panel / box
     [SerializeField] private TextMeshProUGUI powerText; // UI text element
     [SerializeField] private float powerUIVisibleTime = 2f; // ShowTimeDelay
-
+    [SerializeField] private float slideInDuration = 0.3f;  // Duration of slide in animation
+    [SerializeField] private float slideOutDuration = 0.3f; // Duration of slide out animation
+    [SerializeField] private float SlideAmount = 30f; // How much Slide happens
 
 
     private int powerCount = 0; // Stores how many items player has collected - 1 because 0 is = dead
     public int PowerCount => powerCount; // Public getter for other scripts to read the current power count if needed
     private Coroutine hidePowerUICoroutine;
+    private RectTransform powerBoxRect;
+    private bool isPowerUIVisible = false;      // Tracks if the panel has already slid down
+    private Vector2 hiddenPos; // Store Position so it stays consistent across coroutine
 
-   
+
 
     void Start()
     {
@@ -41,6 +46,9 @@ public class GameManagerUI : MonoBehaviour
         healthBar.SetHealth(Health); // Set the current health on the health bar UI
         _HpAnimatorScript.TestAnimation(Health); // Initialize the health animation based on the current health
 
+
+        powerBoxRect = powerBoxUI.GetComponent<RectTransform>(); // Get RectTransform from powerBoxUI for animation
+        hiddenPos = powerBoxRect.anchoredPosition + new Vector2(0f, SlideAmount); // Hidden = visiblePos + SlideAmount up
         UpdatePowerUI(); // Initialize UI text
         powerBoxUI.SetActive(false); // powerEnergy Hide UI on start
 
@@ -120,25 +128,61 @@ public class GameManagerUI : MonoBehaviour
         powerText.text = powerCount.ToString();
     }
 
-    private void ShowPowerUI() // Shows the power UI and starts/reset the hide timer
+    // Shows the powerBoxUI and starts/resets the hide timer
+    private void ShowPowerUI()
     {
-        powerBoxUI.SetActive(true); // Make UI visible
+        powerBoxUI.SetActive(true);
 
-        // Stop previous coroutine if it's still running (prevents multiple timers)
+        // Stop previous coroutine if still running
+        // This resets the timer and prevents multiple coroutines running at once
         if (hidePowerUICoroutine != null)
         {
             StopCoroutine(hidePowerUICoroutine);
         }
-        // Start a new coroutine to hide the UI after a delay
-        hidePowerUICoroutine = StartCoroutine(HidePowerUIAfterDelay());
+        hidePowerUICoroutine = StartCoroutine(ShowAndHidePowerUI());
     }
-    private IEnumerator HidePowerUIAfterDelay()  // Coroutine that hides the UI after a set amount of time
+
+    // Coroutine that handles slide in, wait and slide out
+    private IEnumerator ShowAndHidePowerUI()
     {
-        yield return new WaitForSeconds(powerUIVisibleTime);  // Wait for the defined visible time
 
-        powerBoxUI.SetActive(false); // Hide UI
+        Vector2 visiblePos = hiddenPos + powerBoxRect.anchoredPosition; // Visible = where the panel sits in the Inspector
 
-        // Clear coroutine reference 
-        hidePowerUICoroutine = null;
+        // 1. Slide IN — move panel 5f down, only if not already visible
+        // If power+1 is called while panel is visible, slide in is skipped entirely
+        if (!isPowerUIVisible)
+        {
+            isPowerUIVisible = true;
+            yield return StartCoroutine(SlidePanel(visiblePos, hiddenPos, slideInDuration));
+        }
+
+        // 2. Wait — if another power+1 arrives during this wait,
+        // the coroutine resets in ShowPowerUI() and the timer restarts from zero
+        yield return new WaitForSeconds(powerUIVisibleTime);
+
+        // 3. Slide OUT — move panel back 5f up to starting position
+        isPowerUIVisible = false;
+        yield return StartCoroutine(SlidePanel(hiddenPos, visiblePos, slideOutDuration));
+
+        // 4. Hide panel completely
+        powerBoxUI.SetActive(false);
+        hidePowerUICoroutine = null; // Clear coroutine reference
+    }
+
+    // Smoothly moves the panel from one position to another over a given duration
+    private IEnumerator SlidePanel(Vector2 from, Vector2 to, float duration)
+    {
+        float elapsed = 0f;
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / duration);
+            powerBoxRect.anchoredPosition = Vector2.Lerp(from, to, t); // Interpolate position
+            yield return null; // Wait for next frame
+        }
+
+        // Ensure we land exactly on the target position
+        powerBoxRect.anchoredPosition = to;
     }
 }

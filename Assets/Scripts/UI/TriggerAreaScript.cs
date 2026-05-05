@@ -6,11 +6,12 @@ public class TriggerAreaScript : MonoBehaviour
     [Header("Canvas")]
     [SerializeField]
     public GameObject chatBoxcanvas;
+    public GameObject chatLastBoxcanvas;
 
     [Header("Trigger Settings")]
     [SerializeField] private bool triggerOnce = false; // If true, trigger only fires once
     [SerializeField] private float delayOnTriggerOnce = 5f; // How long chatbox stays visible
-
+    [SerializeField] private float startCountDown = 5f; // How long till last chatgpt
 
     // Tracks if trigger has already been used
     private bool hasTriggered = false;
@@ -37,8 +38,8 @@ public class TriggerAreaScript : MonoBehaviour
     private void OnTriggerExit2D(Collider2D collision)
     {
         // Only hide on exit if not in trigger once mode
-        if (!triggerOnce)chatBoxcanvas.SetActive(false);
-       
+        if (!triggerOnce) chatBoxcanvas.SetActive(false);
+
     }
 
     private IEnumerator HideAfterDelay()
@@ -46,5 +47,16 @@ public class TriggerAreaScript : MonoBehaviour
         // Wait then hide chatbox after delay
         yield return new WaitForSeconds(delayOnTriggerOnce);
         chatBoxcanvas.SetActive(false);
+        // Start countdown then show last chatbox
+        StartCoroutine(ShowLastChatBox());
+    }
+
+    private IEnumerator ShowLastChatBox()
+    {
+        // Wait for countdown before showing last chatbox
+        yield return new WaitForSeconds(startCountDown);
+        chatLastBoxcanvas.SetActive(true);
+        yield return new WaitForSeconds(delayOnTriggerOnce);
+        chatLastBoxcanvas.SetActive(false);
     }
 }
