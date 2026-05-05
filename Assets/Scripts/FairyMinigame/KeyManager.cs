@@ -39,9 +39,9 @@ public class KeyManager : MonoBehaviour
         Debug.Log("Player completed minigame! Changing scene in a couple of seconds..."); // scene change countdown start message for the Debug.Log
         yield return new WaitForSeconds(2); // Duration of the countdown (2 seconds)
         Debug.Log("Scene change complete!"); // scene changes
-        SceneManager.LoadScene("Underground_blockout"); // Load the next scene
-        // Below is the next scene that will be loaded upon completion of the minigame
-        //SceneManager.LoadScene("Underground_blockout");
+        MinigameReturn.FairyMinigameCompleted = true; // remember the minigame is done so the door disables itself
+        string sceneToLoad = !string.IsNullOrEmpty(MinigameReturn.ReturnScene) ? MinigameReturn.ReturnScene : "MainMenu"; // if there is a valid return scene, load it; otherwise, load MainMenu
+        SceneManager.LoadScene(sceneToLoad);
     }
     // Fairy_Minigame
     void DisableNet()
