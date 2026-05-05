@@ -43,7 +43,7 @@ public class SoundManager : MonoBehaviour
         _audioSource = GetComponent<AudioSource>();
     }
 
-    public static void PlaySound(SoundType sound, float volume = 1f)
+    public static void PlaySound(SoundType sound, float volume = 1f, float pitchMin = 1f, float pitchMax = 1f)
     {
         int index = (int)sound;
 
@@ -68,6 +68,7 @@ public class SoundManager : MonoBehaviour
         }
 
         AudioClip randomClip = clips[UnityEngine.Random.Range(0, clips.Length)];
+        _instance._audioSource.pitch = UnityEngine.Random.Range(pitchMin, pitchMax);
         _instance._audioSource.PlayOneShot(randomClip, volume);
     }
 #if UNITY_EDITOR
