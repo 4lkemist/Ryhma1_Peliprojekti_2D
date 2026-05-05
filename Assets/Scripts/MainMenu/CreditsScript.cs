@@ -17,4 +17,8 @@ public class CreditsScript : MonoBehaviour
     {
         LoadingScreenManager.Instance.LoadScene("_MainMenu");
     }
+    public void CompleteLevel()
+    {
+        GameManager.Instance.CompleteLevel();
+    }
 }

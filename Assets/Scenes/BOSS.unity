@@ -6577,7 +6577,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1418525750}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: 0f7e18358ceb9634981cadfc7d41ca7c, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
   m_InitialState: 0
   m_WrapMode: 1
   m_DirectorUpdateMode: 1
