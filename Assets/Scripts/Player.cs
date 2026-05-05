@@ -109,6 +109,12 @@ public class Player : MonoBehaviour
 
     private void Start()
     {
+        if (MinigameReturn.HasReturnPosition)
+        {
+            transform.position = MinigameReturn.ReturnPosition;
+            MinigameReturn.HasReturnPosition = false; // Clear the return position after using it
+        }
+        
         rb.gravityScale = normalGravity;
         // Grab the Animator from the child sprite object automatically —
         // no need to manually assign it unless the hierarchy is non-standard.

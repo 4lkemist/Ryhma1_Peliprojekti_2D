@@ -8,12 +8,16 @@ public class DoorScript : MonoBehaviour
     {
         if (other.CompareTag(playerTag))
         {
-            LoadMainMenu();
+            LoadFairyMinigame();
         }
     }
 
-    public void LoadMainMenu()
+    public void LoadFairyMinigame()
     {
-        LoadingScreenManager.Instance.LoadScene("Underground_blockout");
+       MinigameReturn.ReturnScene = SceneManager.GetActiveScene().name;
+       MinigameReturn.ReturnPosition = transform.position;
+       MinigameReturn.HasReturnPosition = true;
+
+       LoadingScreenManager.Instance.LoadScene("Fairy_Minigame");
     }
 }
