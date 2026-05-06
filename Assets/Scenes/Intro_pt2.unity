@@ -3091,7 +3091,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4274677801028538011, guid: e0a6ded5cdab4d94a9e8f988217fa9bc, type: 3}
       propertyPath: Text
-      value: You are not leaving Handsom guy like me here      RIGHT?
+      value: You wouldn't leave a cute critter like me in distress?
       objectReference: {fileID: 0}
     - target: {fileID: 4274677801028538011, guid: e0a6ded5cdab4d94a9e8f988217fa9bc, type: 3}
       propertyPath: letterPerSeconds
@@ -4139,11 +4139,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 382271265266246630, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 3.494
+      value: -1.41
       objectReference: {fileID: 0}
     - target: {fileID: 382271265266246630, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -3.303
+      value: -6.27
       objectReference: {fileID: 0}
     - target: {fileID: 382271265266246630, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -4379,7 +4379,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1111320056}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -4831,7 +4831,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1305891103}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -6074,6 +6074,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 179557099073410004, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: Text
+      value: Press jump (spacebar) dummy!
+      objectReference: {fileID: 0}
     - target: {fileID: 1038620817220414677, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: wallLeft
       value: 
@@ -6084,11 +6088,11 @@ PrefabInstance:
       objectReference: {fileID: 1621745894}
     - target: {fileID: 1256678701950291334, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -5.676
+      value: -9.8
       objectReference: {fileID: 0}
     - target: {fileID: 1256678701950291334, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.772
+      value: 0.54
       objectReference: {fileID: 0}
     - target: {fileID: 1527809073800350115, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_Size.x
@@ -6104,11 +6108,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2158129821130603183, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -5.681
+      value: -10.71
       objectReference: {fileID: 0}
     - target: {fileID: 2158129821130603183, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.783
+      value: 1.12
       objectReference: {fileID: 0}
     - target: {fileID: 3999743192710677791, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_IsActive
@@ -6154,9 +6158,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4963538929783784035, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 4963538929783784035, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.13
+      objectReference: {fileID: 0}
+    - target: {fileID: 6437398727868184638, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: Text
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6725167702002607671, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: Text
+      value: Oi! You there! I'm trapped!
+      objectReference: {fileID: 0}
     - target: {fileID: 7729472723532377602, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_text
-      value: Hey Help Me !
+      value: oi! You there!
       objectReference: {fileID: 0}
     - target: {fileID: 7729472723532377602, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_fontAsset
@@ -6190,6 +6210,10 @@ PrefabInstance:
       propertyPath: cageBrokenDisableChatBox
       value: 
       objectReference: {fileID: 1586765733}
+    - target: {fileID: 8321446238843352807, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 8359940960101936735, guid: a584b751b2d431543b79fe404c34c262, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -6267,11 +6291,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -22.520187
+      value: -16.912926
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -5.4980392
+      value: -5.6041827
       objectReference: {fileID: 0}
     - target: {fileID: 1049702605888644938, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: TargetOffset.x
@@ -6471,11 +6495,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -28.645851
+      value: -17.055855
       objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.583057
+      value: -7.9930573
       objectReference: {fileID: 0}
     - target: {fileID: 5621989525144252306, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_Name
@@ -7236,7 +7260,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1621745894}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -8725,11 +8749,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -130.43
+      value: -118.84
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.06
+      value: -2.47
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.z
