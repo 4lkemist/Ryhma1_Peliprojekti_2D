@@ -1,18 +1,9 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class DoorScriptFall : MonoBehaviour
+public class DoorScriptToSky : MonoBehaviour
 {
     private string playerTag = "Player"; // trigger toinen -> Player tag
-
-    private void Awake()
-    {
-        // If the player already completed the minigame, this door is done.
-        if (MinigameReturn.FairyMinigameCompleted)
-        {
-            gameObject.SetActive(false);
-        }
-    }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -28,7 +19,10 @@ public class DoorScriptFall : MonoBehaviour
 
         if (LoadingScreenManager.Instance != null)
         {
-            LoadingScreenManager.Instance.LoadScene("Fall");
+            LoadingScreenManager.Instance.LoadScene("Sky_Level");
+        }
+        else{
+            SceneManager.LoadScene("Sky_Level");
         }
         
     }
