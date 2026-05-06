@@ -15,6 +15,9 @@ EditorBuildSettings:
     path: Assets/Scenes/_MainMenu 2 Test.unity
     guid: 09aaeb78de101f34083e29c2f3e4758e
   - enabled: 1
+    path: Assets/Scenes/VideoScene_Into.unity
+    guid: 722c5129a6db43e4696c4da937aabd22
+  - enabled: 1
     path: Assets/Scenes/Intro_pt2.unity
     guid: c2e83d09819d0974da9f55f8886e607b
   - enabled: 1

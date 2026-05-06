@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee8d6eda7fadea947b6af2008b46f00e, type: 3}
   m_Name: BossRoomStart
   m_EditorClassIdentifier: Assembly-CSharp::DialogueText
-  speakerName: Lynx
+  speakerName: Nyx
   paragraphs:
   - "Hey you can destroy this wall. But !\n\nthere is teleport and i feel wery wery
     dangerous energy other side. \n\n "
