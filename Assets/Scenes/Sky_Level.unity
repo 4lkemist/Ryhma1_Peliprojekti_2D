@@ -3514,6 +3514,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SoundManager
       objectReference: {fileID: 0}
+    - target: {fileID: 3946388638086389485, guid: 54bd5f79e44b8d163b75092845c523ad, type: 3}
+      propertyPath: m_Volume
+      value: 0.381
+      objectReference: {fileID: 0}
     - target: {fileID: 6316512486111820567, guid: 54bd5f79e44b8d163b75092845c523ad, type: 3}
       propertyPath: soundlist.Array.data[0].sounds.Array.size
       value: 1
@@ -3521,7 +3525,11 @@ PrefabInstance:
     - target: {fileID: 6316512486111820567, guid: 54bd5f79e44b8d163b75092845c523ad, type: 3}
       propertyPath: 'soundlist.Array.data[0].sounds.Array.data[0]'
       value: 
-      objectReference: {fileID: 8300000, guid: a78cdb2764a9970dc8f794669df536e0, type: 3}
+      objectReference: {fileID: 8300000, guid: a709f8a1ee318004fbea5588bddd8125, type: 3}
+    - target: {fileID: 6316512486111820567, guid: 54bd5f79e44b8d163b75092845c523ad, type: 3}
+      propertyPath: 'soundlist.Array.data[0].sounds.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 8a89ea8ca1c09e943a6c7f9aefdb9f0c, type: 3}
     - target: {fileID: 9071267332597904788, guid: 54bd5f79e44b8d163b75092845c523ad, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
