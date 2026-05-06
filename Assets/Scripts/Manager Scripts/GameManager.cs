@@ -106,7 +106,7 @@ public class GameManager : MonoBehaviour
         // If a second one appears (e.g. after a scene reload), this will
         // overwrite Instance. Add a duplicate-destruction guard here if you
         // plan to use DontDestroyOnLoad.
-        Instance = this;
+       Instance = this;
 
         // Automatically locate the Player by tag — no manual drag-drop needed.
         // Will throw a NullReferenceException if no GameObject is tagged "Player".

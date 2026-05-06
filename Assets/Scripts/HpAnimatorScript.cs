@@ -23,6 +23,11 @@ public class HpAnimatorScript : MonoBehaviour
     private void Awake()
     {
         healthChangeAnimationController = GetComponent<Animator>();
+
+        if (healthChangeAnimationController == null)
+            Debug.LogError("Animator puuttuu tästä objektista!", this);
+        else
+            Debug.Log("Animator löytyi!", this);
     }
 
     // Call this every time HP changes

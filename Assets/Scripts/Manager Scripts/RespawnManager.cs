@@ -119,7 +119,7 @@ public class RespawnManager : MonoBehaviour
         }
 
         Instance = this;
-        DontDestroyOnLoad(gameObject); // Survive scene reloads so _respawnPoint is kept
+        //DontDestroyOnLoad(gameObject); // Survive scene reloads so _respawnPoint is kept
 
         // Re-wire after every scene load (player is a fresh object each reload)
         SceneManager.sceneLoaded += OnSceneLoaded;
