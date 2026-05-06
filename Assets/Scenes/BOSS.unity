@@ -318,7 +318,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &40323619
 RectTransform:
   m_ObjectHideFlags: 0
@@ -326,19 +326,20 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 40323618}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1587546908}
+  - {fileID: 1606408946}
   m_Father: {fileID: 2096571254}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 55.79, y: -4.99}
+  m_SizeDelta: {x: 8.8468, y: 1.854}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &40323620
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -378,7 +379,7 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
+  m_PresetInfoIsWorld: 1
 --- !u!223 &40323622
 Canvas:
   m_ObjectHideFlags: 0
@@ -388,7 +389,7 @@ Canvas:
   m_GameObject: {fileID: 40323618}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
+  m_RenderMode: 2
   m_Camera: {fileID: 0}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
@@ -1205,7 +1206,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: -2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 45d6377eb6c489f4eaed288fcdc4f7a5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4837,11 +4838,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.7
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.11
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6040904667020927083, guid: bbc51795514716e269bac834a4da7693, type: 3}
       propertyPath: m_LocalPosition.z
@@ -8368,8 +8369,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 343.7556, y: 388}
-  m_SizeDelta: {x: 807.5112, y: 100}
+  m_AnchoredPosition: {x: -0.16, y: 0.01}
+  m_SizeDelta: {x: 6.1551, y: 0.4647}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1587546909
 MonoBehaviour:
@@ -8386,17 +8387,17 @@ MonoBehaviour:
   _timeDrain: 0.25
   _healthBarGradient:
     serializedVersion: 2
-    key0: {r: 1, g: 0, b: 0, a: 1}
-    key1: {r: 1, g: 0.9029851, b: 0, a: 1}
-    key2: {r: 0, g: 1, b: 0.003575325, a: 0}
+    key0: {r: 0.12230857, g: 0, b: 0.1792453, a: 1}
+    key1: {r: 0.68179417, g: 0, b: 1, a: 1}
+    key2: {r: 0, g: 0, b: 0, a: 0}
     key3: {r: 0, g: 0, b: 0, a: 0}
     key4: {r: 0, g: 0, b: 0, a: 0}
     key5: {r: 0, g: 0, b: 0, a: 0}
     key6: {r: 0, g: 0, b: 0, a: 0}
     key7: {r: 0, g: 0, b: 0, a: 0}
     ctime0: 5739
-    ctime1: 38530
-    ctime2: 52081
+    ctime1: 52081
+    ctime2: 0
     ctime3: 0
     ctime4: 0
     ctime5: 0
@@ -8412,7 +8413,7 @@ MonoBehaviour:
     atime7: 0
     m_Mode: 0
     m_ColorSpace: -1
-    m_NumColorKeys: 3
+    m_NumColorKeys: 2
     m_NumAlphaKeys: 2
 --- !u!114 &1587546910
 MonoBehaviour:
@@ -8451,6 +8452,78 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1587546907}
+  m_CullTransparentMesh: 1
+--- !u!1 &1606408945
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1606408946}
+  - component: {fileID: 1606408948}
+  - component: {fileID: 1606408947}
+  m_Layer: 0
+  m_Name: HealthBarEdge
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1606408946
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1606408945}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 40323619}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.166785, y: 0.084242284}
+  m_SizeDelta: {x: 6.4779, y: 5.8891}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1606408947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1606408945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 2800000, guid: 0fc34239903f31546a9a5d51390212cf, type: 3}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!222 &1606408948
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1606408945}
   m_CullTransparentMesh: 1
 --- !u!1 &1612446277
 GameObject:
@@ -8649,10 +8722,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 214f0ed8ab881b84aaf35502d2f78ac4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossHealth
-  maxHealth: 10
+  maxHealth: 6
   currentHealth: 0
-  hpToPhase2: 7
-  hpToPhase3: 3
+  hpToPhase2: 4
+  hpToPhase3: 2
   gameManager: {fileID: 166646006}
   _healthBar: {fileID: 1587546909}
   bossTrigger: {fileID: 754774000}
@@ -9141,11 +9214,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.4039936
+      value: 4.388151
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.716689
+      value: 2.9985948
       objectReference: {fileID: 0}
     - target: {fileID: 1055537622852932865, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: layers.Array.size
@@ -9201,11 +9274,11 @@ PrefabInstance:
       objectReference: {fileID: 1946931938}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.21739
+      value: 1.48261
       objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.7908301
+      value: -0.31917003
       objectReference: {fileID: 0}
     - target: {fileID: 5621989525144252306, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_Name
@@ -9599,7 +9672,7 @@ Transform:
   m_GameObject: {fileID: 1781874160}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 24.200043, y: -25.9, z: 0}
+  m_LocalPosition: {x: 23.536, y: -25.9, z: 0}
   m_LocalScale: {x: 2.7918, y: 2.3887, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10092,7 +10165,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 6.3, y: 7.52}
+    oldSize: {x: 3.15, y: 3.76}
     newSize: {x: 6.3, y: 7.52}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
