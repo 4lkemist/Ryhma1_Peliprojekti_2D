@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Video;
 using UnityEngine.InputSystem;
+using System.Collections;
 
 public class IntroCutscene : MonoBehaviour
 {
@@ -9,8 +10,10 @@ public class IntroCutscene : MonoBehaviour
 
     void Start()
     {
+        videoPlayer.playOnAwake = false;
+        videoPlayer.Stop();
         videoPlayer.loopPointReached += OnVideoFinished;
-        videoPlayer.Play();
+        StartCoroutine(DelayPlay());
     }
 
     void Update()
@@ -20,6 +23,12 @@ public class IntroCutscene : MonoBehaviour
 
     }
 
+    private IEnumerator DelayPlay()
+    {
+        yield return new WaitForSeconds(2f);
+        videoPlayer.Play();
+
+    }
     private void OnVideoFinished(VideoPlayer vp)
     {
 

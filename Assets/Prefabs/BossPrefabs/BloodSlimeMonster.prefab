@@ -10,11 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 2142665771393854571}
   - component: {fileID: 8065787959363738331}
-  - component: {fileID: 6378517681738006918}
   - component: {fileID: 8181464244885689290}
   - component: {fileID: 5459358687490160060}
   - component: {fileID: 1633422631884016470}
   - component: {fileID: 7451455822475827693}
+  - component: {fileID: 7814738010859501712}
   m_Layer: 7
   m_Name: BloodSlimeMonster
   m_TagString: Untagged
@@ -96,23 +96,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &6378517681738006918
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6449379238203052284}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 70f37f8d171ea5d4d9b3b051139ab49c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SlimeControl
-  gameManager: {fileID: 0}
-  speed: 5
-  MaxHealth: 3
-  pointA: {fileID: 0}
-  pointB: {fileID: 0}
 --- !u!50 &8181464244885689290
 Rigidbody2D:
   serializedVersion: 5
@@ -139,7 +122,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &5459358687490160060
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -156,7 +139,7 @@ BoxCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -222,3 +205,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DamageFlash
   flashcolor: {r: 1, g: 0, b: 0, a: 1}
   flashTime: 0.25
+--- !u!114 &7814738010859501712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6449379238203052284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b135a209deabd6a48a2e77280fb2059d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BloodSlimeControl
+  gameManager: {fileID: 0}
+  speed: 5
+  MaxHealth: 3
+  pointA: {fileID: 0}
+  pointB: {fileID: 0}
