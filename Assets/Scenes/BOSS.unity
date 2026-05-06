@@ -3511,7 +3511,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7241258068522484084, guid: aa8888079ba1ad04b9e13c070900b9a6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5956,6 +5956,7 @@ GameObject:
   - component: {fileID: 1030656249}
   - component: {fileID: 1030656253}
   - component: {fileID: 1030656254}
+  - component: {fileID: 1030656255}
   m_Layer: 0
   m_Name: SoulCage
   m_TagString: Untagged
@@ -6083,10 +6084,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2926989071104928794, guid: aa8888079ba1ad04b9e13c070900b9a6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.64705884}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -6140,6 +6141,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DamageFlash
   flashcolor: {r: 1, g: 1, b: 1, a: 1}
   flashTime: 0.25
+--- !u!95 &1030656255
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030656248}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b9177f1746a4d7542a95f45a5bbf0376, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &1032821496
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9765,7 +9788,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4543553579273561162, guid: aa8888079ba1ad04b9e13c070900b9a6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
