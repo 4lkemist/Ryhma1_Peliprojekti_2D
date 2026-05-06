@@ -2,22 +2,11 @@ using System.Collections;
 using UnityEngine;
 using TMPro;
 
+// Power-counter / collectible UI manager.
+// NOTE: Health UI lives in HealthUI.cs (Assets/Scripts/UI/HealthUI.cs).
+// This script now only owns the collected-power display.
 public class GameManagerUI : MonoBehaviour
 {
-
-    // Current and maximum health values used for UI display
-    public float Health, MaxHealth;
-
-    // Reference to the health bar UI script
-    [SerializeField]
-    private HealthBarUI healthBar;
-
-    [SerializeField]
-    private HpAnimatorScript _HpAnimatorScript;
-
-    [Header("Death Freeze")]
-    [SerializeField] private float deathFreezeDuration = 0.8f;
-
     //Power counter UI
     [Header("Collected Power Counter")]
     [SerializeField] private GameObject powerBoxUI; // Full UI panel / box
@@ -39,58 +28,15 @@ public class GameManagerUI : MonoBehaviour
 
     void Start()
     {
-        MaxHealth = GameManager.Instance.MaxHealth; // Initialize MaxHealth from GameManager
-        Health = GameManager.Instance.CurrentHealth; // Initialize Health from GameManager
-
-        healthBar.SetMaxHealth(MaxHealth); // Set the max health on the health bar UI
-        healthBar.SetHealth(Health); // Set the current health on the health bar UI
-        _HpAnimatorScript.TestAnimation(Health); // Initialize the health animation based on the current health
-
-
         powerBoxRect = powerBoxUI.GetComponent<RectTransform>(); // Get RectTransform from powerBoxUI for animation
         hiddenPos = powerBoxRect.anchoredPosition + new Vector2(0f, SlideAmount); // Hidden = visiblePos + SlideAmount up
         UpdatePowerUI(); // Initialize UI text
         powerBoxUI.SetActive(false); // powerEnergy Hide UI on start
-
-
-        GameManager.Instance.OnHealthChanged += HandleHealthChanged; // Subscribe to the health changed event to update the UI when health changes
-        GameManager.Instance.OnPlayerDied += HandlePlayerDied; // Subscribe to the player died event to handle player death (e.g., respawn, reset health)
     }
 
     void OnDestroy()
     {
-        if (GameManager.Instance != null)
-        {
-            GameManager.Instance.OnHealthChanged -= HandleHealthChanged; // Unsubscribe from the health changed event
-            GameManager.Instance.OnPlayerDied -= HandlePlayerDied; // Unsubscribe from the player died event
-        }
-    }
-
-    private void HandleHealthChanged(float current, float max)
-    {
-        Health = current; // Update the local Health variable with the current health value from the event
-        MaxHealth = max; // Update the local MaxHealth variable with the max health value from the event
-        healthBar.SetHealth(current); // Update the health bar UI with the new health value
-        _HpAnimatorScript.TestAnimation(current); // Update the health animation based on the new
-    }
-
-
-    private void HandlePlayerDied()
-    {
-        StartCoroutine(DeathFreezeRoutine());
-    }
-
-    private IEnumerator DeathFreezeRoutine()
-    {
-        Time.timeScale = 0f; // Freeze everything: physics, animations, movement
-        yield return new WaitForSecondsRealtime(deathFreezeDuration); // Wait in real time while game is frozen
-        Time.timeScale = 1f; // Unfreeze — RespawnManager handles the actual respawn
-    }
-
-    public void DieFreeze() // when we do die mechanic for player, we add it maybe here? - jyri/oliver
-    {
-        Debug.Log("DIe");
-
+        // No GameManager events to unsubscribe from anymore - health UI is handled by HealthUI.cs.
     }
 
     public bool TrySpendPower(int amount)
