@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 4598f15e2474b2b67a7774d302577303
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3453503361389771393
+    second: metsatyyppi_sheet_0
+  - first:
+      213: -6385260064058893286
+    second: metsatyyppi_sheet_1
+  - first:
+      213: -8985042971013203083
+    second: metsatyyppi_sheet_2
+  - first:
+      213: 1650910392523993064
+    second: metsatyyppi_sheet_3
+  - first:
+      213: -3079531605863427851
+    second: metsatyyppi_sheet_4
+  - first:
+      213: -6696409312921377938
+    second: metsatyyppi_sheet_5
+  - first:
+      213: 8502508233656858044
+    second: metsatyyppi_sheet_6
+  - first:
+      213: -4545055445696693752
+    second: metsatyyppi_sheet_7
+  - first:
+      213: -8314129631320964561
+    second: metsatyyppi_sheet_8
+  - first:
+      213: 1139155334072393867
+    second: metsatyyppi_sheet_9
+  - first:
+      213: -5466960635338698101
+    second: metsatyyppi_sheet_10
+  - first:
+      213: 1948460599191730171
+    second: metsatyyppi_sheet_11
+  - first:
+      213: 1577698656950443541
+    second: metsatyyppi_sheet_12
+  - first:
+      213: 4525333863439024679
+    second: metsatyyppi_sheet_13
+  - first:
+      213: -5459344142040173017
+    second: metsatyyppi_sheet_14
+  - first:
+      213: 8210329482677517911
+    second: metsatyyppi_sheet_15
+  - first:
+      213: 6878965987474755684
+    second: metsatyyppi_sheet_16
+  - first:
+      213: 7126204322009557861
+    second: metsatyyppi_sheet_17
+  - first:
+      213: 2040194863889233744
+    second: metsatyyppi_sheet_18
+  - first:
+      213: 8485470194889173500
+    second: metsatyyppi_sheet_19
+  - first:
+      213: -8667514610056636574
+    second: metsatyyppi_sheet_20
+  - first:
+      213: 1259331304156590182
+    second: metsatyyppi_sheet_21
+  - first:
+      213: -5904930572265551328
+    second: metsatyyppi_sheet_22
+  - first:
+      213: -8359899932787301117
+    second: metsatyyppi_sheet_23
+  - first:
+      213: -3695039721735431445
+    second: metsatyyppi_sheet_24
+  - first:
+      213: 1510952217851979117
+    second: metsatyyppi_sheet_25
+  - first:
+      213: 2905592995767837664
+    second: metsatyyppi_sheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2559
+        width: 151
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a314e720f4def20800000000000000
+      internalID: 3453503361389771393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 2559
+        width: 151
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c18436dcff267a0800000000000000
+      internalID: -6385260064058893286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2559
+        width: 155
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b332dc507be4380800000000000000
+      internalID: -8985042971013203083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 2559
+        width: 151
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efa46e414639e610800000000000000
+      internalID: 1650910392523993064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 2226
+        y: 2559
+        width: 151
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f01ced025e4345d0800000000000000
+      internalID: -3079531605863427851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 2737
+        y: 2558
+        width: 155
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6324b085339113a0800000000000000
+      internalID: -6696409312921377938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 2534
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb573f6b03afef570800000000000000
+      internalID: 8502508233656858044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 2534
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a3bc22728bce0c0800000000000000
+      internalID: -4545055445696693752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2047
+        width: 173
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22809486274e9c80800000000000000
+      internalID: -8314129631320964561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2047
+        width: 203
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b806067adb71fcf00800000000000000
+      internalID: 1139155334072393867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 2047
+        width: 173
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82d79174447124b0800000000000000
+      internalID: -5466960635338698101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 2046
+        width: 155
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7faa177925a0b10800000000000000
+      internalID: 1948460599191730171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 2047
+        width: 151
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e542ac19c15e510800000000000000
+      internalID: 1577698656950443541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 2046
+        width: 155
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722445c2c273dce30800000000000000
+      internalID: 4525333863439024679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 1535
+        width: 151
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726f51b7d638c34b0800000000000000
+      internalID: -5459344142040173017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1534
+        width: 155
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ef8ef0a23f0f170800000000000000
+      internalID: 8210329482677517911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 1535
+        width: 133
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4605d698e1ff67f50800000000000000
+      internalID: 6878965987474755684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1535
+        width: 170
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bab3a131d55e260800000000000000
+      internalID: 7126204322009557861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 1535
+        width: 133
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057b1b65b6a305c10800000000000000
+      internalID: 2040194863889233744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 2737
+        y: 1535
+        width: 155
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9a88e2f2272c570800000000000000
+      internalID: 8485470194889173500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1023
+        width: 151
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267d016726dc6b780800000000000000
+      internalID: -8667514610056636574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 0
+        width: 151
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66078ce162b0a7110800000000000000
+      internalID: 1259331304156590182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 0
+        width: 151
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a84c02ee87d0ea0800000000000000
+      internalID: -5904930572265551328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 0
+        width: 151
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305a664cd4babfb80800000000000000
+      internalID: -8359899932787301117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 0
+        width: 151
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea500343f498bcc0800000000000000
+      internalID: -3695039721735431445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 2224
+        y: 0
+        width: 155
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65e7a9690bf7f410800000000000000
+      internalID: 1510952217851979117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metsatyyppi_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 0
+        width: 151
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3ea966f6db25820800000000000000
+      internalID: 2905592995767837664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      metsatyyppi_sheet_0: 3453503361389771393
+      metsatyyppi_sheet_1: -6385260064058893286
+      metsatyyppi_sheet_10: -5466960635338698101
+      metsatyyppi_sheet_11: 1948460599191730171
+      metsatyyppi_sheet_12: 1577698656950443541
+      metsatyyppi_sheet_13: 4525333863439024679
+      metsatyyppi_sheet_14: -5459344142040173017
+      metsatyyppi_sheet_15: 8210329482677517911
+      metsatyyppi_sheet_16: 6878965987474755684
+      metsatyyppi_sheet_17: 7126204322009557861
+      metsatyyppi_sheet_18: 2040194863889233744
+      metsatyyppi_sheet_19: 8485470194889173500
+      metsatyyppi_sheet_2: -8985042971013203083
+      metsatyyppi_sheet_20: -8667514610056636574
+      metsatyyppi_sheet_21: 1259331304156590182
+      metsatyyppi_sheet_22: -5904930572265551328
+      metsatyyppi_sheet_23: -8359899932787301117
+      metsatyyppi_sheet_24: -3695039721735431445
+      metsatyyppi_sheet_25: 1510952217851979117
+      metsatyyppi_sheet_26: 2905592995767837664
+      metsatyyppi_sheet_3: 1650910392523993064
+      metsatyyppi_sheet_4: -3079531605863427851
+      metsatyyppi_sheet_5: -6696409312921377938
+      metsatyyppi_sheet_6: 8502508233656858044
+      metsatyyppi_sheet_7: -4545055445696693752
+      metsatyyppi_sheet_8: -8314129631320964561
+      metsatyyppi_sheet_9: 1139155334072393867
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
