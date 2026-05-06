@@ -13,6 +13,10 @@ public class TriggerAreaScript : MonoBehaviour
     [SerializeField] private float delayOnTriggerOnce = 5f; // How long chatbox stays visible
     [SerializeField] private float startCountDown = 5f; // How long till last chatgpt
 
+    [Header("Hidden Walls Till Interacted")]
+    [SerializeField] private GameObject wallLeft;
+    [SerializeField] private GameObject wallRight;
+
     // Tracks if trigger has already been used
     private bool hasTriggered = false;
     // Tracks if player is still inside the trigger
@@ -24,7 +28,11 @@ public class TriggerAreaScript : MonoBehaviour
         if (!other.CompareTag("Player")) return;
 
         // Player entered the trigger
-        playerInsideTrigger = true; 
+        playerInsideTrigger = true;
+
+        // enable walls when player inside IF no null
+        if (wallLeft != null) wallLeft.SetActive(true);  
+        if ( wallRight != null) wallRight.SetActive(true);
 
         // If triggerOnce and already triggered, do nothing
         if (triggerOnce && hasTriggered) return;

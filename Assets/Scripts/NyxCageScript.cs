@@ -107,7 +107,7 @@ public class NyxCageScript : MonoBehaviour, IDamageable
         while (t < 1f)
         {
             t += Time.deltaTime / curveSpeed;
-            float curveTime = Mathf.Clamp01(t);
+            float curveTime = Mathf.Sqrt(t);
 
             nyx.position = QuadraticBezier(curveTime, pointA.position, pointB.position, pointC.position);
 
