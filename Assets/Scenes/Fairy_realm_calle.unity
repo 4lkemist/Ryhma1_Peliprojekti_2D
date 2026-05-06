@@ -12630,7 +12630,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 328782038697171054, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: orthographic size
-      value: 4.8
+      value: 10.8
       objectReference: {fileID: 0}
     - target: {fileID: 394782938663729779, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
@@ -22210,14 +22210,19 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4720929865442918053, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1503746396}
+      addedObject: {fileID: 1503746401}
   m_SourcePrefab: {fileID: 100100000, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
 --- !u!1 &1503746395 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4720929865442918053, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
   m_PrefabInstance: {fileID: 1503746394}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1503746396
+--- !u!4 &1503746400 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+  m_PrefabInstance: {fileID: 1503746394}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1503746401
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -22226,14 +22231,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1503746395}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ac3dbf4885628c59bdc30bd1a2bd68b, type: 3}
+  m_Script: {fileID: 11500000, guid: edc26a2480b22114f82e9d7f2f430e41, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DoorScriptToSky
---- !u!4 &1503746400 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
-  m_PrefabInstance: {fileID: 1503746394}
-  m_PrefabAsset: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::DoorScriptToCITY
 --- !u!1 &1504736274
 GameObject:
   m_ObjectHideFlags: 0
