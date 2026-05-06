@@ -19,10 +19,10 @@ public class DoorScriptToBloodySever : MonoBehaviour
 
         if (LoadingScreenManager.Instance != null)
         {
-            LoadingScreenManager.Instance.LoadScene("Bloody_Sever");
+            LoadingScreenManager.Instance.LoadScene("BloodySever");
         }
         else{
-            SceneManager.LoadScene("Bloody_Sever");
+            SceneManager.LoadScene("BloodySever");
         }
         
     }
