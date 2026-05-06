@@ -24,6 +24,9 @@ EditorBuildSettings:
     path: Assets/Scenes/VideoScene2.unity
     guid: 8fd63f080b73c0548b5f663c86e80433
   - enabled: 1
+    path: Assets/Scenes/Fairy_realm_calle.unity
+    guid: 82fadfd5f7de6264a9ac53db47a88545
+  - enabled: 0
     path: Assets/Scenes/Blockout_test.unity
     guid: abfe28078ab8747419d3fea6f1b533dc
   - enabled: 1
