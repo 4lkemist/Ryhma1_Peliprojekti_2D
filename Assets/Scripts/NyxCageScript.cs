@@ -27,6 +27,7 @@ public class NyxCageScript : MonoBehaviour, IDamageable
     [Header("End Objects")]
     [SerializeField] private GameObject objectToDisable;
     [SerializeField] private GameObject objectRealNyxColor;
+    [SerializeField] private GameObject cageBrokenDisableChatBox;
 
     private SpriteRenderer spriteRenderer;
 
@@ -102,14 +103,30 @@ public class NyxCageScript : MonoBehaviour, IDamageable
         }
 
         float t = 0f;
+        Vector3 lockedBezierEnd = Vector3.zero;
+        bool bezierEndLocked = false;
 
         // Move Nyx along quadratic bezier curve A → B (control) → C
         while (t < 1f)
         {
             t += Time.deltaTime / curveSpeed;
-            float curveTime = Mathf.Sqrt(t);
+            float curveTime = Mathf.Clamp01(t);
 
-            nyx.position = QuadraticBezier(curveTime, pointA.position, pointB.position, pointC.position);
+            if (curveTime > 0.85f)
+            {
+                if (!bezierEndLocked)
+                {
+                    lockedBezierEnd = QuadraticBezier(0.85f, pointA.position, pointB.position, pointC.position);
+                    bezierEndLocked = true;
+                }
+                float localT = Mathf.InverseLerp(0.85f, 1f, curveTime);
+                
+                nyx.position = Vector3.Lerp(lockedBezierEnd, pointC.position, localT);
+            }
+            else
+            {
+                nyx.position = QuadraticBezier(curveTime, pointA.position, pointB.position, pointC.position);
+            }
 
             yield return null;
         }
@@ -140,6 +157,7 @@ public class NyxCageScript : MonoBehaviour, IDamageable
 
         if (currentHp <= 0)
         {
+            cageBrokenDisableChatBox.SetActive(false);
             // Make sprite invisible
             Color color = spriteRenderer.color;
             color.a = 0f;
