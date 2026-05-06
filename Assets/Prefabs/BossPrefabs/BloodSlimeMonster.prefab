@@ -219,6 +219,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BloodSlimeControl
   gameManager: {fileID: 0}
   speed: 5
-  MaxHealth: 3
+  MaxHealth: 1
   pointA: {fileID: 0}
   pointB: {fileID: 0}

@@ -9,16 +9,7 @@ public class BossResetScript : MonoBehaviour
     [SerializeField] private GameObject bossMob1;
     [SerializeField] private GameObject bossMob2;
 
-    [Header("Objects to reset")]
-    [SerializeField] private GameObject phase1Slime;
-    [SerializeField] private GameObject phase2Slime;
-    [SerializeField] private GameObject phase2Potion;
-    [SerializeField] private GameObject phase3Slime;
-    [SerializeField] private GameObject phase3Potion;
-
-
-
-
+    
     private bool _hasVisitedBefore = false;
     private void OnTriggerEnter2D(Collider2D other)
     {
