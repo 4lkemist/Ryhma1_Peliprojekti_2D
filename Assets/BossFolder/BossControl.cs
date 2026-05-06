@@ -41,7 +41,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private Transform groundSpawner;
     [SerializeField] private Transform sideSpawner;
     [SerializeField] private Transform trapSpawner;
-    [SerializeField] private Transform woodLogSpawner;
+    [SerializeField] private Transform bloodSlimeSpawner;
     [SerializeField] private Transform insideLeftSpawner;
     [SerializeField] private Transform insideRightSpawner;
     [SerializeField] private Transform platformSpawner;
@@ -66,6 +66,10 @@ public class BossControl : MonoBehaviour, IDamageable
     [SerializeField] private GameObject platformAttack;
     [SerializeField] private GameObject RangedMob;
     [SerializeField] private GameObject RangedMob2;
+    [SerializeField] private GameObject bloodSlime;
+
+    [Header("Boss Attacks")]
+    [SerializeField] private GameObject healthPotion;
 
     [Header("Boss Sage and Soul")]
     [SerializeField] private GameObject bossCage;
@@ -84,11 +88,7 @@ public class BossControl : MonoBehaviour, IDamageable
     [Header("Animations")]
     [SerializeField] private Animator bossAnimator;
 
-    [Header("Phases")]
-    [SerializeField] private GameObject phase1Folder;
-    [SerializeField] private GameObject phase2Folder;
-    [SerializeField] private GameObject phase3Folder;
-
+    
     private Transform _player; // Cached player reference
 
 
@@ -242,11 +242,11 @@ public class BossControl : MonoBehaviour, IDamageable
         Instantiate(spikeAttack, attackPosition, Quaternion.identity);
     }
 
-    public void BossSpawnWoodLog()
+    public void BossBloodSlime()
     {
-        // Move tree log to its spawn point and activate it
-        bossTreeLogAttack.transform.position = woodLogSpawner.position;
-        bossTreeLogAttack.SetActive(true);
+        
+        Instantiate(bloodSlime, bloodSlimeSpawner.position, Quaternion.identity);
+        
     }
 
     public void BossMeleeAttack()
@@ -316,6 +316,17 @@ public class BossControl : MonoBehaviour, IDamageable
         // Start trap attack with warning marker
         StartCoroutine(BossTrapAttackRoutine());
     }
+    public void BossSpawnHealthPotion()
+    {
+        // Get random X position within spawn area bounds
+        float randomX = Random.Range(spawnArea.bounds.min.x, spawnArea.bounds.max.x);
+
+        // Spawn platform at ground spawner height at random X position
+        Vector3 spawnPosition = new Vector3(randomX, trapSpawner.position.y, 0f);
+
+        Instantiate(healthPotion, spawnPosition, Quaternion.identity);
+        
+    }
     private IEnumerator BossTrapAttackRoutine()
     {
         // Save trap position immediately
@@ -383,10 +394,6 @@ public class BossControl : MonoBehaviour, IDamageable
         currentHealth = maxHealth;
         _healthBar.UpdateHealthBar(maxHealth, currentHealth);
 
-        // Disable all phases
-        phase1Folder.SetActive(false);
-        phase2Folder.SetActive(false);
-        phase3Folder.SetActive(false);
         timelineGameobject.SetActive(false); // tämä piilottaa kaiken timelineen liittyvän
 
         bossTrigger.ResetTrigger();
