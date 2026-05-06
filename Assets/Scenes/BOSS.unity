@@ -4529,7 +4529,7 @@ MonoBehaviour:
   m_text: Fuck
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: -4141916273223533560, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -6180,6 +6180,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
     - target: {fileID: 955527102209296046, guid: e0a6ded5cdab4d94a9e8f988217fa9bc, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -4141916273223533560, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
+    - target: {fileID: 955527102209296046, guid: e0a6ded5cdab4d94a9e8f988217fa9bc, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 1
       objectReference: {fileID: 0}
@@ -6444,6 +6448,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1070394191}
   - component: {fileID: 1070394190}
+  - component: {fileID: 1070394192}
   m_Layer: 0
   m_Name: BOSS_WALLS_0
   m_TagString: Untagged
@@ -6518,7 +6523,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1070394189}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -34.83487, y: -5.318589, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -6528,6 +6533,28 @@ Transform:
   - {fileID: 1173065610}
   m_Father: {fileID: 1269232729}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1070394192
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1070394189}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1077824113
 GameObject:
   m_ObjectHideFlags: 0
@@ -8087,7 +8114,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1418525750}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: ada7465235657a04383bdf1c956129e3, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
   m_InitialState: 0
   m_WrapMode: 1
   m_DirectorUpdateMode: 1
@@ -8136,7 +8163,7 @@ PlayableDirector:
   - key: {fileID: 6324708634959120564, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
     value: {fileID: 1030656248}
   - key: {fileID: 7754484230296078216, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
-    value: {fileID: 0}
+    value: {fileID: 2096571253}
   - key: {fileID: 5085344125475613023, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
     value: {fileID: 214853656}
   - key: {fileID: 2312367433564972626, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
@@ -8176,7 +8203,7 @@ PlayableDirector:
   - key: {fileID: 8358100233361176783, guid: ada7465235657a04383bdf1c956129e3, type: 2}
     value: {fileID: 1619111321}
   - key: {fileID: 66239196222000084, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
-    value: {fileID: 1781874160}
+    value: {fileID: 1619111317}
   - key: {fileID: 6244956778499399152, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
     value: {fileID: 1331581137}
   - key: {fileID: 5665344781209221238, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
@@ -8205,6 +8232,10 @@ PlayableDirector:
     value: {fileID: 1619111321}
   - key: {fileID: 8181128093378851073, guid: ada7465235657a04383bdf1c956129e3, type: 2}
     value: {fileID: 1619111321}
+  - key: {fileID: -2765987435562491086, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
+    value: {fileID: 1832029214}
+  - key: {fileID: 6372110357424996178, guid: 07da0f8c07638c344a2718b02a152da5, type: 2}
+    value: {fileID: 1070394192}
   m_ExposedReferences:
     m_References: []
 --- !u!114 &1418525753
@@ -10276,6 +10307,7 @@ GameObject:
   - component: {fileID: 1832029212}
   - component: {fileID: 1832029211}
   - component: {fileID: 1832029213}
+  - component: {fileID: 1832029214}
   m_Layer: 0
   m_Name: PIPE_0
   m_TagString: Untagged
@@ -10330,7 +10362,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 20
   m_MaskInteraction: 0
   m_Sprite: {fileID: -9022062401719345811, guid: cb184af2ce2527d4da2d4082a324c477, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -10350,7 +10382,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1832029210}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 19.87, y: -3.9915838, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -10403,6 +10435,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 8.015799, y: 0.5379963}
   m_EdgeRadius: 0
+--- !u!95 &1832029214
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1832029210}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1863790820
 GameObject:
   m_ObjectHideFlags: 0
