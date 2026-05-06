@@ -62,6 +62,7 @@ public class LoadingScreenManager : MonoBehaviour
         }
         Instance = this;
         DontDestroyOnLoad(gameObject);
+        SceneManager.sceneLoaded += (_, _) => Time.timeScale = 1f;
 
         _canvasGroup = loadingScreen.GetComponent<CanvasGroup>();
 
@@ -107,6 +108,7 @@ public class LoadingScreenManager : MonoBehaviour
     private IEnumerator LoadAsync(object sceneTarget)
     {
         Debug.Log("[LoadingScreenManager] LoadAsync started — showing loading screen.");
+        Time.timeScale = 1f;
 
         // 1. Show and fade in the loading screen
         loadingScreen.SetActive(true);
@@ -155,6 +157,7 @@ public class LoadingScreenManager : MonoBehaviour
         Debug.Log("[LoadingScreenManager] Scene active — fading OUT.");
         yield return StartCoroutine(Fade(1f, 0f));
         loadingScreen.SetActive(false);
+        Time.timeScale = 1f;
         Debug.Log("[LoadingScreenManager] Loading screen hidden. Done.");
     }
 
