@@ -370,7 +370,7 @@ public class BossControl : MonoBehaviour, IDamageable
 
     public void ToEndScene()
     {
-        LoadingScreenManager.Instance.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        LoadingScreenManager.Instance.LoadScene("END");
     }
     public void CompleteLevel()
     {
