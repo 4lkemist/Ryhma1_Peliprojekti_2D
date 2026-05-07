@@ -3073,7 +3073,7 @@ PrefabInstance:
       objectReference: {fileID: -4141916273223533560, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
     - target: {fileID: 955527102209296046, guid: e0a6ded5cdab4d94a9e8f988217fa9bc, type: 3}
       propertyPath: m_hasFontAssetChanged
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2050995455380340487, guid: e0a6ded5cdab4d94a9e8f988217fa9bc, type: 3}
       propertyPath: m_Name
@@ -6293,6 +6293,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6437398727868184638, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: Text
+      value: Hey Thanks Dude
+      objectReference: {fileID: 0}
+    - target: {fileID: 6763312738491767457, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
+    - target: {fileID: 6763312738491767457, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7729472723532377602, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_text
       value: Hey Help Me !
@@ -6308,6 +6320,14 @@ PrefabInstance:
     - target: {fileID: 7729472723532377602, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7732279155577489491, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
+    - target: {fileID: 7732279155577489491, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8146234539608383799, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: pointC
