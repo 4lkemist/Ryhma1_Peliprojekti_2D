@@ -1339,11 +1339,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 26c650714192b8907ad88300a9bed11c, type: 3}
---- !u!1 &479676293 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5621989525144252306, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
-  m_PrefabInstance: {fileID: 381369312}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &491903144
 GameObject:
   m_ObjectHideFlags: 0
@@ -3579,7 +3574,7 @@ PrefabInstance:
     - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: powerBoxUI
       value: 
-      objectReference: {fileID: 479676293}
+      objectReference: {fileID: 2039231639}
     - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: _HpAnimatorScript
       value: 
@@ -5602,6 +5597,11 @@ PrefabInstance:
 --- !u!224 &2039231638 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5430518738964193418, guid: 54badf619a9558a40bd719c8deadc8cd, type: 3}
+  m_PrefabInstance: {fileID: 2039231637}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2039231639 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4318974429095959957, guid: 54badf619a9558a40bd719c8deadc8cd, type: 3}
   m_PrefabInstance: {fileID: 2039231637}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2079724809

@@ -50,7 +50,7 @@ public class HellMobProjectile : MonoBehaviour
         if (other.gameObject.CompareTag("Player"))
         {
             animator.SetTrigger("Onhit");
-            gameManager.TakeDamage(10f, transform.position); // How much damage.
+            gameManager.TakeDamage(5f, transform.position); // How much damage.
             
         }
 
