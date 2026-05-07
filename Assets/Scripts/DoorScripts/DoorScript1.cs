@@ -12,6 +12,7 @@ public class DoorScript2 : MonoBehaviour
         {
           gameObject.SetActive(false);
         }
+        
     }
 
     private void OnTriggerEnter2D(Collider2D other)
