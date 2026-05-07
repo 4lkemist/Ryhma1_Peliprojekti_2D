@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class DoorScriptToCity : MonoBehaviour
+public class DoorScriptToCITY : MonoBehaviour
 {
     private string playerTag = "Player"; // trigger toinen -> Player tag
 
