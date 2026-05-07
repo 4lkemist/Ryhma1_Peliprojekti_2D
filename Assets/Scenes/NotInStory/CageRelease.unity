@@ -904,6 +904,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NoNoAttackZone
       objectReference: {fileID: 0}
+    - target: {fileID: 6352498683353342352, guid: 1e6f617a71e70844e8caab3424e5b618, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7367073407709663478, guid: 1e6f617a71e70844e8caab3424e5b618, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.6731
@@ -1008,6 +1012,10 @@ PrefabInstance:
     - target: {fileID: 8354341606381810487, guid: cf6da05c940f6434e8ca3d7ace3febaf, type: 3}
       propertyPath: m_Name
       value: placeholdersword_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8354341606381810487, guid: cf6da05c940f6434e8ca3d7ace3febaf, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
