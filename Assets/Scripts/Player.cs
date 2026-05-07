@@ -179,9 +179,13 @@ public class Player : MonoBehaviour
 
         if (attackPressed && attackTimer <= 0f)
         {
+            // DEBUG: confirm we entered the attack branch and report animator state.
+            Debug.Log($"[Attack] Firing attack. animAssigned={anim != null}, attackPoint={(attackPoint != null ? attackPoint.name : "NULL")}, currentState fullPathHash={state.fullPathHash}, comboBefore={anim.GetInteger("ComboStep")}");
+
             // Detect all enemies inside the circular hitbox and damage them.
             // To change the attack shape, swap OverlapCircleAll for OverlapBoxAll, etc.
             Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(attackPoint.position, attackRange, enemyLayers);
+            Debug.Log($"[Attack] Overlap hit {hitEnemies.Length} colliders on layers {enemyLayers.value}"); // DEBUG
             foreach (Collider2D enemy in hitEnemies)
             {
                 // Safe-call: only damages objects that implement IDamageable
@@ -195,6 +199,12 @@ public class Player : MonoBehaviour
             int next = (anim.GetInteger("ComboStep") + 1) % 3;
             anim.SetInteger("ComboStep", next);
             anim.SetTrigger("Attack");
+            Debug.Log($"[Attack] SetTrigger(Attack) + ComboStep={next}"); // DEBUG
+        }
+        else if (attackPressed)
+        {
+            // DEBUG: pressed but blocked by cooldown.
+            Debug.Log($"[Attack] Press ignored: attackTimer={attackTimer:F2} (cooldown blocking)");
         }
 
         // Always clear the flag so a single press doesn't fire repeatedly
@@ -433,6 +443,7 @@ public class Player : MonoBehaviour
     // Sets attackPressed; HandleAttack() reads and clears it each FixedUpdate.
     public void OnAttack(InputValue value)
     {
+        Debug.Log($"[Attack] OnAttack callback. isPressed={value.isPressed}"); // DEBUG
         if (value.isPressed) attackPressed = true;
     }
 
