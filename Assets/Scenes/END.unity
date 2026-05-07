@@ -379,9 +379,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\n\nRyhm\xE4 1 - 2D Peliprojekti\r\n\r\nMainLeader\r\nCalle \r\n\r\nMinions\r\nJyri\r\nJenni\r\nJoonas\r\nOliver\r\n\r\nGraphic
-    Masters\r\nCalle\r\nJenni\r\n\r\nProgrammer Masters\r\nJyri\r\nJoonas\r\nOliver\n\nSpecial
-    Thanks\nYoutube\nTutorial videos & Guides\nAI\r\nUnity"
+  m_text: "\n\nTeam 1 - the Ordeal\r\n\r\nGame Director\r\nCalle\r\n\r\nArt Dictator\r\nJenni\r\n\r\nSpecial
+    FX & Graphics Programming\r\nCalle\r\n\r\nCharacter Design\r\nCalle \r\nJenni\r\n\r\nEnviroment
+    concept & art\r\nJenni\r\n\r\nAnimation\r\nCalle\r\nJenni\r\n\r\n\r\nExecutive
+    elite programming team\r\nJoonas\r\nJyri\r\nOliver\r\nClaude\r\n\r\nSpecial Thanks\r\nYoutube\r\nTutorial
+    videos & Guides\r\nAI\r\nUnity "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
   m_sharedMaterial: {fileID: -4141916273223533560, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}

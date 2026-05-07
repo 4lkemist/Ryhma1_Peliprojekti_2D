@@ -738,7 +738,7 @@ MonoBehaviour:
   m_Loop: 1
   m_bufferingTime: 0.1
   m_ClipProperties:
-    volume: 1
+    volume: 0.506
 --- !u!114 &-4019149783886791076
 MonoBehaviour:
   m_ObjectHideFlags: 1
