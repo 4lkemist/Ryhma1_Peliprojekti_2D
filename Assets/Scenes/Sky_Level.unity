@@ -1121,6 +1121,10 @@ PrefabInstance:
       propertyPath: Target.TrackingTarget
       value: 
       objectReference: {fileID: 1440275783}
+    - target: {fileID: 2139939507868617936, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
+      propertyPath: BlendUpdateMethod
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2352797990344026074, guid: 3d426ecb6d94924c3be3afa1224bf857, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.73

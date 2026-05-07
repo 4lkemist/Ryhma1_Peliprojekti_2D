@@ -10,7 +10,7 @@ public class DoorScriptFall : MonoBehaviour
         // If the player already completed the minigame, this door is done.
         if (MinigameReturn.FairyMinigameCompleted)
         {
-            gameObject.SetActive(false);
+          
         }
     }
 

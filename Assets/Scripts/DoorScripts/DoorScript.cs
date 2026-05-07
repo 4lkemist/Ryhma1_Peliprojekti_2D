@@ -10,7 +10,7 @@ public class DoorScript : MonoBehaviour
         // If the player already completed the minigame, this door is done.
         if (MinigameReturn.FairyMinigameCompleted)
         {
-            gameObject.SetActive(false);
+          gameObject.SetActive(false);
         }
     }
 
@@ -24,6 +24,7 @@ public class DoorScript : MonoBehaviour
 
     public void LoadFairyMinigame()
     {
+        
         MinigameReturn.ReturnScene = SceneManager.GetActiveScene().name;
         MinigameReturn.ReturnPosition = transform.position;
         MinigameReturn.HasReturnPosition = true;
