@@ -455,7 +455,7 @@ PrefabInstance:
       objectReference: {fileID: 1841638314}
     - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2699072249467809275, guid: 7a14dd5251e1644d68ccc2e5592a50a0, type: 3}
       propertyPath: powerText
@@ -590,6 +590,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4217960535449651709, guid: 54badf619a9558a40bd719c8deadc8cd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4318974429095959957, guid: 54badf619a9558a40bd719c8deadc8cd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5430518738964193418, guid: 54badf619a9558a40bd719c8deadc8cd, type: 3}
       propertyPath: m_Pivot.x
       value: 0

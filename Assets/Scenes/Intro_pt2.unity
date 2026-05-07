@@ -1633,6 +1633,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 54bd5f79e44b8d163b75092845c523ad, type: 3}
+--- !u!1001 &464351774
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4720929865442918053, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_Name
+      value: Door
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 50.703266
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.3446827
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6018062358475319796, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d0781a65014bc4542b15f5647eb5bbe1, type: 3}
 --- !u!1 &491691238
 GameObject:
   m_ObjectHideFlags: 0
@@ -6213,6 +6270,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 179557099073410004, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: Text
+      value: Jump OVER ... you dumdum ahem... "spacebar"
+      objectReference: {fileID: 0}
     - target: {fileID: 1038620817220414677, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: wallLeft
       value: 
@@ -6223,7 +6284,7 @@ PrefabInstance:
       objectReference: {fileID: 1621745894}
     - target: {fileID: 1256678701950291334, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -5.676
+      value: -6.35
       objectReference: {fileID: 0}
     - target: {fileID: 1256678701950291334, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -6249,9 +6310,25 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0.783
       objectReference: {fileID: 0}
+    - target: {fileID: 2290606425457305993, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 3410525619508730232, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0.99
+      objectReference: {fileID: 0}
+    - target: {fileID: 3562038710010751353, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3999743192710677791, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4185405235354268443, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4672782787553161225, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6295,7 +6372,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6437398727868184638, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: Text
-      value: Hey Thanks Dude
+      value: Thanks pal!
       objectReference: {fileID: 0}
     - target: {fileID: 6763312738491767457, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_fontAsset
@@ -6325,6 +6402,10 @@ PrefabInstance:
       propertyPath: m_fontAsset
       value: 
       objectReference: {fileID: 11400000, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
+    - target: {fileID: 7732279155577489491, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -4141916273223533560, guid: e1f41933e76bf7f4496a21abb286f512, type: 2}
     - target: {fileID: 7732279155577489491, guid: c6275a4645b75fb4ca208ea94f2fe817, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 1
@@ -9534,3 +9615,4 @@ SceneRoots:
   - {fileID: 2015200877}
   - {fileID: 314932774}
   - {fileID: 1111320058}
+  - {fileID: 464351774}
