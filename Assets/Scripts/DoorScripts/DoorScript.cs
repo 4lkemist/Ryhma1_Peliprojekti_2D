@@ -8,7 +8,7 @@ public class DoorScript : MonoBehaviour
     private void Awake()
     {
         // If the player already completed the minigame, this door is done.
-        if (MinigameReturn.FairyMinigameCompleted)
+        if (MinigameReturn.FairyMinigameCompleted && SceneManager.GetActiveScene().name == MinigameReturn.ReturnScene)
         {
           gameObject.SetActive(false);
         }
