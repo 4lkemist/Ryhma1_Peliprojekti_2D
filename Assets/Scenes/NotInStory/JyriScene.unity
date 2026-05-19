@@ -1772,6 +1772,9 @@ MonoBehaviour:
   ChaseSpeed: 5
   AggroDistance: 10
   StopDistance: 0.5
+  MaxHealth: 3
+  damageAmount: 10
+  damageCooldown: 1
 --- !u!1 &655223531
 GameObject:
   m_ObjectHideFlags: 0
@@ -3101,8 +3104,13 @@ MonoBehaviour:
   MaxHealth: 0
   healthBar: {fileID: 0}
   _HpAnimatorScript: {fileID: 0}
-  system: {fileID: 0}
-  ParticleSpawnPoint: {fileID: 0}
+  deathFreezeDuration: 0.8
+  powerBoxUI: {fileID: 0}
+  powerText: {fileID: 0}
+  powerUIVisibleTime: 2
+  slideInDuration: 0.3
+  slideOutDuration: 0.3
+  SlideAmount: 30
 --- !u!114 &2013419427
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3120,6 +3128,7 @@ MonoBehaviour:
   CurrentHealth: 10
   Player: {fileID: 1157685493}
   pausePanel: {fileID: 0}
+  respawnInvincibilityDuration: 1.5
 --- !u!4 &2013419428
 Transform:
   m_ObjectHideFlags: 0
@@ -3353,6 +3362,50 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &2133350600
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2133350601}
+  - component: {fileID: 2133350602}
+  m_Layer: 0
+  m_Name: Debug Settings
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2133350601
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133350600}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -86.33504, y: 1.08113, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2133350602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133350600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8accddcd88f130878b9a16892ffed83a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DebugSettings
 --- !u!1001 &3057719284856109962
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3600,3 +3653,4 @@ SceneRoots:
   - {fileID: 1960841013}
   - {fileID: 357271941}
   - {fileID: 2013419428}
+  - {fileID: 2133350601}

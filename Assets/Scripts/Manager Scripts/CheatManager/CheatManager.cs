@@ -172,13 +172,20 @@ public class CheatManager : MonoBehaviour
     private void ActivateDoomCode()
     {
         godModeActive = !godModeActive;
-        Debug.Log("[Cheat] IDDQD — God Mode " + (godModeActive ? "ON" : "OFF"));
+        StaticLogger.log(LogCategory.GodMode, $"God Mode is Now: {godModeActive}");
+        //Debug.Log("[Cheat] IDDQD — God Mode " + (godModeActive ? "ON" : "OFF"));
     }
 
     public void ToggleGodMode()
     {
         godModeActive = !godModeActive;
-        Debug.Log("[Cheat] ToggleGodMode() called — God Mode " + (godModeActive ? "ON" : "OFF"));
+        //Debug.Log("[Cheat] ToggleGodMode() called — God Mode " + (godModeActive ? "ON" : "OFF"));
+    }
+
+    void ActiateGodMode()
+    {
+        godModeActive = !godModeActive;
+        StaticLogger.log(LogCategory.GodMode, $"God Mode is Now: {godModeActive}");
     }
 }
 
